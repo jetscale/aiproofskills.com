@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Incident Management,2026-12-15,overview,postings_mentioning_skill,2548,0.0688,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,employers,distinct_employers,293,,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,employers,largest_employer_share,0.0443,0.0443,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Python,1112,0.4364,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,AWS,1050,0.4121,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Observability,1011,0.3968,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Kubernetes,951,0.3732,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Distributed Systems,823,0.323,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Go,761,0.2987,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Cloud Architecture,681,0.2673,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,GCP,650,0.2551,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,CI/CD,625,0.2453,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,AI Agents,597,0.2343,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Terraform,577,0.2265,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,co_skill,Azure,558,0.219,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,software-engineering,1109,0.4352,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,security,397,0.1558,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,devops-sre,396,0.1554,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,ai-ml,153,0.06,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,customer-success,151,0.0593,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,operations,105,0.0412,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,other,59,0.0232,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,data,38,0.0149,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,sales,37,0.0145,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,product,29,0.0114,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,legal,25,0.0098,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,marketing,22,0.0086,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,finance,13,0.0051,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,design,9,0.0035,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,role_family,people,5,0.002,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,senior,1065,0.418,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,staff,363,0.1425,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,mid,301,0.1181,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,unknown,297,0.1166,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,manager,251,0.0985,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,lead,81,0.0318,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,director,76,0.0298,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,principal,55,0.0216,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,junior,51,0.02,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,seniority,intern,8,0.0031,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,remote_policy,hybrid,1003,0.3936,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,remote_policy,remote,868,0.3407,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,remote_policy,onsite,370,0.1452,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,remote_policy,unknown,307,0.1205,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,USD p25,170000,,1329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,USD median,210000,,1329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,USD p75,250000,,1329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,EUR p25,73500,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,EUR median,90950,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,salary_yearly,EUR p75,106531,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1345,0.5279,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,ai-tools-usage,927,0.3638,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,ai-agents,626,0.2457,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,llm-usage,573,0.2249,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Incident Management,2026-12-15,ai_mentions,ai-assisted-coding,425,0.1668,2548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

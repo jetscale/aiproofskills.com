@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+HIPAA,2026-12-15,overview,postings_mentioning_skill,341,0.0092,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,employers,distinct_employers,80,,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,employers,largest_employer_share,0.217,0.217,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,SOC 2,142,0.4164,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Python,126,0.3695,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,AI Agents,103,0.3021,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Cloud Architecture,101,0.2962,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,LLMs,100,0.2933,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Cryptography,89,0.261,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Observability,83,0.2434,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,PCI DSS,83,0.2434,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,CI/CD,82,0.2405,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Go,78,0.2287,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,Infrastructure as Code,78,0.2287,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,co_skill,GDPR,77,0.2258,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,sales,112,0.3284,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,software-engineering,71,0.2082,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,other,50,0.1466,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,security,26,0.0762,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,legal,21,0.0616,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,customer-success,11,0.0323,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,operations,11,0.0323,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,product,11,0.0323,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,people,10,0.0293,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,ai-ml,9,0.0264,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,devops-sre,4,0.0117,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,data,3,0.0088,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,role_family,finance,2,0.0059,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,senior,169,0.4956,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,mid,39,0.1144,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,unknown,34,0.0997,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,junior,25,0.0733,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,manager,24,0.0704,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,director,20,0.0587,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,staff,14,0.0411,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,lead,10,0.0293,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,seniority,principal,6,0.0176,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,remote_policy,hybrid,120,0.3519,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,remote_policy,unknown,95,0.2786,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,remote_policy,remote,87,0.2551,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,remote_policy,onsite,39,0.1144,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,salary_yearly,USD p25,161575,,180,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,salary_yearly,USD median,210025,,180,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,salary_yearly,USD p75,262500,,180,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,postings_with_ai_tool_mention,184,0.5396,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,ai-tools-usage,140,0.4106,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,llm-usage,115,0.3372,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,ai-agents,105,0.3079,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HIPAA,2026-12-15,ai_mentions,rag-retrieval,67,0.1965,341,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

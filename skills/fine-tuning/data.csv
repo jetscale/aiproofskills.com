@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Fine-tuning,2026-12-15,overview,postings_mentioning_skill,367,0.0099,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,employers,distinct_employers,102,,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,employers,largest_employer_share,0.0763,0.0763,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,Machine Learning,294,0.8011,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,LLMs,258,0.703,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,Python,221,0.6022,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,AI Agents,208,0.5668,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,PyTorch,138,0.376,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,RAG,137,0.3733,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,Generative AI,130,0.3542,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,AWS,108,0.2943,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,MLOps,108,0.2943,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,GCP,97,0.2643,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,Reinforcement Learning,91,0.248,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,co_skill,Azure,90,0.2452,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,ai-ml,229,0.624,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,software-engineering,59,0.1608,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,sales,27,0.0736,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,product,22,0.0599,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,marketing,7,0.0191,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,security,7,0.0191,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,devops-sre,4,0.0109,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,other,4,0.0109,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,data,2,0.0054,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,design,2,0.0054,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,customer-success,1,0.0027,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,finance,1,0.0027,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,legal,1,0.0027,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,role_family,operations,1,0.0027,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,senior,127,0.346,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,unknown,77,0.2098,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,staff,47,0.1281,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,mid,39,0.1063,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,intern,16,0.0436,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,lead,15,0.0409,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,principal,15,0.0409,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,junior,13,0.0354,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,manager,10,0.0272,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,seniority,director,8,0.0218,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,remote_policy,hybrid,166,0.4523,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,remote_policy,unknown,77,0.2098,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,remote_policy,remote,74,0.2016,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,remote_policy,onsite,50,0.1362,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,salary_yearly,USD p25,200113,,206,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,salary_yearly,USD median,240500,,206,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,salary_yearly,USD p75,280125,,206,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,postings_with_ai_tool_mention,330,0.8992,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,llm-usage,285,0.7766,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,ai-agents,215,0.5858,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,ai-tools-usage,177,0.4823,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fine-tuning,2026-12-15,ai_mentions,rag-retrieval,146,0.3978,367,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

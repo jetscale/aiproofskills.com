@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Reinforcement Learning,2026-12-15,overview,postings_mentioning_skill,329,0.0089,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,employers,distinct_employers,65,,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,employers,largest_employer_share,0.1307,0.1307,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Machine Learning,282,0.8571,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Python,201,0.6109,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,LLMs,190,0.5775,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,PyTorch,113,0.3435,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,AI Agents,106,0.3222,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Deep Learning,103,0.3131,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Fine-tuning,91,0.2766,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Generative AI,82,0.2492,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,C++,77,0.234,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Statistics,74,0.2249,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Distributed Systems,73,0.2219,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,co_skill,Multimodal Models,71,0.2158,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,ai-ml,213,0.6474,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,software-engineering,54,0.1641,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,other,25,0.076,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,operations,9,0.0274,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,data,8,0.0243,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,product,5,0.0152,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,devops-sre,4,0.0122,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,security,4,0.0122,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,customer-success,2,0.0061,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,design,2,0.0061,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,sales,2,0.0061,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,role_family,marketing,1,0.003,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,unknown,89,0.2705,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,senior,79,0.2401,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,staff,46,0.1398,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,intern,44,0.1337,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,mid,37,0.1125,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,principal,12,0.0365,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,manager,8,0.0243,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,lead,7,0.0213,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,director,4,0.0122,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,seniority,junior,3,0.0091,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,remote_policy,hybrid,177,0.538,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,remote_policy,unknown,85,0.2584,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,remote_policy,remote,35,0.1064,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,remote_policy,onsite,32,0.0973,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,salary_yearly,USD p25,197625,,226,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,salary_yearly,USD median,247500,,226,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,salary_yearly,USD p75,323038,,226,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,postings_with_ai_tool_mention,270,0.8207,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,llm-usage,236,0.7173,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,ai-agents,108,0.3283,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,ai-tools-usage,90,0.2736,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Reinforcement Learning,2026-12-15,ai_mentions,rag-retrieval,30,0.0912,329,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

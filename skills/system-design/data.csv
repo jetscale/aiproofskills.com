@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+System Design,2026-12-15,overview,postings_mentioning_skill,1564,0.0422,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,employers,distinct_employers,236,,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,employers,largest_employer_share,0.0409,0.0409,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Python,610,0.39,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Distributed Systems,372,0.2379,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,AI Agents,367,0.2347,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Observability,359,0.2295,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,AWS,354,0.2263,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Machine Learning,343,0.2193,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,LLMs,311,0.1988,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,CI/CD,303,0.1937,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Java,301,0.1925,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Kubernetes,294,0.188,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Cloud Architecture,283,0.1809,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,co_skill,Go,266,0.1701,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,software-engineering,749,0.4789,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,sales,212,0.1355,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,ai-ml,176,0.1125,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,other,101,0.0646,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,devops-sre,91,0.0582,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,security,56,0.0358,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,operations,40,0.0256,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,customer-success,36,0.023,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,product,36,0.023,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,design,33,0.0211,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,finance,14,0.009,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,data,9,0.0058,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,marketing,5,0.0032,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,legal,3,0.0019,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,role_family,people,3,0.0019,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,senior,665,0.4252,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,staff,202,0.1292,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,mid,174,0.1113,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,unknown,157,0.1004,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,manager,133,0.085,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,principal,96,0.0614,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,lead,67,0.0428,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,director,28,0.0179,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,junior,26,0.0166,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,seniority,intern,16,0.0102,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,remote_policy,hybrid,698,0.4463,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,remote_policy,remote,307,0.1963,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,remote_policy,unknown,306,0.1957,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,remote_policy,onsite,253,0.1618,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,USD p25,172500,,786,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,USD median,216052,,786,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,USD p75,255000,,786,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,EUR p25,71900,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,EUR median,90000,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,salary_yearly,EUR p75,111763,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,postings_with_ai_tool_mention,785,0.5019,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,ai-tools-usage,519,0.3318,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,llm-usage,385,0.2462,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,ai-agents,384,0.2455,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+System Design,2026-12-15,ai_mentions,ai-assisted-coding,192,0.1228,1564,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

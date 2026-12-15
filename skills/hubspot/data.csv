@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+HubSpot,2026-12-15,overview,postings_mentioning_skill,255,0.0069,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,employers,distinct_employers,108,,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,employers,largest_employer_share,0.1137,0.1137,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Salesforce,175,0.6863,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,AI Agents,58,0.2275,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,SQL,53,0.2078,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Data Visualization,42,0.1647,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Python,34,0.1333,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Vercel,32,0.1255,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,MCP,30,0.1176,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,LLMs,27,0.1059,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,A/B Testing,26,0.102,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Data Governance,26,0.102,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Google Ads,25,0.098,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,co_skill,Marketo,25,0.098,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,sales,81,0.3176,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,marketing,78,0.3059,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,software-engineering,29,0.1137,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,customer-success,21,0.0824,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,operations,12,0.0471,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,ai-ml,7,0.0275,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,devops-sre,7,0.0275,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,data,6,0.0235,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,product,6,0.0235,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,other,3,0.0118,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,finance,2,0.0078,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,legal,2,0.0078,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,role_family,design,1,0.0039,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,senior,76,0.298,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,unknown,70,0.2745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,mid,42,0.1647,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,junior,17,0.0667,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,director,14,0.0549,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,lead,12,0.0471,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,manager,10,0.0392,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,intern,5,0.0196,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,staff,5,0.0196,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,seniority,principal,4,0.0157,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,remote_policy,hybrid,92,0.3608,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,remote_policy,remote,72,0.2824,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,remote_policy,onsite,58,0.2275,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,remote_policy,unknown,33,0.1294,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,salary_yearly,USD p25,139500,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,salary_yearly,USD median,166500,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,salary_yearly,USD p75,207500,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,postings_with_ai_tool_mention,140,0.549,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,ai-tools-usage,107,0.4196,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,ai-agents,68,0.2667,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,llm-usage,49,0.1922,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+HubSpot,2026-12-15,ai_mentions,ai-assisted-coding,21,0.0824,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

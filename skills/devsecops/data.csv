@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+DevSecOps,2026-12-15,overview,postings_mentioning_skill,402,0.0109,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,employers,distinct_employers,98,,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,employers,largest_employer_share,0.2512,0.2512,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,CI/CD,195,0.4851,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Application Security,141,0.3507,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,AWS,141,0.3507,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Python,131,0.3259,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Cloud Architecture,129,0.3209,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Kubernetes,122,0.3035,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,AI Agents,119,0.296,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,GCP,102,0.2537,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Cloud Security,89,0.2214,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Incident Management,85,0.2114,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Azure,84,0.209,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,co_skill,Infrastructure as Code,84,0.209,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,sales,126,0.3134,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,security,119,0.296,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,software-engineering,57,0.1418,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,customer-success,27,0.0672,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,devops-sre,24,0.0597,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,marketing,11,0.0274,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,other,10,0.0249,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,operations,9,0.0224,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,people,7,0.0174,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,product,7,0.0174,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,ai-ml,2,0.005,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,finance,2,0.005,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,role_family,data,1,0.0025,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,senior,142,0.3532,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,unknown,102,0.2537,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,staff,36,0.0896,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,mid,31,0.0771,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,director,30,0.0746,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,manager,18,0.0448,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,principal,18,0.0448,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,lead,15,0.0373,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,junior,9,0.0224,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,seniority,intern,1,0.0025,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,remote_policy,remote,193,0.4801,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,remote_policy,hybrid,116,0.2886,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,remote_policy,unknown,57,0.1418,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,remote_policy,onsite,36,0.0896,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,salary_yearly,USD p25,155300,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,salary_yearly,USD median,195000,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,salary_yearly,USD p75,228300,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,postings_with_ai_tool_mention,210,0.5224,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,ai-tools-usage,123,0.306,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,ai-agents,122,0.3035,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,llm-usage,97,0.2413,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DevSecOps,2026-12-15,ai_mentions,ai-assisted-coding,41,0.102,402,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

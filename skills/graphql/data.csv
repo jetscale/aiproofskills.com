@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+GraphQL,2026-12-15,overview,postings_mentioning_skill,345,0.0093,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,employers,distinct_employers,86,,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,employers,largest_employer_share,0.1507,0.1507,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,CI/CD,178,0.5159,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,Observability,163,0.4725,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,REST APIs,163,0.4725,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,AI Agents,159,0.4609,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,React,158,0.458,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,Python,147,0.4261,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,TypeScript,141,0.4087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,Distributed Systems,134,0.3884,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,AWS,129,0.3739,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,LLMs,125,0.3623,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,PostgreSQL,118,0.342,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,co_skill,JavaScript,113,0.3275,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,software-engineering,231,0.6696,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,sales,61,0.1768,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,ai-ml,20,0.058,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,devops-sre,12,0.0348,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,product,9,0.0261,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,security,5,0.0145,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,data,2,0.0058,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,customer-success,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,finance,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,marketing,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,operations,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,role_family,other,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,senior,165,0.4783,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,staff,72,0.2087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,mid,42,0.1217,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,unknown,29,0.0841,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,manager,13,0.0377,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,principal,12,0.0348,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,intern,5,0.0145,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,director,3,0.0087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,lead,3,0.0087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,seniority,junior,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,remote_policy,remote,125,0.3623,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,remote_policy,hybrid,124,0.3594,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,remote_policy,unknown,55,0.1594,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,remote_policy,onsite,41,0.1188,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,salary_yearly,USD p25,185266,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,salary_yearly,USD median,215000,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,salary_yearly,USD p75,240000,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,postings_with_ai_tool_mention,273,0.7913,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,ai-tools-usage,204,0.5913,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,llm-usage,180,0.5217,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,ai-agents,163,0.4725,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GraphQL,2026-12-15,ai_mentions,ai-assisted-coding,112,0.3246,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

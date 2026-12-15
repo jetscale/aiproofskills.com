@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+EDR,2026-12-15,overview,postings_mentioning_skill,336,0.0091,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,employers,distinct_employers,109,,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,employers,largest_employer_share,0.1488,0.1488,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,SIEM,169,0.503,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,IAM,147,0.4375,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Python,144,0.4286,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Incident Management,133,0.3958,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,AWS,94,0.2798,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Malware Analysis,94,0.2798,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,GCP,77,0.2292,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,AI Agents,72,0.2143,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Cloud Security,69,0.2054,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Azure,64,0.1905,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,CI/CD,60,0.1786,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,co_skill,Cloud Architecture,58,0.1726,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,security,151,0.4494,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,sales,89,0.2649,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,software-engineering,35,0.1042,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,devops-sre,19,0.0565,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,customer-success,15,0.0446,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,operations,8,0.0238,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,product,7,0.0208,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,marketing,4,0.0119,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,finance,3,0.0089,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,other,3,0.0089,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,role_family,ai-ml,2,0.006,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,senior,112,0.3333,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,unknown,84,0.25,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,mid,38,0.1131,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,staff,38,0.1131,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,manager,19,0.0565,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,lead,14,0.0417,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,director,13,0.0387,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,principal,11,0.0327,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,junior,5,0.0149,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,seniority,intern,2,0.006,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,remote_policy,remote,129,0.3839,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,remote_policy,hybrid,125,0.372,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,remote_policy,onsite,44,0.131,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,remote_policy,unknown,38,0.1131,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,salary_yearly,USD p25,170625,,190,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,salary_yearly,USD median,205434,,190,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,salary_yearly,USD p75,259450,,190,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,postings_with_ai_tool_mention,164,0.4881,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,ai-tools-usage,121,0.3601,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,ai-agents,75,0.2232,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,llm-usage,65,0.1935,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+EDR,2026-12-15,ai_mentions,ai-assisted-coding,47,0.1399,336,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

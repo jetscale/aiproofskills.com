@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+SIEM,2026-12-15,overview,postings_mentioning_skill,306,0.0083,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,employers,distinct_employers,107,,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,employers,largest_employer_share,0.219,0.219,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,EDR,169,0.5523,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Incident Management,148,0.4837,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Python,138,0.451,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,AWS,132,0.4314,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Malware Analysis,124,0.4052,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,GCP,102,0.3333,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Cloud Security,91,0.2974,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Azure,90,0.2941,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Cloud Architecture,82,0.268,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,IAM,80,0.2614,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Observability,78,0.2549,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,co_skill,Kubernetes,67,0.219,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,security,163,0.5327,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,sales,94,0.3072,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,software-engineering,25,0.0817,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,product,10,0.0327,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,devops-sre,5,0.0163,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,other,4,0.0131,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,ai-ml,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,customer-success,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,finance,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,marketing,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,role_family,operations,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,senior,128,0.4183,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,unknown,66,0.2157,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,mid,40,0.1307,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,staff,29,0.0948,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,principal,12,0.0392,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,manager,10,0.0327,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,lead,9,0.0294,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,director,8,0.0261,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,junior,3,0.0098,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,seniority,intern,1,0.0033,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,remote_policy,remote,128,0.4183,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,remote_policy,hybrid,107,0.3497,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,remote_policy,onsite,52,0.1699,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,remote_policy,unknown,19,0.0621,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,salary_yearly,USD p25,169200,,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,salary_yearly,USD median,198800,,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,salary_yearly,USD p75,243750,,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,postings_with_ai_tool_mention,141,0.4608,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,ai-tools-usage,93,0.3039,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,llm-usage,64,0.2092,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,ai-agents,62,0.2026,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SIEM,2026-12-15,ai_mentions,ai-assisted-coding,37,0.1209,306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

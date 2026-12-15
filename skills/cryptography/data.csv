@@ -1,0 +1,55 @@
+skill,snapshot,section,label,value,share,n,license
+Cryptography,2026-12-15,overview,postings_mentioning_skill,656,0.0177,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,employers,distinct_employers,141,,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,employers,largest_employer_share,0.154,0.154,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Python,332,0.5061,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,AWS,262,0.3994,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Go,255,0.3887,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Distributed Systems,228,0.3476,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Kubernetes,228,0.3476,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Cloud Architecture,224,0.3415,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,CI/CD,201,0.3064,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Observability,194,0.2957,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Infrastructure as Code,190,0.2896,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Incident Management,189,0.2881,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,IAM,186,0.2835,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,co_skill,Terraform,175,0.2668,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,software-engineering,241,0.3674,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,security,157,0.2393,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,sales,90,0.1372,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,devops-sre,85,0.1296,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,other,20,0.0305,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,customer-success,19,0.029,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,product,19,0.029,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,ai-ml,8,0.0122,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,operations,7,0.0107,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,data,5,0.0076,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,finance,2,0.003,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,legal,2,0.003,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,role_family,design,1,0.0015,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,senior,317,0.4832,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,staff,108,0.1646,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,unknown,78,0.1189,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,mid,54,0.0823,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,principal,50,0.0762,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,manager,25,0.0381,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,director,9,0.0137,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,intern,5,0.0076,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,junior,5,0.0076,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,seniority,lead,5,0.0076,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,remote_policy,hybrid,277,0.4223,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,remote_policy,remote,172,0.2622,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,remote_policy,unknown,116,0.1768,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,remote_policy,onsite,91,0.1387,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,USD p25,187150,,328,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,USD median,222500,,328,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,USD p75,262625,,328,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,EUR p25,74000,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,EUR median,86500,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,salary_yearly,EUR p75,136156,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,postings_with_ai_tool_mention,368,0.561,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,ai-tools-usage,276,0.4207,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,ai-agents,164,0.25,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,llm-usage,163,0.2485,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cryptography,2026-12-15,ai_mentions,ai-assisted-coding,89,0.1357,656,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

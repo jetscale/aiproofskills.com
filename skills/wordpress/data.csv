@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+WordPress,2026-12-15,overview,postings_mentioning_skill,133,0.0036,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,employers,distinct_employers,53,,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,employers,largest_employer_share,0.3534,0.3534,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,Salesforce,58,0.4361,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,JavaScript,35,0.2632,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,SEO,31,0.2331,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,A/B Testing,29,0.218,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,CI/CD,27,0.203,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,React,25,0.188,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,TypeScript,24,0.1805,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,REST APIs,22,0.1654,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,Figma,20,0.1504,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,AI Agents,18,0.1353,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,CSS,18,0.1353,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,co_skill,Next.js,17,0.1278,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,sales,41,0.3083,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,software-engineering,34,0.2556,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,marketing,17,0.1278,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,customer-success,14,0.1053,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,design,12,0.0902,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,ai-ml,4,0.0301,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,data,3,0.0226,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,product,2,0.015,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,devops-sre,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,finance,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,operations,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,other,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,people,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,role_family,security,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,senior,50,0.3759,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,mid,36,0.2707,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,unknown,16,0.1203,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,staff,14,0.1053,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,director,6,0.0451,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,lead,5,0.0376,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,intern,3,0.0226,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,junior,2,0.015,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,seniority,manager,1,0.0075,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,remote_policy,hybrid,56,0.4211,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,remote_policy,unknown,34,0.2556,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,remote_policy,onsite,23,0.1729,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,remote_policy,remote,20,0.1504,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,salary_yearly,USD p25,122500,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,salary_yearly,USD median,157500,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,salary_yearly,USD p75,205977,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,postings_with_ai_tool_mention,53,0.3985,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,ai-tools-usage,40,0.3008,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,llm-usage,21,0.1579,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,ai-agents,20,0.1504,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+WordPress,2026-12-15,ai_mentions,ai-assisted-coding,20,0.1504,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

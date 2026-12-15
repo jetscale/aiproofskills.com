@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+Angular,2026-12-15,overview,postings_mentioning_skill,121,0.0033,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,employers,distinct_employers,41,,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,employers,largest_employer_share,0.157,0.157,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,React,78,0.6446,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,JavaScript,70,0.5785,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,Java,62,0.5124,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,AWS,58,0.4793,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,TypeScript,55,0.4545,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,REST APIs,53,0.438,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,CI/CD,50,0.4132,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,Python,44,0.3636,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,Agile,43,0.3554,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,Kubernetes,43,0.3554,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,Vue.js,43,0.3554,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,co_skill,SQL,39,0.3223,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,software-engineering,104,0.8595,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,sales,5,0.0413,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,ai-ml,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,marketing,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,other,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,devops-sre,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,role_family,product,1,0.0083,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,senior,51,0.4215,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,mid,22,0.1818,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,staff,14,0.1157,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,unknown,12,0.0992,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,principal,9,0.0744,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,lead,5,0.0413,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,intern,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,manager,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,seniority,junior,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,remote_policy,hybrid,52,0.4298,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,remote_policy,remote,31,0.2562,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,remote_policy,onsite,20,0.1653,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,remote_policy,unknown,18,0.1488,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,salary_yearly,USD p25,147750,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,salary_yearly,USD median,180000,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,salary_yearly,USD p75,214988,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,postings_with_ai_tool_mention,55,0.4545,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,ai-tools-usage,42,0.3471,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,llm-usage,29,0.2397,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,ai-assisted-coding,28,0.2314,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Angular,2026-12-15,ai_mentions,ai-agents,25,0.2066,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

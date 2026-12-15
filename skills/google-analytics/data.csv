@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Google Analytics,2026-12-15,overview,postings_mentioning_skill,115,0.0031,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,employers,distinct_employers,71,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,employers,largest_employer_share,0.0609,0.0609,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,A/B Testing,57,0.4957,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,SEO,38,0.3304,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Data Visualization,30,0.2609,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Amplitude,29,0.2522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Looker,29,0.2522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Google Ads,28,0.2435,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,SQL,28,0.2435,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Salesforce,24,0.2087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Data Pipelines,23,0.2,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Generative AI,22,0.1913,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Python,21,0.1826,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,co_skill,Data Governance,20,0.1739,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,marketing,53,0.4609,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,data,15,0.1304,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,software-engineering,15,0.1304,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,design,8,0.0696,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,ai-ml,6,0.0522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,devops-sre,4,0.0348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,product,4,0.0348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,sales,4,0.0348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,other,3,0.0261,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,operations,2,0.0174,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,role_family,customer-success,1,0.0087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,senior,58,0.5043,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,unknown,13,0.113,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,mid,12,0.1043,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,director,7,0.0609,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,lead,6,0.0522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,staff,6,0.0522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,manager,5,0.0435,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,junior,4,0.0348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,intern,3,0.0261,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,seniority,principal,1,0.0087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,remote_policy,hybrid,58,0.5043,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,remote_policy,remote,29,0.2522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,remote_policy,onsite,14,0.1217,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,remote_policy,unknown,14,0.1217,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,salary_yearly,USD p25,135325,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,salary_yearly,USD median,161875,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,salary_yearly,USD p75,199688,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,postings_with_ai_tool_mention,70,0.6087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,ai-tools-usage,60,0.5217,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,llm-usage,34,0.2957,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,ai-assisted-coding,20,0.1739,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Google Analytics,2026-12-15,ai_mentions,ai-agents,19,0.1652,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

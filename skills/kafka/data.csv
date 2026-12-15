@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Kafka,2026-12-15,overview,postings_mentioning_skill,747,0.0202,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,employers,distinct_employers,162,,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,employers,largest_employer_share,0.0817,0.0817,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Kubernetes,451,0.6037,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Python,432,0.5783,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Distributed Systems,412,0.5515,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,AWS,404,0.5408,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Java,346,0.4632,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Observability,320,0.4284,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Data Pipelines,271,0.3628,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Go,264,0.3534,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Machine Learning,258,0.3454,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,SQL,253,0.3387,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,GCP,251,0.336,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,co_skill,Incident Management,230,0.3079,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,software-engineering,456,0.6104,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,sales,101,0.1352,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,devops-sre,63,0.0843,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,ai-ml,58,0.0776,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,data,32,0.0428,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,security,14,0.0187,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,customer-success,10,0.0134,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,product,7,0.0094,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,other,4,0.0054,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,finance,1,0.0013,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,role_family,operations,1,0.0013,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,senior,373,0.4993,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,staff,129,0.1727,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,mid,74,0.0991,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,unknown,60,0.0803,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,manager,45,0.0602,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,principal,22,0.0295,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,lead,18,0.0241,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,junior,12,0.0161,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,director,10,0.0134,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,seniority,intern,4,0.0054,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,remote_policy,hybrid,331,0.4431,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,remote_policy,remote,224,0.2999,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,remote_policy,unknown,114,0.1526,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,remote_policy,onsite,78,0.1044,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,salary_yearly,USD p25,174657,,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,salary_yearly,USD median,206500,,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,salary_yearly,USD p75,239250,,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,postings_with_ai_tool_mention,435,0.5823,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,ai-tools-usage,266,0.3561,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,llm-usage,249,0.3333,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,ai-agents,177,0.2369,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kafka,2026-12-15,ai_mentions,ai-assisted-coding,147,0.1968,747,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

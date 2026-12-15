@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+Splunk,2026-12-15,overview,postings_mentioning_skill,199,0.0054,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,employers,distinct_employers,58,,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,employers,largest_employer_share,0.1457,0.1457,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,AWS,134,0.6734,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Incident Management,113,0.5678,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Python,107,0.5377,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,GCP,84,0.4221,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Observability,82,0.4121,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,CI/CD,80,0.402,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Azure,76,0.3819,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Kubernetes,72,0.3618,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,SRE,66,0.3317,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Datadog,62,0.3116,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,Cloud Architecture,61,0.3065,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,co_skill,IAM,61,0.3065,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,software-engineering,73,0.3668,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,security,48,0.2412,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,devops-sre,28,0.1407,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,sales,19,0.0955,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,customer-success,16,0.0804,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,other,10,0.0503,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,operations,2,0.0101,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,product,2,0.0101,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,role_family,data,1,0.005,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,senior,94,0.4724,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,staff,35,0.1759,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,unknown,31,0.1558,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,mid,25,0.1256,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,lead,5,0.0251,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,manager,4,0.0201,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,principal,4,0.0201,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,seniority,junior,1,0.005,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,remote_policy,hybrid,87,0.4372,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,remote_policy,remote,48,0.2412,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,remote_policy,onsite,36,0.1809,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,remote_policy,unknown,28,0.1407,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,salary_yearly,USD p25,161450,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,salary_yearly,USD median,199300,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,salary_yearly,USD p75,215125,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,postings_with_ai_tool_mention,102,0.5126,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,ai-tools-usage,69,0.3467,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,llm-usage,41,0.206,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,ai-agents,30,0.1508,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Splunk,2026-12-15,ai_mentions,ai-assisted-coding,25,0.1256,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

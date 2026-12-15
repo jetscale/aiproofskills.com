@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Network Security,2026-12-15,overview,postings_mentioning_skill,554,0.015,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,employers,distinct_employers,130,,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,employers,largest_employer_share,0.2076,0.2076,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Python,262,0.4729,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,AWS,209,0.3773,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Infrastructure as Code,175,0.3159,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Linux,169,0.3051,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Terraform,169,0.3051,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Zero Trust,168,0.3032,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Cryptography,167,0.3014,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Cloud Architecture,163,0.2942,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Azure,154,0.278,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,Incident Management,152,0.2744,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,IAM,145,0.2617,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,co_skill,GCP,141,0.2545,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,sales,136,0.2455,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,security,107,0.1931,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,software-engineering,101,0.1823,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,devops-sre,95,0.1715,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,customer-success,50,0.0903,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,operations,19,0.0343,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,other,16,0.0289,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,product,10,0.0181,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,ai-ml,5,0.009,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,marketing,5,0.009,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,finance,4,0.0072,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,legal,4,0.0072,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,role_family,design,2,0.0036,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,senior,302,0.5451,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,mid,74,0.1336,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,unknown,65,0.1173,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,staff,44,0.0794,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,principal,25,0.0451,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,junior,13,0.0235,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,lead,10,0.0181,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,manager,10,0.0181,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,director,9,0.0162,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,seniority,intern,2,0.0036,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,remote_policy,hybrid,269,0.4856,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,remote_policy,remote,115,0.2076,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,remote_policy,onsite,95,0.1715,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,remote_policy,unknown,75,0.1354,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,salary_yearly,USD p25,174250,,233,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,salary_yearly,USD median,202483,,233,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,salary_yearly,USD p75,250750,,233,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,postings_with_ai_tool_mention,284,0.5126,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,ai-tools-usage,220,0.3971,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,llm-usage,163,0.2942,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,ai-agents,109,0.1968,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Network Security,2026-12-15,ai_mentions,rag-retrieval,60,0.1083,554,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

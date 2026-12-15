@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Workday,2026-12-15,overview,postings_mentioning_skill,629,0.017,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,employers,distinct_employers,155,,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,employers,largest_employer_share,0.0493,0.0493,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Excel,119,0.1892,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Salesforce,116,0.1844,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,AI Agents,94,0.1494,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,SAP,92,0.1463,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Data Visualization,89,0.1415,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Data Governance,85,0.1351,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,NetSuite,83,0.132,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,SQL,83,0.132,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Python,80,0.1272,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Agile,68,0.1081,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Jira,60,0.0954,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,co_skill,Oracle Database,58,0.0922,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,people,159,0.2528,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,finance,99,0.1574,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,software-engineering,97,0.1542,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,sales,60,0.0954,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,operations,49,0.0779,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,other,37,0.0588,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,ai-ml,28,0.0445,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,data,24,0.0382,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,customer-success,17,0.027,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,product,16,0.0254,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,design,11,0.0175,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,devops-sre,11,0.0175,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,marketing,9,0.0143,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,legal,6,0.0095,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,role_family,security,6,0.0095,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,senior,257,0.4086,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,mid,100,0.159,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,unknown,82,0.1304,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,lead,59,0.0938,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,director,42,0.0668,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,staff,29,0.0461,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,manager,27,0.0429,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,junior,25,0.0397,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,intern,5,0.0079,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,seniority,principal,3,0.0048,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,remote_policy,hybrid,334,0.531,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,remote_policy,remote,118,0.1876,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,remote_policy,onsite,95,0.151,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,remote_policy,unknown,82,0.1304,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,salary_yearly,USD p25,122500,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,salary_yearly,USD median,168875,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,salary_yearly,USD p75,212500,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,postings_with_ai_tool_mention,335,0.5326,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,ai-tools-usage,284,0.4515,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,llm-usage,110,0.1749,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,ai-agents,102,0.1622,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Workday,2026-12-15,ai_mentions,ai-assisted-coding,27,0.0429,629,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

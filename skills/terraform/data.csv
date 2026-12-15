@@ -1,0 +1,55 @@
+skill,snapshot,section,label,value,share,n,license
+Terraform,2026-12-15,overview,postings_mentioning_skill,1266,0.0342,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,employers,distinct_employers,245,,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,employers,largest_employer_share,0.06,0.06,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,AWS,916,0.7235,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Infrastructure as Code,830,0.6556,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Kubernetes,830,0.6556,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Python,805,0.6359,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,CI/CD,662,0.5229,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Observability,610,0.4818,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,GCP,586,0.4629,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Incident Management,577,0.4558,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Cloud Architecture,576,0.455,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Go,565,0.4463,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Azure,435,0.3436,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,co_skill,Distributed Systems,410,0.3239,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,software-engineering,532,0.4202,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,devops-sre,363,0.2867,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,security,148,0.1169,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,sales,68,0.0537,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,ai-ml,66,0.0521,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,data,35,0.0276,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,customer-success,18,0.0142,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,other,12,0.0095,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,operations,11,0.0087,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,marketing,7,0.0055,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,product,4,0.0032,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,design,1,0.0008,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,role_family,finance,1,0.0008,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,senior,633,0.5,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,staff,184,0.1453,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,unknown,163,0.1288,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,mid,132,0.1043,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,manager,63,0.0498,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,principal,39,0.0308,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,lead,29,0.0229,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,director,11,0.0087,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,junior,9,0.0071,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,seniority,intern,3,0.0024,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,remote_policy,hybrid,547,0.4321,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,remote_policy,remote,364,0.2875,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,remote_policy,onsite,182,0.1438,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,remote_policy,unknown,173,0.1367,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,USD p25,178427,,578,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,USD median,211500,,578,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,USD p75,245000,,578,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,EUR p25,78500,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,EUR median,95000,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,salary_yearly,EUR p75,120500,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,postings_with_ai_tool_mention,703,0.5553,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,ai-tools-usage,457,0.361,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,ai-agents,362,0.2859,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,llm-usage,349,0.2757,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Terraform,2026-12-15,ai_mentions,ai-assisted-coding,217,0.1714,1266,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,58 @@
+skill,snapshot,section,label,value,share,n,license
+React,2026-12-15,overview,postings_mentioning_skill,1306,0.0353,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,employers,distinct_employers,232,,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,employers,largest_employer_share,0.0398,0.0398,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,TypeScript,862,0.66,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,Python,492,0.3767,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,AI Agents,459,0.3515,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,AWS,438,0.3354,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,JavaScript,400,0.3063,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,Java,349,0.2672,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,LLMs,346,0.2649,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,Go,339,0.2596,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,Observability,335,0.2565,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,CI/CD,322,0.2466,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,PostgreSQL,322,0.2466,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,co_skill,Kubernetes,297,0.2274,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,software-engineering,999,0.7649,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,ai-ml,100,0.0766,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,design,43,0.0329,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,devops-sre,34,0.026,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,sales,24,0.0184,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,security,24,0.0184,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,customer-success,21,0.0161,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,product,21,0.0161,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,marketing,16,0.0123,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,data,8,0.0061,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,other,8,0.0061,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,people,5,0.0038,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,role_family,operations,3,0.0023,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,senior,503,0.3851,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,staff,213,0.1631,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,mid,197,0.1508,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,unknown,135,0.1034,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,manager,64,0.049,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,intern,52,0.0398,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,junior,51,0.0391,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,principal,43,0.0329,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,lead,38,0.0291,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,seniority,director,10,0.0077,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,remote_policy,hybrid,562,0.4303,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,remote_policy,remote,343,0.2626,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,remote_policy,onsite,236,0.1807,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,remote_policy,unknown,165,0.1263,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,USD p25,169825,,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,USD median,206150,,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,USD p75,240825,,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,EUR p25,72050,,52,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,EUR median,102500,,52,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,EUR p75,148250,,52,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,GBP p25,115000,,37,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,GBP median,198500,,37,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,salary_yearly,GBP p75,232500,,37,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,postings_with_ai_tool_mention,849,0.6501,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,ai-tools-usage,534,0.4089,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,ai-agents,484,0.3706,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,llm-usage,438,0.3354,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React,2026-12-15,ai_mentions,ai-assisted-coding,302,0.2312,1306,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

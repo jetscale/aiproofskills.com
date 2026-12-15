@@ -1,0 +1,55 @@
+skill,snapshot,section,label,value,share,n,license
+Serverless,2026-12-15,overview,postings_mentioning_skill,302,0.0082,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,employers,distinct_employers,75,,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,employers,largest_employer_share,0.2285,0.2285,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,AWS,156,0.5166,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Distributed Systems,133,0.4404,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Observability,128,0.4238,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Cloud Architecture,124,0.4106,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Kubernetes,119,0.394,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,GCP,116,0.3841,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Python,112,0.3709,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,CI/CD,102,0.3377,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Go,99,0.3278,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Azure,94,0.3113,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Incident Management,88,0.2914,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,co_skill,Terraform,86,0.2848,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,software-engineering,148,0.4901,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,sales,37,0.1225,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,devops-sre,33,0.1093,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,ai-ml,27,0.0894,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,security,14,0.0464,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,customer-success,13,0.043,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,data,11,0.0364,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,product,7,0.0232,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,other,6,0.0199,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,design,2,0.0066,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,finance,2,0.0066,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,marketing,1,0.0033,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,role_family,operations,1,0.0033,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,senior,139,0.4603,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,unknown,39,0.1291,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,principal,36,0.1192,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,mid,23,0.0762,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,staff,23,0.0762,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,director,13,0.043,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,lead,13,0.043,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,manager,11,0.0364,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,intern,3,0.0099,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,seniority,junior,2,0.0066,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,remote_policy,remote,121,0.4007,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,remote_policy,hybrid,100,0.3311,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,remote_policy,unknown,42,0.1391,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,remote_policy,onsite,39,0.1291,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,USD p25,185625,,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,USD median,227850,,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,USD p75,250000,,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,EUR p25,74575,,46,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,EUR median,88575,,46,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,salary_yearly,EUR p75,110625,,46,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,postings_with_ai_tool_mention,208,0.6887,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,ai-tools-usage,154,0.5099,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,ai-agents,84,0.2781,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,llm-usage,79,0.2616,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Serverless,2026-12-15,ai_mentions,ai-assisted-coding,56,0.1854,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

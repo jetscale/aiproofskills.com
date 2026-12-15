@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+PHP,2026-12-15,overview,postings_mentioning_skill,109,0.0029,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,employers,distinct_employers,38,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,employers,largest_employer_share,0.156,0.156,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Python,85,0.7798,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Java,71,0.6514,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Go,55,0.5046,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Node.js,53,0.4862,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Ruby,53,0.4862,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,JavaScript,52,0.4771,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,React,37,0.3394,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,CI/CD,33,0.3028,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,C#,31,0.2844,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,TypeScript,31,0.2844,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,AWS,30,0.2752,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,co_skill,Observability,26,0.2385,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,software-engineering,44,0.4037,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,sales,29,0.2661,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,customer-success,20,0.1835,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,devops-sre,5,0.0459,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,other,5,0.0459,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,ai-ml,3,0.0275,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,design,1,0.0092,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,marketing,1,0.0092,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,role_family,security,1,0.0092,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,senior,49,0.4495,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,unknown,21,0.1927,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,mid,20,0.1835,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,staff,10,0.0917,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,junior,3,0.0275,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,intern,2,0.0183,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,manager,2,0.0183,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,lead,1,0.0092,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,seniority,principal,1,0.0092,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,remote_policy,remote,48,0.4404,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,remote_policy,hybrid,45,0.4128,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,remote_policy,onsite,12,0.1101,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,remote_policy,unknown,4,0.0367,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,salary_yearly,USD p25,141850,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,salary_yearly,USD median,176569,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,salary_yearly,USD p75,205250,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,postings_with_ai_tool_mention,57,0.5229,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,ai-tools-usage,50,0.4587,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,ai-assisted-coding,27,0.2477,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,ai-agents,26,0.2385,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PHP,2026-12-15,ai_mentions,llm-usage,11,0.1009,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

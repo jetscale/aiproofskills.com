@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+MongoDB,2026-12-15,overview,postings_mentioning_skill,255,0.0069,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,employers,distinct_employers,56,,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,employers,largest_employer_share,0.1608,0.1608,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,PostgreSQL,125,0.4902,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,AWS,121,0.4745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Kubernetes,121,0.4745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,CI/CD,115,0.451,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Distributed Systems,100,0.3922,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Python,99,0.3882,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Java,96,0.3765,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Observability,94,0.3686,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,GCP,86,0.3373,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,AI Agents,83,0.3255,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Docker,78,0.3059,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,co_skill,Redis,78,0.3059,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,software-engineering,205,0.8039,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,ai-ml,19,0.0745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,devops-sre,15,0.0588,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,sales,5,0.0196,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,customer-success,4,0.0157,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,data,4,0.0157,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,finance,2,0.0078,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,role_family,security,1,0.0039,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,senior,112,0.4392,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,staff,46,0.1804,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,mid,29,0.1137,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,principal,20,0.0784,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,unknown,14,0.0549,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,lead,10,0.0392,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,manager,10,0.0392,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,junior,7,0.0275,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,director,5,0.0196,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,seniority,intern,2,0.0078,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,remote_policy,remote,98,0.3843,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,remote_policy,hybrid,93,0.3647,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,remote_policy,unknown,45,0.1765,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,remote_policy,onsite,19,0.0745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,salary_yearly,USD p25,166250,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,salary_yearly,USD median,197400,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,salary_yearly,USD p75,241906,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,postings_with_ai_tool_mention,169,0.6627,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,ai-tools-usage,121,0.4745,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,ai-agents,86,0.3373,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,llm-usage,62,0.2431,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MongoDB,2026-12-15,ai_mentions,ai-assisted-coding,42,0.1647,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+AI Safety,2026-12-15,overview,postings_mentioning_skill,546,0.0147,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,employers,distinct_employers,153,,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,employers,largest_employer_share,0.1557,0.1557,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,AI Agents,227,0.4158,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,LLMs,204,0.3736,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,Machine Learning,179,0.3278,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,Python,143,0.2619,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,Generative AI,122,0.2234,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,AWS,119,0.2179,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,Cloud Architecture,98,0.1795,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,GDPR,95,0.174,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,GCP,93,0.1703,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,MCP,90,0.1648,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,CI/CD,79,0.1447,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,co_skill,Azure,78,0.1429,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,ai-ml,117,0.2143,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,sales,89,0.163,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,software-engineering,80,0.1465,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,security,63,0.1154,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,legal,37,0.0678,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,operations,37,0.0678,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,other,28,0.0513,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,marketing,21,0.0385,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,product,17,0.0311,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,customer-success,13,0.0238,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,finance,13,0.0238,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,data,10,0.0183,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,people,9,0.0165,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,devops-sre,8,0.0147,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,role_family,design,4,0.0073,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,senior,216,0.3956,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,unknown,88,0.1612,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,director,62,0.1136,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,staff,54,0.0989,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,manager,40,0.0733,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,lead,25,0.0458,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,mid,25,0.0458,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,principal,19,0.0348,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,intern,13,0.0238,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,seniority,junior,4,0.0073,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,remote_policy,hybrid,288,0.5275,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,remote_policy,remote,142,0.2601,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,remote_policy,unknown,67,0.1227,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,remote_policy,onsite,49,0.0897,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,salary_yearly,USD p25,186250,,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,salary_yearly,USD median,240000,,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,salary_yearly,USD p75,312500,,302,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,postings_with_ai_tool_mention,441,0.8077,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,ai-tools-usage,305,0.5586,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,llm-usage,293,0.5366,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,ai-agents,238,0.4359,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Safety,2026-12-15,ai_mentions,ai-assisted-coding,101,0.185,546,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

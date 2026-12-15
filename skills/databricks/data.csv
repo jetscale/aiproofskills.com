@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Databricks,2026-12-15,overview,postings_mentioning_skill,447,0.0121,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,employers,distinct_employers,96,,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,employers,largest_employer_share,0.0694,0.0694,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Python,312,0.698,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,SQL,288,0.6443,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Data Pipelines,221,0.4944,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,AWS,178,0.3982,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Machine Learning,177,0.396,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Snowflake,169,0.3781,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Data Warehousing,157,0.3512,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Data Governance,144,0.3221,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,AI Agents,141,0.3154,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,LLMs,140,0.3132,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,Apache Spark,130,0.2908,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,co_skill,ETL,114,0.255,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,data,107,0.2394,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,software-engineering,96,0.2148,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,ai-ml,75,0.1678,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,sales,43,0.0962,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,product,29,0.0649,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,other,21,0.047,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,operations,19,0.0425,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,finance,17,0.038,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,security,13,0.0291,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,devops-sre,11,0.0246,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,marketing,10,0.0224,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,role_family,customer-success,6,0.0134,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,senior,178,0.3982,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,mid,60,0.1342,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,staff,48,0.1074,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,unknown,45,0.1007,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,manager,34,0.0761,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,lead,24,0.0537,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,junior,18,0.0403,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,director,16,0.0358,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,intern,12,0.0268,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,seniority,principal,12,0.0268,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,remote_policy,hybrid,235,0.5257,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,remote_policy,remote,115,0.2573,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,remote_policy,unknown,52,0.1163,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,remote_policy,onsite,45,0.1007,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,salary_yearly,USD p25,155500,,235,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,salary_yearly,USD median,189500,,235,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,salary_yearly,USD p75,234058,,235,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,postings_with_ai_tool_mention,270,0.604,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,ai-tools-usage,193,0.4318,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,llm-usage,180,0.4027,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,ai-agents,144,0.3221,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Databricks,2026-12-15,ai_mentions,ai-assisted-coding,75,0.1678,447,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,63 @@
+skill,snapshot,section,label,value,share,n,license
+AI Agents,2026-12-15,overview,postings_mentioning_skill,3948,0.1066,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,employers,distinct_employers,316,,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,employers,largest_employer_share,0.0309,0.0309,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,LLMs,1646,0.4169,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,Python,1448,0.3668,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,Machine Learning,972,0.2462,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,Observability,917,0.2323,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,AWS,869,0.2201,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,CI/CD,714,0.1809,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,Cloud Architecture,656,0.1662,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,TypeScript,640,0.1621,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,Distributed Systems,633,0.1603,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,MCP,632,0.1601,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,SQL,624,0.1581,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,co_skill,GCP,607,0.1537,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,software-engineering,1235,0.3128,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,ai-ml,713,0.1806,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,sales,455,0.1152,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,product,341,0.0864,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,security,257,0.0651,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,marketing,215,0.0545,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,operations,135,0.0342,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,customer-success,117,0.0296,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,data,106,0.0268,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,devops-sre,99,0.0251,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,design,95,0.0241,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,other,65,0.0165,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,finance,62,0.0157,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,people,31,0.0079,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,role_family,legal,22,0.0056,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,senior,1431,0.3625,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,unknown,551,0.1396,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,staff,493,0.1249,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,mid,361,0.0914,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,manager,278,0.0704,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,director,264,0.0669,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,lead,216,0.0547,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,principal,173,0.0438,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,junior,97,0.0246,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,seniority,intern,84,0.0213,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,remote_policy,hybrid,1707,0.4324,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,remote_policy,remote,1113,0.2819,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,remote_policy,onsite,605,0.1532,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,remote_policy,unknown,523,0.1325,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,USD p25,181850,,2126,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,USD median,218500,,2126,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,USD p75,265000,,2126,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,EUR p25,78500,,120,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,EUR median,104214,,120,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,EUR p75,148250,,120,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,GBP p25,114351,,70,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,GBP median,151250,,70,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,GBP p75,232500,,70,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,CAD p25,166125,,42,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,CAD median,193250,,42,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,salary_yearly,CAD p75,280000,,42,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,postings_with_ai_tool_mention,3945,0.9992,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,ai-agents,3938,0.9975,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,ai-tools-usage,2179,0.5519,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,llm-usage,1937,0.4906,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AI Agents,2026-12-15,ai_mentions,ai-assisted-coding,797,0.2019,3948,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

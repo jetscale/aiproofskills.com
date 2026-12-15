@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Data Modeling,2026-12-15,overview,postings_mentioning_skill,597,0.0161,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,employers,distinct_employers,179,,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,employers,largest_employer_share,0.0369,0.0369,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,SQL,342,0.5729,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Python,325,0.5444,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Data Pipelines,235,0.3936,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Observability,203,0.34,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,AWS,202,0.3384,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Data Governance,193,0.3233,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,AI Agents,187,0.3132,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Data Visualization,152,0.2546,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Data Warehousing,150,0.2513,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,Distributed Systems,148,0.2479,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,CI/CD,146,0.2446,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,co_skill,GCP,139,0.2328,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,software-engineering,253,0.4238,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,data,136,0.2278,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,ai-ml,50,0.0838,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,sales,37,0.062,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,customer-success,32,0.0536,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,product,25,0.0419,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,devops-sre,17,0.0285,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,other,17,0.0285,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,operations,15,0.0251,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,finance,6,0.0101,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,security,5,0.0084,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,people,2,0.0034,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,legal,1,0.0017,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,role_family,marketing,1,0.0017,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,senior,258,0.4322,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,staff,86,0.1441,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,mid,65,0.1089,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,unknown,64,0.1072,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,manager,35,0.0586,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,lead,32,0.0536,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,principal,24,0.0402,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,junior,14,0.0235,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,director,12,0.0201,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,seniority,intern,7,0.0117,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,remote_policy,hybrid,253,0.4238,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,remote_policy,remote,165,0.2764,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,remote_policy,unknown,98,0.1642,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,remote_policy,onsite,81,0.1357,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,salary_yearly,USD p25,162400,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,salary_yearly,USD median,194725,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,salary_yearly,USD p75,234663,,304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,postings_with_ai_tool_mention,363,0.608,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,ai-tools-usage,241,0.4037,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,ai-agents,193,0.3233,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,llm-usage,171,0.2864,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Modeling,2026-12-15,ai_mentions,ai-assisted-coding,120,0.201,597,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

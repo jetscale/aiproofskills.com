@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+SQL Server,2026-12-15,overview,postings_mentioning_skill,131,0.0035,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,employers,distinct_employers,37,,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,employers,largest_employer_share,0.1298,0.1298,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,SQL,125,0.9542,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,Azure,72,0.5496,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,AWS,68,0.5191,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,PostgreSQL,60,0.458,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,Python,59,0.4504,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,C#,45,0.3435,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,CI/CD,43,0.3282,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,Docker,42,0.3206,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,Kubernetes,42,0.3206,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,GCP,39,0.2977,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,.NET,38,0.2901,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,co_skill,Agile,38,0.2901,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,software-engineering,70,0.5344,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,sales,17,0.1298,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,ai-ml,10,0.0763,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,devops-sre,10,0.0763,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,data,9,0.0687,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,customer-success,6,0.0458,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,product,6,0.0458,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,finance,1,0.0076,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,marketing,1,0.0076,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,role_family,other,1,0.0076,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,senior,76,0.5802,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,staff,18,0.1374,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,unknown,11,0.084,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,mid,10,0.0763,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,principal,5,0.0382,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,manager,4,0.0305,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,junior,3,0.0229,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,intern,2,0.0153,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,seniority,lead,2,0.0153,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,remote_policy,hybrid,55,0.4198,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,remote_policy,unknown,36,0.2748,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,remote_policy,onsite,22,0.1679,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,remote_policy,remote,18,0.1374,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,salary_yearly,USD p25,155500,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,salary_yearly,USD median,183450,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,salary_yearly,USD p75,250489,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,postings_with_ai_tool_mention,63,0.4809,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,ai-tools-usage,50,0.3817,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,llm-usage,35,0.2672,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,ai-agents,26,0.1985,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SQL Server,2026-12-15,ai_mentions,rag-retrieval,25,0.1908,131,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

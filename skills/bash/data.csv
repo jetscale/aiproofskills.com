@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Bash,2026-12-15,overview,postings_mentioning_skill,503,0.0136,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,employers,distinct_employers,131,,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,employers,largest_employer_share,0.1471,0.1471,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Python,459,0.9125,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Linux,235,0.4672,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Terraform,213,0.4235,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,CI/CD,212,0.4215,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,AWS,206,0.4095,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Incident Management,192,0.3817,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Kubernetes,180,0.3579,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Infrastructure as Code,179,0.3559,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Cloud Architecture,170,0.338,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Go,170,0.338,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Observability,156,0.3101,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,co_skill,Azure,147,0.2922,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,software-engineering,142,0.2823,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,devops-sre,129,0.2565,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,sales,82,0.163,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,security,57,0.1133,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,customer-success,46,0.0915,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,ai-ml,18,0.0358,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,other,11,0.0219,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,operations,9,0.0179,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,data,5,0.0099,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,marketing,3,0.006,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,role_family,product,1,0.002,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,senior,273,0.5427,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,unknown,77,0.1531,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,mid,68,0.1352,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,staff,28,0.0557,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,lead,19,0.0378,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,principal,13,0.0258,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,manager,11,0.0219,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,junior,10,0.0199,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,intern,3,0.006,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,seniority,director,1,0.002,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,remote_policy,hybrid,226,0.4493,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,remote_policy,remote,101,0.2008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,remote_policy,onsite,97,0.1928,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,remote_policy,unknown,79,0.1571,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,salary_yearly,USD p25,155000,,222,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,salary_yearly,USD median,184750,,222,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,salary_yearly,USD p75,236500,,222,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,postings_with_ai_tool_mention,233,0.4632,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,ai-tools-usage,182,0.3618,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,llm-usage,129,0.2565,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,ai-agents,108,0.2147,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Bash,2026-12-15,ai_mentions,rag-retrieval,58,0.1153,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

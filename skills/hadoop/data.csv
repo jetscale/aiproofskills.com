@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+Hadoop,2026-12-15,overview,postings_mentioning_skill,106,0.0029,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,employers,distinct_employers,32,,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,employers,largest_employer_share,0.2736,0.2736,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Apache Spark,88,0.8302,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Python,72,0.6792,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Machine Learning,66,0.6226,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,AWS,61,0.5755,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,SQL,56,0.5283,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Data Pipelines,53,0.5,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Java,48,0.4528,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Azure,45,0.4245,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,ETL,45,0.4245,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,GCP,44,0.4151,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Data Warehousing,41,0.3868,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,co_skill,Kafka,38,0.3585,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,sales,38,0.3585,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,software-engineering,34,0.3208,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,ai-ml,11,0.1038,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,data,11,0.1038,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,customer-success,5,0.0472,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,devops-sre,4,0.0377,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,other,2,0.0189,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,role_family,product,1,0.0094,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,senior,48,0.4528,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,unknown,14,0.1321,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,staff,10,0.0943,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,mid,9,0.0849,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,director,6,0.0566,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,manager,6,0.0566,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,lead,4,0.0377,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,principal,4,0.0377,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,intern,3,0.0283,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,seniority,junior,2,0.0189,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,remote_policy,hybrid,33,0.3113,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,remote_policy,unknown,31,0.2925,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,remote_policy,remote,29,0.2736,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,remote_policy,onsite,13,0.1226,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,salary_yearly,USD p25,167500,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,salary_yearly,USD median,200500,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,salary_yearly,USD p75,232500,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,postings_with_ai_tool_mention,41,0.3868,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,ai-tools-usage,19,0.1792,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,llm-usage,19,0.1792,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,ai-assisted-coding,17,0.1604,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Hadoop,2026-12-15,ai_mentions,ai-agents,16,0.1509,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

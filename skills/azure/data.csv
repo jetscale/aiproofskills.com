@@ -1,0 +1,56 @@
+skill,snapshot,section,label,value,share,n,license
+Azure,2026-12-15,overview,postings_mentioning_skill,2084,0.0563,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,employers,distinct_employers,214,,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,employers,largest_employer_share,0.1185,0.1185,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,AWS,1908,0.9155,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,GCP,1695,0.8133,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Python,1027,0.4928,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Kubernetes,890,0.4271,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Cloud Architecture,885,0.4247,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Machine Learning,613,0.2941,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Observability,607,0.2913,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,CI/CD,594,0.285,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Incident Management,558,0.2678,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,Distributed Systems,530,0.2543,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,SQL,507,0.2433,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,co_skill,AI Agents,498,0.239,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,software-engineering,708,0.3397,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,sales,511,0.2452,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,devops-sre,213,0.1022,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,security,181,0.0869,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,ai-ml,171,0.0821,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,customer-success,99,0.0475,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,data,57,0.0274,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,operations,40,0.0192,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,other,36,0.0173,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,product,28,0.0134,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,finance,21,0.0101,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,legal,8,0.0038,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,marketing,7,0.0034,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,role_family,people,4,0.0019,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,senior,1046,0.5019,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,unknown,248,0.119,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,staff,237,0.1137,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,mid,228,0.1094,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,manager,98,0.047,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,principal,71,0.0341,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,lead,64,0.0307,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,director,62,0.0298,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,junior,23,0.011,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,seniority,intern,7,0.0034,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,remote_policy,hybrid,831,0.3988,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,remote_policy,remote,565,0.2711,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,remote_policy,unknown,414,0.1987,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,remote_policy,onsite,274,0.1315,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,USD p25,172125,,922,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,USD median,202491,,922,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,USD p75,234888,,922,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,EUR p25,74750,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,EUR median,92750,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,salary_yearly,EUR p75,111097,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1106,0.5307,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,ai-tools-usage,725,0.3479,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,llm-usage,559,0.2682,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,ai-agents,514,0.2466,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Azure,2026-12-15,ai_mentions,ai-assisted-coding,249,0.1195,2084,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

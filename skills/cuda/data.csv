@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+CUDA,2026-12-15,overview,postings_mentioning_skill,146,0.0039,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,employers,distinct_employers,44,,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,employers,largest_employer_share,0.1096,0.1096,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Machine Learning,117,0.8014,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Python,88,0.6027,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,C++,78,0.5342,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,LLMs,63,0.4315,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,PyTorch,62,0.4247,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,vLLM,50,0.3425,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,MLOps,42,0.2877,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Distributed Systems,41,0.2808,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Kubernetes,35,0.2397,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Deep Learning,32,0.2192,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Multimodal Models,31,0.2123,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,co_skill,Observability,30,0.2055,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,ai-ml,79,0.5411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,software-engineering,59,0.4041,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,other,4,0.0274,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,data,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,devops-sre,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,operations,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,role_family,product,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,unknown,46,0.3151,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,senior,38,0.2603,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,staff,24,0.1644,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,mid,16,0.1096,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,principal,8,0.0548,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,manager,6,0.0411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,junior,3,0.0205,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,lead,3,0.0205,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,seniority,intern,2,0.0137,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,remote_policy,hybrid,79,0.5411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,remote_policy,onsite,30,0.2055,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,remote_policy,unknown,23,0.1575,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,remote_policy,remote,14,0.0959,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,salary_yearly,USD p25,223563,,94,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,salary_yearly,USD median,260025,,94,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,salary_yearly,USD p75,307625,,94,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,postings_with_ai_tool_mention,81,0.5548,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,llm-usage,70,0.4795,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,ai-agents,28,0.1918,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,ai-tools-usage,21,0.1438,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CUDA,2026-12-15,ai_mentions,rag-retrieval,5,0.0342,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

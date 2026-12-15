@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+Unreal Engine,2026-12-15,overview,postings_mentioning_skill,182,0.0049,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,employers,distinct_employers,13,,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,employers,largest_employer_share,0.4121,0.4121,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,C++,87,0.478,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Python,36,0.1978,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Adobe Creative Suite,25,0.1374,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Machine Learning,23,0.1264,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Unity,23,0.1264,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,AI Agents,20,0.1099,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,LLMs,19,0.1044,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,System Design,19,0.1044,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,C#,18,0.0989,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Agile,13,0.0714,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Go,13,0.0714,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,co_skill,Reinforcement Learning,11,0.0604,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,software-engineering,69,0.3791,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,other,56,0.3077,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,design,25,0.1374,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,ai-ml,24,0.1319,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,marketing,5,0.0275,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,operations,2,0.011,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,role_family,data,1,0.0055,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,senior,79,0.4341,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,unknown,25,0.1374,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,intern,14,0.0769,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,staff,14,0.0769,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,manager,12,0.0659,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,principal,12,0.0659,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,lead,11,0.0604,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,mid,11,0.0604,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,director,3,0.0165,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,seniority,junior,1,0.0055,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,remote_policy,unknown,137,0.7527,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,remote_policy,onsite,33,0.1813,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,remote_policy,remote,10,0.0549,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,remote_policy,hybrid,2,0.011,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,salary_yearly,USD p25,202712,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,salary_yearly,USD median,233694,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,salary_yearly,USD p75,252513,,43,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,postings_with_ai_tool_mention,59,0.3242,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,ai-tools-usage,26,0.1429,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,ai-assisted-coding,23,0.1264,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,llm-usage,21,0.1154,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unreal Engine,2026-12-15,ai_mentions,ai-agents,20,0.1099,182,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

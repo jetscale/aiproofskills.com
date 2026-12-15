@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Node.js,2026-12-15,overview,postings_mentioning_skill,550,0.0149,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,employers,distinct_employers,132,,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,employers,largest_employer_share,0.1418,0.1418,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,TypeScript,298,0.5418,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,Python,274,0.4982,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,React,271,0.4927,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,Kubernetes,213,0.3873,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,Java,206,0.3745,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,AWS,202,0.3673,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,JavaScript,177,0.3218,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,Distributed Systems,173,0.3145,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,AI Agents,164,0.2982,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,Go,160,0.2909,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,PostgreSQL,157,0.2855,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,co_skill,CI/CD,155,0.2818,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,software-engineering,351,0.6382,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,sales,97,0.1764,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,ai-ml,30,0.0545,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,devops-sre,19,0.0345,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,security,19,0.0345,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,customer-success,17,0.0309,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,marketing,6,0.0109,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,other,5,0.0091,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,product,5,0.0091,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,role_family,data,1,0.0018,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,senior,276,0.5018,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,mid,78,0.1418,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,staff,67,0.1218,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,unknown,47,0.0855,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,manager,26,0.0473,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,junior,15,0.0273,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,lead,14,0.0255,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,principal,12,0.0218,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,intern,8,0.0145,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,seniority,director,7,0.0127,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,remote_policy,hybrid,225,0.4091,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,remote_policy,remote,201,0.3655,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,remote_policy,unknown,67,0.1218,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,remote_policy,onsite,57,0.1036,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,USD p25,159750,,184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,USD median,196000,,184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,USD p75,226113,,184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,EUR p25,78850,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,EUR median,98750,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,salary_yearly,EUR p75,142863,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,postings_with_ai_tool_mention,367,0.6673,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,llm-usage,211,0.3836,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,ai-tools-usage,203,0.3691,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,ai-agents,170,0.3091,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Node.js,2026-12-15,ai_mentions,ai-assisted-coding,125,0.2273,550,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

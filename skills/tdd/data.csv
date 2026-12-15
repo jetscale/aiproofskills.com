@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+TDD,2026-12-15,overview,postings_mentioning_skill,169,0.0046,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,employers,distinct_employers,33,,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,employers,largest_employer_share,0.426,0.426,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,AWS,64,0.3787,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,CI/CD,59,0.3491,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Kubernetes,46,0.2722,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Agile,40,0.2367,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Python,39,0.2308,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Java,38,0.2249,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,REST APIs,37,0.2189,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Docker,30,0.1775,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,GCP,30,0.1775,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Machine Learning,30,0.1775,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,SQL,30,0.1775,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,co_skill,Test Automation,26,0.1538,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,software-engineering,70,0.4142,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,other,41,0.2426,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,customer-success,25,0.1479,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,operations,20,0.1183,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,ai-ml,8,0.0473,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,sales,3,0.0178,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,data,1,0.0059,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,role_family,devops-sre,1,0.0059,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,unknown,59,0.3491,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,senior,46,0.2722,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,director,26,0.1538,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,mid,11,0.0651,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,lead,10,0.0592,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,principal,8,0.0473,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,staff,6,0.0355,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,manager,2,0.0118,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,seniority,junior,1,0.0059,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,remote_policy,onsite,91,0.5385,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,remote_policy,hybrid,52,0.3077,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,remote_policy,unknown,15,0.0888,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,remote_policy,remote,11,0.0651,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,salary_yearly,USD p25,41600,,41,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,salary_yearly,USD median,150000,,41,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,salary_yearly,USD p75,174657,,41,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,postings_with_ai_tool_mention,37,0.2189,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,ai-tools-usage,24,0.142,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,ai-assisted-coding,22,0.1302,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,ai-agents,20,0.1183,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TDD,2026-12-15,ai_mentions,llm-usage,20,0.1183,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

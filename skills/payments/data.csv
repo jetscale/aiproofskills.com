@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Payments,2026-12-15,overview,postings_mentioning_skill,151,0.0041,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,employers,distinct_employers,67,,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,employers,largest_employer_share,0.1126,0.1126,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Distributed Systems,27,0.1788,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Observability,24,0.1589,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Excel,23,0.1523,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Fraud Detection,23,0.1523,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,SQL,23,0.1523,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Incident Management,18,0.1192,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Java,18,0.1192,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,AWS,16,0.106,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,AI Agents,15,0.0993,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Go,14,0.0927,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,NetSuite,14,0.0927,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,co_skill,Python,13,0.0861,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,software-engineering,48,0.3179,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,sales,24,0.1589,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,finance,19,0.1258,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,product,17,0.1126,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,operations,11,0.0728,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,legal,10,0.0662,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,customer-success,9,0.0596,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,other,5,0.0331,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,data,2,0.0132,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,devops-sre,2,0.0132,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,people,2,0.0132,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,design,1,0.0066,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,role_family,security,1,0.0066,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,senior,48,0.3179,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,unknown,28,0.1854,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,mid,16,0.106,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,junior,13,0.0861,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,manager,13,0.0861,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,staff,12,0.0795,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,lead,10,0.0662,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,director,7,0.0464,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,principal,3,0.0199,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,seniority,intern,1,0.0066,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,remote_policy,hybrid,55,0.3642,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,remote_policy,unknown,43,0.2848,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,remote_policy,remote,30,0.1987,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,remote_policy,onsite,23,0.1523,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,salary_yearly,USD p25,130750,,55,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,salary_yearly,USD median,196285,,55,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,salary_yearly,USD p75,235250,,55,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,postings_with_ai_tool_mention,42,0.2781,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,ai-tools-usage,26,0.1722,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,ai-agents,16,0.106,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,llm-usage,13,0.0861,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Payments,2026-12-15,ai_mentions,ai-assisted-coding,7,0.0464,151,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

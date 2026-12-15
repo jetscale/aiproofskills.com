@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Prometheus,2026-12-15,overview,postings_mentioning_skill,385,0.0104,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,employers,distinct_employers,114,,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,employers,largest_employer_share,0.0727,0.0727,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Grafana,321,0.8338,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Observability,310,0.8052,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Kubernetes,283,0.7351,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Incident Management,238,0.6182,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Python,235,0.6104,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,AWS,234,0.6078,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,SRE,204,0.5299,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Terraform,204,0.5299,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Go,199,0.5169,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Infrastructure as Code,182,0.4727,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,GCP,168,0.4364,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,co_skill,Cloud Architecture,158,0.4104,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,software-engineering,176,0.4571,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,devops-sre,164,0.426,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,ai-ml,16,0.0416,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,other,6,0.0156,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,security,6,0.0156,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,data,5,0.013,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,sales,4,0.0104,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,customer-success,3,0.0078,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,operations,2,0.0052,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,product,2,0.0052,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,role_family,marketing,1,0.0026,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,senior,193,0.5013,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,unknown,55,0.1429,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,staff,46,0.1195,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,mid,39,0.1013,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,principal,22,0.0571,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,manager,17,0.0442,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,lead,8,0.0208,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,director,4,0.0104,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,seniority,junior,1,0.0026,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,remote_policy,hybrid,151,0.3922,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,remote_policy,remote,128,0.3325,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,remote_policy,onsite,59,0.1532,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,remote_policy,unknown,47,0.1221,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,salary_yearly,USD p25,175000,,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,salary_yearly,USD median,211750,,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,salary_yearly,USD p75,241750,,169,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,postings_with_ai_tool_mention,206,0.5351,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,ai-tools-usage,141,0.3662,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,ai-agents,80,0.2078,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,llm-usage,75,0.1948,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prometheus,2026-12-15,ai_mentions,ai-assisted-coding,43,0.1117,385,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

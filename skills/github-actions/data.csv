@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+GitHub Actions,2026-12-15,overview,postings_mentioning_skill,264,0.0071,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,employers,distinct_employers,120,,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,employers,largest_employer_share,0.0871,0.0871,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,GitHub,235,0.8902,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,CI/CD,206,0.7803,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,AWS,177,0.6705,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Terraform,168,0.6364,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Python,132,0.5,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Kubernetes,130,0.4924,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,GCP,119,0.4508,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Observability,107,0.4053,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Docker,105,0.3977,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Infrastructure as Code,101,0.3826,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,Go,97,0.3674,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,co_skill,TypeScript,88,0.3333,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,software-engineering,142,0.5379,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,devops-sre,59,0.2235,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,ai-ml,16,0.0606,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,security,16,0.0606,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,customer-success,9,0.0341,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,data,7,0.0265,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,sales,7,0.0265,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,marketing,3,0.0114,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,other,2,0.0076,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,design,1,0.0038,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,finance,1,0.0038,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,role_family,operations,1,0.0038,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,senior,130,0.4924,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,mid,38,0.1439,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,staff,30,0.1136,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,unknown,29,0.1098,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,manager,14,0.053,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,lead,9,0.0341,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,principal,9,0.0341,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,junior,4,0.0152,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,seniority,director,1,0.0038,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,remote_policy,hybrid,102,0.3864,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,remote_policy,remote,75,0.2841,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,remote_policy,unknown,46,0.1742,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,remote_policy,onsite,41,0.1553,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,salary_yearly,USD p25,167500,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,salary_yearly,USD median,206300,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,salary_yearly,USD p75,232423,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,postings_with_ai_tool_mention,161,0.6098,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,ai-tools-usage,95,0.3598,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,ai-agents,83,0.3144,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,llm-usage,73,0.2765,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitHub Actions,2026-12-15,ai_mentions,ai-assisted-coding,69,0.2614,264,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

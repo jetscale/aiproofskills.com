@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+Stream Processing,2026-12-15,overview,postings_mentioning_skill,232,0.0063,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,employers,distinct_employers,84,,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,employers,largest_employer_share,0.2672,0.2672,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Kafka,152,0.6552,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Distributed Systems,140,0.6034,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Python,134,0.5776,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Java,125,0.5388,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Kubernetes,121,0.5216,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Data Pipelines,112,0.4828,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Machine Learning,105,0.4526,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,SQL,104,0.4483,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,AWS,98,0.4224,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Microservices,93,0.4009,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Data Warehousing,89,0.3836,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,co_skill,Observability,78,0.3362,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,software-engineering,112,0.4828,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,sales,70,0.3017,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,ai-ml,20,0.0862,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,data,13,0.056,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,devops-sre,9,0.0388,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,product,5,0.0216,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,operations,1,0.0043,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,other,1,0.0043,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,role_family,security,1,0.0043,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,senior,130,0.5603,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,staff,46,0.1983,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,mid,18,0.0776,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,principal,14,0.0603,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,unknown,9,0.0388,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,lead,6,0.0259,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,junior,5,0.0216,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,manager,3,0.0129,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,seniority,director,1,0.0043,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,remote_policy,hybrid,120,0.5172,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,remote_policy,unknown,41,0.1767,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,remote_policy,remote,38,0.1638,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,remote_policy,onsite,33,0.1422,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,salary_yearly,USD p25,167859,,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,salary_yearly,USD median,207000,,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,salary_yearly,USD p75,270000,,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,postings_with_ai_tool_mention,151,0.6509,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,llm-usage,96,0.4138,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,ai-tools-usage,73,0.3147,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,rag-retrieval,72,0.3103,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Stream Processing,2026-12-15,ai_mentions,ai-agents,43,0.1853,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

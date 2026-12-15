@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Elasticsearch,2026-12-15,overview,postings_mentioning_skill,307,0.0083,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,employers,distinct_employers,93,,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,employers,largest_employer_share,0.114,0.114,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Python,174,0.5668,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Kubernetes,163,0.5309,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,AWS,161,0.5244,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Observability,139,0.4528,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Cloud Architecture,124,0.4039,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Go,124,0.4039,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Java,118,0.3844,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Distributed Systems,117,0.3811,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,Incident Management,107,0.3485,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,GCP,106,0.3453,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,PostgreSQL,106,0.3453,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,co_skill,CI/CD,100,0.3257,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,software-engineering,183,0.5961,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,devops-sre,47,0.1531,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,ai-ml,22,0.0717,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,sales,16,0.0521,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,customer-success,13,0.0423,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,security,12,0.0391,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,other,5,0.0163,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,product,4,0.013,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,data,2,0.0065,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,operations,2,0.0065,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,role_family,design,1,0.0033,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,senior,111,0.3616,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,unknown,56,0.1824,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,staff,46,0.1498,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,mid,33,0.1075,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,manager,18,0.0586,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,junior,16,0.0521,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,intern,13,0.0423,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,lead,6,0.0195,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,principal,6,0.0195,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,seniority,director,2,0.0065,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,remote_policy,hybrid,141,0.4593,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,remote_policy,remote,78,0.2541,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,remote_policy,unknown,45,0.1466,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,remote_policy,onsite,43,0.1401,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,salary_yearly,USD p25,167500,,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,salary_yearly,USD median,189196,,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,salary_yearly,USD p75,230375,,106,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,postings_with_ai_tool_mention,168,0.5472,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,ai-tools-usage,107,0.3485,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,ai-agents,69,0.2248,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,ai-assisted-coding,62,0.202,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Elasticsearch,2026-12-15,ai_mentions,llm-usage,58,0.1889,307,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

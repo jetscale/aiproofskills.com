@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Snowflake,2026-12-15,overview,postings_mentioning_skill,787,0.0213,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,employers,distinct_employers,161,,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,employers,largest_employer_share,0.108,0.108,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,SQL,512,0.6506,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Python,430,0.5464,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Data Pipelines,324,0.4117,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Data Warehousing,316,0.4015,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,AWS,313,0.3977,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Data Governance,246,0.3126,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Machine Learning,215,0.2732,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,dbt,204,0.2592,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,GCP,203,0.2579,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,AI Agents,180,0.2287,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,Salesforce,174,0.2211,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,co_skill,BigQuery,171,0.2173,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,software-engineering,194,0.2465,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,sales,153,0.1944,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,data,149,0.1893,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,ai-ml,56,0.0712,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,customer-success,47,0.0597,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,finance,44,0.0559,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,operations,41,0.0521,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,devops-sre,32,0.0407,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,product,24,0.0305,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,marketing,17,0.0216,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,security,13,0.0165,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,other,8,0.0102,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,people,5,0.0064,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,role_family,legal,4,0.0051,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,senior,378,0.4803,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,mid,80,0.1017,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,staff,69,0.0877,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,unknown,62,0.0788,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,manager,60,0.0762,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,lead,44,0.0559,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,director,33,0.0419,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,junior,31,0.0394,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,principal,19,0.0241,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,seniority,intern,11,0.014,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,remote_policy,hybrid,314,0.399,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,remote_policy,remote,248,0.3151,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,remote_policy,unknown,145,0.1842,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,remote_policy,onsite,80,0.1017,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,salary_yearly,USD p25,166500,,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,salary_yearly,USD median,204350,,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,salary_yearly,USD p75,237250,,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,postings_with_ai_tool_mention,473,0.601,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,ai-tools-usage,310,0.3939,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,llm-usage,289,0.3672,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,ai-agents,195,0.2478,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Snowflake,2026-12-15,ai_mentions,ai-assisted-coding,153,0.1944,787,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

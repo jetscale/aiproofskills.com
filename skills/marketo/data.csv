@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Marketo,2026-12-15,overview,postings_mentioning_skill,158,0.0043,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,employers,distinct_employers,61,,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,employers,largest_employer_share,0.0506,0.0506,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Salesforce,148,0.9367,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,SQL,49,0.3101,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,AI Agents,36,0.2278,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Data Governance,35,0.2215,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Looker,31,0.1962,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Business Intelligence,29,0.1835,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Data Visualization,29,0.1835,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,A/B Testing,27,0.1709,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Google Ads,26,0.1646,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,HubSpot,25,0.1582,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Snowflake,25,0.1582,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,co_skill,Tableau,22,0.1392,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,marketing,105,0.6646,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,operations,12,0.0759,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,data,10,0.0633,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,software-engineering,7,0.0443,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,product,5,0.0316,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,sales,5,0.0316,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,ai-ml,4,0.0253,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,customer-success,4,0.0253,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,devops-sre,3,0.019,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,role_family,other,3,0.019,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,senior,79,0.5,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,mid,16,0.1013,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,lead,15,0.0949,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,director,13,0.0823,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,unknown,13,0.0823,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,junior,7,0.0443,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,manager,6,0.038,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,principal,4,0.0253,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,staff,4,0.0253,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,seniority,intern,1,0.0063,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,remote_policy,hybrid,83,0.5253,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,remote_policy,remote,45,0.2848,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,remote_policy,onsite,16,0.1013,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,remote_policy,unknown,14,0.0886,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,salary_yearly,USD p25,127125,,92,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,salary_yearly,USD median,153853,,92,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,salary_yearly,USD p75,194213,,92,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,postings_with_ai_tool_mention,82,0.519,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,ai-tools-usage,76,0.481,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,ai-agents,37,0.2342,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,llm-usage,33,0.2089,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Marketo,2026-12-15,ai_mentions,ai-assisted-coding,18,0.1139,158,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

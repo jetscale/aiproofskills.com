@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+VMware,2026-12-15,overview,postings_mentioning_skill,121,0.0033,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,employers,distinct_employers,20,,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,employers,largest_employer_share,0.5702,0.5702,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Linux,84,0.6942,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,AWS,79,0.6529,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Azure,72,0.595,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Cloud Architecture,66,0.5455,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,GCP,63,0.5207,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Kubernetes,63,0.5207,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Python,42,0.3471,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Microservices,35,0.2893,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Terraform,34,0.281,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,SQL,32,0.2645,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Ansible,31,0.2562,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,co_skill,Oracle Database,30,0.2479,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,software-engineering,40,0.3306,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,sales,36,0.2975,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,devops-sre,33,0.2727,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,customer-success,8,0.0661,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,security,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,data,1,0.0083,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,role_family,other,1,0.0083,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,senior,72,0.595,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,mid,19,0.157,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,unknown,13,0.1074,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,lead,5,0.0413,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,staff,4,0.0331,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,director,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,junior,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,manager,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,intern,1,0.0083,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,seniority,principal,1,0.0083,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,remote_policy,unknown,37,0.3058,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,remote_policy,onsite,30,0.2479,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,remote_policy,remote,30,0.2479,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,remote_policy,hybrid,24,0.1983,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,salary_yearly,USD p25,151750,,60,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,salary_yearly,USD median,191150,,60,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,salary_yearly,USD p75,196900,,60,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,postings_with_ai_tool_mention,13,0.1074,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,ai-tools-usage,11,0.0909,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,ai-agents,4,0.0331,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,llm-usage,3,0.0248,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VMware,2026-12-15,ai_mentions,ai-assisted-coding,2,0.0165,121,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

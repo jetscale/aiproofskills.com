@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+OWASP,2026-12-15,overview,postings_mentioning_skill,122,0.0033,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,employers,distinct_employers,62,,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,employers,largest_employer_share,0.0656,0.0656,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Application Security,86,0.7049,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Python,82,0.6721,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,AWS,68,0.5574,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Kubernetes,62,0.5082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Threat Modeling,61,0.5,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,AI Agents,58,0.4754,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,LLMs,58,0.4754,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,CI/CD,55,0.4508,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,GCP,53,0.4344,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Go,48,0.3934,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Penetration Testing,47,0.3852,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,co_skill,Vulnerability Management,43,0.3525,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,security,95,0.7787,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,software-engineering,16,0.1311,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,ai-ml,3,0.0246,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,customer-success,2,0.0164,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,devops-sre,2,0.0164,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,other,2,0.0164,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,marketing,1,0.0082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,role_family,product,1,0.0082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,senior,34,0.2787,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,staff,30,0.2459,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,unknown,22,0.1803,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,mid,16,0.1311,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,lead,10,0.082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,director,3,0.0246,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,principal,3,0.0246,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,manager,2,0.0164,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,intern,1,0.0082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,seniority,junior,1,0.0082,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,remote_policy,hybrid,40,0.3279,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,remote_policy,remote,39,0.3197,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,remote_policy,onsite,36,0.2951,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,remote_policy,unknown,7,0.0574,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,salary_yearly,USD p25,176750,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,salary_yearly,USD median,213050,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,salary_yearly,USD p75,260000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,postings_with_ai_tool_mention,79,0.6475,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,ai-agents,65,0.5328,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,llm-usage,61,0.5,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,ai-tools-usage,55,0.4508,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OWASP,2026-12-15,ai_mentions,ai-assisted-coding,28,0.2295,122,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

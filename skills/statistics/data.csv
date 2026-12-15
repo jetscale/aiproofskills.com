@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Statistics,2026-12-15,overview,postings_mentioning_skill,871,0.0235,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,employers,distinct_employers,175,,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,employers,largest_employer_share,0.0574,0.0574,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Python,504,0.5786,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,SQL,450,0.5166,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Machine Learning,432,0.496,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,A/B Testing,253,0.2905,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Data Analysis,231,0.2652,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,LLMs,210,0.2411,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Data Visualization,193,0.2216,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Data Pipelines,166,0.1906,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,AI Agents,146,0.1676,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,R,142,0.163,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Causal Inference,123,0.1412,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,co_skill,Business Intelligence,114,0.1309,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,data,256,0.2939,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,ai-ml,194,0.2227,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,software-engineering,130,0.1493,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,other,120,0.1378,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,operations,37,0.0425,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,product,36,0.0413,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,finance,19,0.0218,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,devops-sre,17,0.0195,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,sales,16,0.0184,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,customer-success,12,0.0138,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,marketing,10,0.0115,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,design,9,0.0103,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,people,9,0.0103,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,security,4,0.0046,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,role_family,legal,2,0.0023,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,senior,329,0.3777,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,mid,102,0.1171,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,staff,84,0.0964,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,intern,73,0.0838,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,unknown,69,0.0792,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,junior,59,0.0677,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,principal,44,0.0505,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,manager,43,0.0494,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,director,36,0.0413,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,seniority,lead,32,0.0367,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,remote_policy,hybrid,395,0.4535,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,remote_policy,remote,171,0.1963,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,remote_policy,unknown,161,0.1848,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,remote_policy,onsite,144,0.1653,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,salary_yearly,USD p25,149000,,461,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,salary_yearly,USD median,190535,,461,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,salary_yearly,USD p75,238000,,461,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,postings_with_ai_tool_mention,432,0.496,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,ai-tools-usage,283,0.3249,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,llm-usage,263,0.302,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,ai-agents,151,0.1734,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Statistics,2026-12-15,ai_mentions,rag-retrieval,83,0.0953,871,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

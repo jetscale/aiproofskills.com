@@ -1,0 +1,60 @@
+skill,snapshot,section,label,value,share,n,license
+GCP,2026-12-15,overview,postings_mentioning_skill,2347,0.0634,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,employers,distinct_employers,242,,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,employers,largest_employer_share,0.1001,0.1001,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,AWS,2112,0.8999,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Azure,1695,0.7222,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Python,1187,0.5058,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Kubernetes,1056,0.4499,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Cloud Architecture,991,0.4222,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Machine Learning,713,0.3038,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Observability,701,0.2987,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,CI/CD,688,0.2931,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Incident Management,650,0.2769,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Go,647,0.2757,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,Distributed Systems,611,0.2603,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,co_skill,AI Agents,607,0.2586,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,software-engineering,840,0.3579,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,sales,497,0.2118,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,devops-sre,244,0.104,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,security,229,0.0976,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,ai-ml,202,0.0861,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,customer-success,93,0.0396,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,data,78,0.0332,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,other,50,0.0213,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,operations,47,0.02,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,finance,23,0.0098,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,product,16,0.0068,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,marketing,14,0.006,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,legal,9,0.0038,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,people,4,0.0017,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,role_family,design,1,0.0004,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,senior,1152,0.4908,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,staff,294,0.1253,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,unknown,242,0.1031,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,mid,222,0.0946,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,manager,140,0.0597,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,principal,95,0.0405,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,director,82,0.0349,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,lead,74,0.0315,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,junior,36,0.0153,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,seniority,intern,10,0.0043,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,remote_policy,hybrid,931,0.3967,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,remote_policy,remote,700,0.2983,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,remote_policy,unknown,441,0.1879,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,remote_policy,onsite,275,0.1172,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,USD p25,174657,,1058,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,USD median,208510,,1058,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,USD p75,243000,,1058,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,EUR p25,76399,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,EUR median,94026,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,EUR p75,110650,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,GBP p25,91950,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,GBP median,110000,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,salary_yearly,GBP p75,141625,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1302,0.5548,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,ai-tools-usage,816,0.3477,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,llm-usage,671,0.2859,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,ai-agents,626,0.2667,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GCP,2026-12-15,ai_mentions,ai-assisted-coding,316,0.1346,2347,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

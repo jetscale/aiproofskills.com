@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Application Security,2026-12-15,overview,postings_mentioning_skill,508,0.0137,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,employers,distinct_employers,144,,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,employers,largest_employer_share,0.0945,0.0945,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,CI/CD,223,0.439,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Python,198,0.3898,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,AWS,178,0.3504,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Vulnerability Management,174,0.3425,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Cloud Architecture,164,0.3228,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,AI Agents,156,0.3071,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Kubernetes,148,0.2913,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Threat Modeling,142,0.2795,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,DevSecOps,141,0.2776,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Incident Management,137,0.2697,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,Go,129,0.2539,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,co_skill,LLMs,126,0.248,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,security,282,0.5551,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,software-engineering,94,0.185,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,sales,75,0.1476,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,customer-success,14,0.0276,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,devops-sre,11,0.0217,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,other,9,0.0177,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,ai-ml,6,0.0118,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,marketing,6,0.0118,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,product,5,0.0098,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,legal,3,0.0059,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,data,1,0.002,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,finance,1,0.002,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,role_family,people,1,0.002,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,senior,189,0.372,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,staff,93,0.1831,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,unknown,89,0.1752,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,mid,50,0.0984,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,director,25,0.0492,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,manager,23,0.0453,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,principal,14,0.0276,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,junior,13,0.0256,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,lead,10,0.0197,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,seniority,intern,2,0.0039,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,remote_policy,hybrid,223,0.439,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,remote_policy,remote,165,0.3248,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,remote_policy,unknown,61,0.1201,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,remote_policy,onsite,59,0.1161,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,salary_yearly,USD p25,176750,,207,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,salary_yearly,USD median,220000,,207,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,salary_yearly,USD p75,263250,,207,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,postings_with_ai_tool_mention,303,0.5965,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,ai-tools-usage,213,0.4193,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,ai-agents,166,0.3268,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,llm-usage,157,0.3091,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Application Security,2026-12-15,ai_mentions,ai-assisted-coding,94,0.185,508,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

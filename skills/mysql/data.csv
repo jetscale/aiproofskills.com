@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+MySQL,2026-12-15,overview,postings_mentioning_skill,358,0.0097,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,employers,distinct_employers,88,,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,employers,largest_employer_share,0.1844,0.1844,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,AWS,235,0.6564,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Python,217,0.6061,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,PostgreSQL,202,0.5642,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Kubernetes,187,0.5223,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Distributed Systems,144,0.4022,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Incident Management,141,0.3939,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,GCP,119,0.3324,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Java,116,0.324,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Go,111,0.3101,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Observability,103,0.2877,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,SQL,99,0.2765,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,co_skill,Cloud Architecture,97,0.2709,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,software-engineering,234,0.6536,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,devops-sre,33,0.0922,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,ai-ml,23,0.0642,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,sales,22,0.0615,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,customer-success,15,0.0419,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,data,10,0.0279,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,product,7,0.0196,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,security,7,0.0196,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,other,4,0.0112,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,finance,1,0.0028,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,legal,1,0.0028,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,role_family,marketing,1,0.0028,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,senior,181,0.5056,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,staff,64,0.1788,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,mid,45,0.1257,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,unknown,22,0.0615,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,junior,12,0.0335,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,manager,10,0.0279,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,principal,9,0.0251,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,lead,8,0.0223,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,director,6,0.0168,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,seniority,intern,1,0.0028,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,remote_policy,remote,126,0.352,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,remote_policy,hybrid,125,0.3492,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,remote_policy,unknown,78,0.2179,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,remote_policy,onsite,29,0.081,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,salary_yearly,USD p25,180000,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,salary_yearly,USD median,205003,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,salary_yearly,USD p75,226800,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,postings_with_ai_tool_mention,173,0.4832,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,ai-tools-usage,128,0.3575,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,ai-assisted-coding,73,0.2039,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,ai-agents,59,0.1648,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MySQL,2026-12-15,ai_mentions,llm-usage,50,0.1397,358,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

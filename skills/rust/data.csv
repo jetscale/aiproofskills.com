@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Rust,2026-12-15,overview,postings_mentioning_skill,644,0.0174,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,employers,distinct_employers,102,,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,employers,largest_employer_share,0.1025,0.1025,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Go,421,0.6537,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Python,360,0.559,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,C++,355,0.5512,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Distributed Systems,338,0.5248,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Kubernetes,255,0.396,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Observability,240,0.3727,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Incident Management,182,0.2826,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,AWS,173,0.2686,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Java,168,0.2609,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,AI Agents,153,0.2376,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Cloud Architecture,151,0.2345,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,co_skill,Linux,149,0.2314,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,software-engineering,451,0.7003,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,devops-sre,59,0.0916,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,security,57,0.0885,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,ai-ml,52,0.0807,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,data,7,0.0109,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,other,5,0.0078,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,sales,4,0.0062,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,marketing,3,0.0047,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,operations,2,0.0031,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,product,2,0.0031,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,customer-success,1,0.0016,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,role_family,design,1,0.0016,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,senior,273,0.4239,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,unknown,121,0.1879,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,staff,97,0.1506,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,mid,57,0.0885,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,principal,38,0.059,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,manager,28,0.0435,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,intern,12,0.0186,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,junior,8,0.0124,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,lead,8,0.0124,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,seniority,director,2,0.0031,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,remote_policy,hybrid,263,0.4084,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,remote_policy,remote,164,0.2547,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,remote_policy,onsite,115,0.1786,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,remote_policy,unknown,102,0.1584,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,USD p25,188625,,360,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,USD median,225125,,360,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,USD p75,288500,,360,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,EUR p25,71250,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,EUR median,79500,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,salary_yearly,EUR p75,97500,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,postings_with_ai_tool_mention,377,0.5854,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,ai-tools-usage,213,0.3307,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,llm-usage,177,0.2748,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,ai-agents,156,0.2422,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Rust,2026-12-15,ai_mentions,ai-assisted-coding,111,0.1724,644,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

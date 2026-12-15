@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Embeddings,2026-12-15,overview,postings_mentioning_skill,199,0.0054,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,employers,distinct_employers,86,,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,employers,largest_employer_share,0.0503,0.0503,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,LLMs,157,0.7889,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,Machine Learning,155,0.7789,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,Python,129,0.6482,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,AI Agents,109,0.5477,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,RAG,105,0.5276,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,Vector Databases,83,0.4171,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,Observability,70,0.3518,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,AWS,65,0.3266,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,A/B Testing,60,0.3015,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,GCP,60,0.3015,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,MLOps,53,0.2663,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,co_skill,Generative AI,50,0.2513,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,ai-ml,108,0.5427,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,software-engineering,45,0.2261,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,sales,15,0.0754,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,product,9,0.0452,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,data,8,0.0402,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,other,5,0.0251,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,security,4,0.0201,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,customer-success,2,0.0101,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,marketing,2,0.0101,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,role_family,design,1,0.005,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,senior,71,0.3568,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,staff,40,0.201,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,unknown,20,0.1005,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,manager,14,0.0704,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,principal,14,0.0704,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,lead,13,0.0653,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,mid,11,0.0553,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,junior,7,0.0352,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,intern,5,0.0251,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,seniority,director,4,0.0201,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,remote_policy,hybrid,105,0.5276,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,remote_policy,remote,58,0.2915,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,remote_policy,unknown,22,0.1106,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,remote_policy,onsite,14,0.0704,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,salary_yearly,USD p25,192625,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,salary_yearly,USD median,229000,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,salary_yearly,USD p75,273825,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,postings_with_ai_tool_mention,193,0.9698,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,llm-usage,164,0.8241,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,rag-retrieval,159,0.799,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,ai-agents,113,0.5678,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Embeddings,2026-12-15,ai_mentions,ai-tools-usage,96,0.4824,199,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

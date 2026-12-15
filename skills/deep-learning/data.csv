@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Deep Learning,2026-12-15,overview,postings_mentioning_skill,431,0.0116,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,employers,distinct_employers,99,,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,employers,largest_employer_share,0.1787,0.1787,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Machine Learning,397,0.9211,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Python,306,0.71,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,PyTorch,221,0.5128,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,LLMs,203,0.471,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,C++,126,0.2923,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,TensorFlow,124,0.2877,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Reinforcement Learning,103,0.239,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Generative AI,101,0.2343,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Statistics,99,0.2297,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Multimodal Models,96,0.2227,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,Computer Vision,95,0.2204,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,co_skill,MLOps,91,0.2111,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,ai-ml,299,0.6937,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,software-engineering,54,0.1253,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,data,28,0.065,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,other,28,0.065,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,operations,6,0.0139,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,sales,5,0.0116,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,customer-success,4,0.0093,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,finance,2,0.0046,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,devops-sre,1,0.0023,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,legal,1,0.0023,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,people,1,0.0023,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,product,1,0.0023,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,role_family,security,1,0.0023,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,senior,139,0.3225,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,staff,68,0.1578,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,intern,63,0.1462,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,unknown,55,0.1276,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,mid,28,0.065,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,principal,28,0.065,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,lead,22,0.051,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,manager,12,0.0278,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,director,10,0.0232,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,seniority,junior,6,0.0139,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,remote_policy,hybrid,223,0.5174,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,remote_policy,unknown,81,0.1879,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,remote_policy,remote,74,0.1717,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,remote_policy,onsite,53,0.123,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,salary_yearly,USD p25,186300,,270,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,salary_yearly,USD median,235000,,270,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,salary_yearly,USD p75,277000,,270,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,postings_with_ai_tool_mention,274,0.6357,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,llm-usage,232,0.5383,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,ai-tools-usage,99,0.2297,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,ai-agents,85,0.1972,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Deep Learning,2026-12-15,ai_mentions,rag-retrieval,51,0.1183,431,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

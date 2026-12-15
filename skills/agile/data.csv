@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Agile,2026-12-15,overview,postings_mentioning_skill,1551,0.0419,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,employers,distinct_employers,223,,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,employers,largest_employer_share,0.0522,0.0522,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Python,333,0.2147,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,AWS,317,0.2044,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,CI/CD,314,0.2025,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,SQL,292,0.1883,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Java,231,0.1489,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Kubernetes,216,0.1393,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Jira,210,0.1354,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,AI Agents,205,0.1322,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Cloud Architecture,194,0.1251,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,REST APIs,182,0.1173,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,Machine Learning,180,0.1161,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,co_skill,GCP,169,0.109,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,software-engineering,546,0.352,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,operations,258,0.1663,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,other,112,0.0722,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,product,109,0.0703,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,customer-success,86,0.0554,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,devops-sre,86,0.0554,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,sales,77,0.0496,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,ai-ml,63,0.0406,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,design,38,0.0245,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,finance,35,0.0226,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,data,34,0.0219,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,security,32,0.0206,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,marketing,28,0.0181,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,people,27,0.0174,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,role_family,legal,20,0.0129,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,senior,628,0.4049,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,mid,199,0.1283,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,unknown,156,0.1006,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,manager,129,0.0832,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,junior,124,0.0799,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,staff,96,0.0619,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,lead,92,0.0593,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,director,76,0.049,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,principal,28,0.0181,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,seniority,intern,23,0.0148,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,remote_policy,hybrid,706,0.4552,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,remote_policy,onsite,344,0.2218,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,remote_policy,remote,258,0.1663,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,remote_policy,unknown,243,0.1567,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,salary_yearly,USD p25,127848,,559,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,salary_yearly,USD median,167500,,559,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,salary_yearly,USD p75,212500,,559,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,postings_with_ai_tool_mention,629,0.4055,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,ai-tools-usage,452,0.2914,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,llm-usage,253,0.1631,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,ai-agents,222,0.1431,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Agile,2026-12-15,ai_mentions,ai-assisted-coding,160,0.1032,1551,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

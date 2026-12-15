@@ -1,0 +1,60 @@
+skill,snapshot,section,label,value,share,n,license
+AWS,2026-12-15,overview,postings_mentioning_skill,3548,0.0958,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,employers,distinct_employers,309,,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,employers,largest_employer_share,0.0753,0.0753,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,GCP,2112,0.5953,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Azure,1908,0.5378,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Python,1808,0.5096,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Kubernetes,1592,0.4487,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Cloud Architecture,1443,0.4067,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,CI/CD,1091,0.3075,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Incident Management,1050,0.2959,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Observability,1049,0.2957,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Distributed Systems,985,0.2776,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Machine Learning,957,0.2697,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Terraform,916,0.2582,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,co_skill,Go,900,0.2537,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,software-engineering,1472,0.4149,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,sales,576,0.1623,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,devops-sre,389,0.1096,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,security,347,0.0978,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,ai-ml,306,0.0862,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,customer-success,137,0.0386,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,data,105,0.0296,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,operations,57,0.0161,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,other,55,0.0155,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,product,37,0.0104,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,marketing,29,0.0082,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,finance,25,0.007,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,legal,8,0.0023,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,people,4,0.0011,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,role_family,design,1,0.0003,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,senior,1650,0.4651,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,staff,479,0.135,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,unknown,394,0.111,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,mid,388,0.1094,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,manager,205,0.0578,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,principal,143,0.0403,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,lead,109,0.0307,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,director,89,0.0251,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,junior,68,0.0192,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,seniority,intern,23,0.0065,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,remote_policy,hybrid,1386,0.3906,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,remote_policy,remote,1036,0.292,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,remote_policy,unknown,655,0.1846,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,remote_policy,onsite,471,0.1328,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,USD p25,171075,,1688,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,USD median,206250,,1688,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,USD p75,238625,,1688,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,EUR p25,76612,,98,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,EUR median,95581,,98,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,EUR p75,114155,,98,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,GBP p25,86000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,GBP median,108000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,salary_yearly,GBP p75,144000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1923,0.542,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,ai-tools-usage,1244,0.3506,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,llm-usage,965,0.272,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,ai-agents,908,0.2559,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+AWS,2026-12-15,ai_mentions,ai-assisted-coding,490,0.1381,3548,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

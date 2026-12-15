@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Business Intelligence,2026-12-15,overview,postings_mentioning_skill,1309,0.0354,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,employers,distinct_employers,224,,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,employers,largest_employer_share,0.0481,0.0481,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,SQL,707,0.5401,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Data Visualization,471,0.3598,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Power BI,435,0.3323,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Python,416,0.3178,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Tableau,364,0.2781,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Excel,360,0.275,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Salesforce,279,0.2131,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Data Governance,258,0.1971,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Data Analysis,254,0.194,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Looker,248,0.1895,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Data Pipelines,194,0.1482,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,co_skill,Data Warehousing,186,0.1421,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,sales,231,0.1765,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,operations,199,0.152,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,data,195,0.149,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,software-engineering,173,0.1322,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,finance,130,0.0993,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,other,116,0.0886,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,customer-success,62,0.0474,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,marketing,60,0.0458,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,ai-ml,51,0.039,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,product,49,0.0374,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,people,14,0.0107,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,devops-sre,13,0.0099,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,security,9,0.0069,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,design,4,0.0031,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,role_family,legal,3,0.0023,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,senior,526,0.4018,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,unknown,180,0.1375,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,mid,166,0.1268,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,director,87,0.0665,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,manager,84,0.0642,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,junior,83,0.0634,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,lead,70,0.0535,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,intern,56,0.0428,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,staff,41,0.0313,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,seniority,principal,16,0.0122,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,remote_policy,hybrid,601,0.4591,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,remote_policy,remote,272,0.2078,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,remote_policy,unknown,222,0.1696,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,remote_policy,onsite,214,0.1635,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,USD p25,137144,,556,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,USD median,175975,,556,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,USD p75,215175,,556,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,EUR p25,52325,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,EUR median,76183,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,salary_yearly,EUR p75,142125,,32,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,postings_with_ai_tool_mention,554,0.4232,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,ai-tools-usage,432,0.33,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,llm-usage,214,0.1635,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,ai-agents,179,0.1367,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Business Intelligence,2026-12-15,ai_mentions,ai-assisted-coding,124,0.0947,1309,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

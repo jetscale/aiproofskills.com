@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+Istio,2026-12-15,overview,postings_mentioning_skill,159,0.0043,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,employers,distinct_employers,62,,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,employers,largest_employer_share,0.1572,0.1572,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Kubernetes,136,0.8553,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,AWS,106,0.6667,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Terraform,93,0.5849,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Incident Management,91,0.5723,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Infrastructure as Code,87,0.5472,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Cloud Architecture,86,0.5409,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Go,85,0.5346,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Observability,77,0.4843,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Python,75,0.4717,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,Distributed Systems,74,0.4654,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,GCP,72,0.4528,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,co_skill,CI/CD,62,0.3899,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,software-engineering,63,0.3962,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,devops-sre,50,0.3145,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,security,20,0.1258,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,ai-ml,14,0.0881,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,product,7,0.044,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,sales,3,0.0189,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,customer-success,1,0.0063,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,role_family,operations,1,0.0063,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,senior,76,0.478,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,staff,29,0.1824,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,unknown,16,0.1006,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,manager,14,0.0881,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,principal,11,0.0692,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,mid,9,0.0566,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,director,3,0.0189,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,seniority,lead,1,0.0063,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,remote_policy,hybrid,69,0.434,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,remote_policy,remote,55,0.3459,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,remote_policy,onsite,21,0.1321,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,remote_policy,unknown,14,0.0881,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,salary_yearly,USD p25,193750,,75,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,salary_yearly,USD median,214800,,75,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,salary_yearly,USD p75,264250,,75,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,postings_with_ai_tool_mention,82,0.5157,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,ai-agents,49,0.3082,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,ai-tools-usage,41,0.2579,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,llm-usage,37,0.2327,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Istio,2026-12-15,ai_mentions,ai-assisted-coding,24,0.1509,159,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

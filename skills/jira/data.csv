@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Jira,2026-12-15,overview,postings_mentioning_skill,958,0.0259,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,employers,distinct_employers,188,,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,employers,largest_employer_share,0.0856,0.0856,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Python,264,0.2756,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Agile,210,0.2192,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,SQL,179,0.1868,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Salesforce,160,0.167,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Data Visualization,153,0.1597,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Incident Management,113,0.118,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,AI Agents,111,0.1159,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Excel,111,0.1159,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Git,102,0.1065,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,AWS,101,0.1054,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,REST APIs,97,0.1013,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,co_skill,Data Analysis,89,0.0929,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,software-engineering,247,0.2578,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,operations,181,0.1889,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,customer-success,110,0.1148,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,other,76,0.0793,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,devops-sre,56,0.0585,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,product,51,0.0532,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,ai-ml,39,0.0407,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,security,37,0.0386,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,sales,34,0.0355,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,people,33,0.0344,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,data,23,0.024,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,finance,21,0.0219,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,design,17,0.0177,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,legal,17,0.0177,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,role_family,marketing,16,0.0167,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,senior,419,0.4374,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,mid,195,0.2035,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,unknown,103,0.1075,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,staff,51,0.0532,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,manager,50,0.0522,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,lead,42,0.0438,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,junior,41,0.0428,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,intern,28,0.0292,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,director,17,0.0177,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,seniority,principal,12,0.0125,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,remote_policy,hybrid,330,0.3445,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,remote_policy,unknown,236,0.2463,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,remote_policy,onsite,209,0.2182,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,remote_policy,remote,183,0.191,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,salary_yearly,USD p25,122581,,446,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,salary_yearly,USD median,159111,,446,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,salary_yearly,USD p75,200000,,446,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,postings_with_ai_tool_mention,363,0.3789,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,ai-tools-usage,272,0.2839,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,llm-usage,183,0.191,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,ai-agents,117,0.1221,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jira,2026-12-15,ai_mentions,ai-assisted-coding,82,0.0856,958,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

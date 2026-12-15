@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology: data source, thresholds and limits</title>
+<meta name="description" content="How the AI Skill Demand Index is built: data source, definitions, minimum sample sizes, salary method, measured AI-exposure method and known limits.">
+<link rel="canonical" href="https://aiproofskills.com/methodology/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0b3b36">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:site_name" content="AI Skill Demand Index">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Methodology: data source, thresholds and limits">
+<meta property="og:description" content="How the AI Skill Demand Index is built: data source, definitions, minimum sample sizes, salary method, measured AI-exposure method and known limits.">
+<meta property="og:url" content="https://aiproofskills.com/methodology/">
+<meta property="og:image" content="https://aiproofskills.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Skill Demand Index: which skills are in demand as AI changes work">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Methodology: data source, thresholds and limits">
+<meta name="twitter:description" content="How the AI Skill Demand Index is built: data source, definitions, minimum sample sizes, salary method, measured AI-exposure method and known limits.">
+<meta name="twitter:image" content="https://aiproofskills.com/assets/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aiproofskills.com/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://aiproofskills.com/methodology/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap headbar"><a class="brand" href="/"><span class="logo" aria-hidden="true">▮▮▯</span> AI Skill Demand Index</a>
+<nav aria-label="Main"><ul><li><a href="/skills/">Skills</a></li><li><a href="/roles/">Roles</a></li><li><a href="/tools/ai-proof-check/">Is my stack AI-proof?</a></li><li><a href="/reports/">Reports</a></li><li><a href="/methodology/" aria-current="page">Methodology</a></li></ul></nav></div></header>
+<main id="main" tabindex="-1"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Methodology</li></ol></nav>
+<h1>Methodology: how the AI Skill Demand Index is built</h1>
+<p class="lead">What we count, what we do not, and where the numbers can mislead you. Last data snapshot: December 15, 2026.</p>
+<section aria-labelledby="src"><h2 id="src">Data source</h2>
+<p>We collect public job postings from the career boards that employers publish through applicant-tracking systems (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee, Workable) using their public endpoints. We store and publish only aggregated counts here. We do not collect personal data about applicants or employees.</p>
+<p>The current snapshot contains <strong>37,027 postings from 429 employers</strong>; 24,017 postings had at least one extracted skill and 17,949 stated a salary range. The employers are the companies in our board list (tech and non-tech, US and Europe) that publish on these systems, so this is <em>not</em> a representative sample of the labour market. Each employer's postings are capped per board so that no single large employer dominates. We widen it over time and say so here.</p></section>
+<section aria-labelledby="def"><h2 id="def">Definitions</h2>
+<ul><li><strong>Share of postings</strong>: postings that mention a skill divided by all 37,027 postings in the snapshot (including postings where no skill could be extracted). A posting counts once per skill.</li>
+<li><strong>Skill extraction</strong>: rule-based matching against a curated skill vocabulary (version skills-1.0.1+rules-1.0.0). It can miss skills that are implied but not written, and can over-count skills that appear in company boilerplate.</li>
+<li><strong>Snapshot</strong>: one aggregation per ISO week. Trends are shown only when at least two weekly snapshots exist; they compare shares, and can move because the employer mix moved.</li></ul></section>
+<section aria-labelledby="thr"><h2 id="thr">Thresholds (no thin pages)</h2>
+<ul><li>A skill gets its own page only with at least <strong>100</strong> postings (195 skills qualify now; 122 do not). Skills below <strong>500</strong> postings carry a "smaller sample" note.</li>
+<li>If a single employer accounts for more than <strong>10%</strong> of a skill's postings, the page says so and names the employer.</li>
+<li>A salary figure is shown only for currencies with at least <strong>30</strong> postings that state a range.</li>
+<li>A role page needs at least <strong>50</strong> postings and per-role skill counts (14 qualify in this snapshot).</li></ul></section>
+<section aria-labelledby="ambig"><h2 id="ambig">Ambiguous skill names</h2>
+<p>Names such as Go, R, C, Rust, Swift or Spark are also everyday words, abbreviations or other products ("Go to market", "R&amp;D", "Series C"). We count them only in a technical context: inside a list of technologies, after phrases such as "experience with", or next to words like "developer" or "backend". Everyday phrases are rejected. These rules are covered by automated tests, and they trade a few missed mentions for fewer false ones, so headline numbers for such skills are conservative rather than inflated.</p></section>
+<section aria-labelledby="sal"><h2 id="sal">Salary</h2><p>Medians are per currency (no FX conversion), annualised, based on the midpoint of postings that publish a range, and shown only when n &gt;= minSalarySample. Published-salary postings are not a random sample. Figures are rounded to the nearest thousand, per currency, with no currency conversion. They describe what postings advertise, not what people are paid, and skew towards the US.</p></section>
+<section aria-labelledby="exposure"><h2 id="exposure">AI exposure level</h2>
+<p><strong>Measured where the sample allows.</strong> For every skill with at least 100 postings we compute the share of its postings that also mention AI tools or LLM work, using the same rule-based detector as the job-intelligence Actor. A posting counts when it mentions at least one of: LLMs / generative AI, AI agents, AI coding assistants, everyday use of AI tools, prompt engineering, RAG / vector search. We do not count classic machine-learning modelling, company-marketing mentions ("AI-powered product") or AI governance. The level is relative: measured skills are ranked by that rate and split into thirds (top third <strong>high</strong>, middle <strong>medium</strong>, bottom third <strong>low</strong>). We rank instead of using fixed cut-offs because most skills sit well above the sample-wide rate (32.5% of all postings), so a fixed threshold would put nearly every skill in one level.</p>
+<p>It is a mention rate, not a forecast: mentions can be aspirational, and a high rate means employers pair the skill with AI tools, not that the skill disappears. It describes postings, not people.</p>
+<p><strong>Editorial fallback.</strong> Skills with too few postings to measure keep our editorial estimate, labelled as such on their page. The rubric: how much of a skill's day-to-day task content is routine, well-specified, text-or-code-in and text-or-code-out work that current AI assistants already do acceptably.</p>
+<ul><li><strong>Low exposure</strong> ●: Most of the work needs judgement, accountability or context that an AI assistant does not have, or the skill is about building AI itself.</li><li><strong>Medium exposure</strong> ◆: A large share of routine tasks is already assisted by AI. The skill remains valuable, but the way it is practised is changing.</li><li><strong>High exposure</strong> ▲: Much of the routine output of this skill can already be produced by AI assistants. People who combine it with judgement or domain knowledge stay valuable; the skill alone is a weaker bet.</li></ul>
+<p>Skills are grouped for context:</p>
+<ul><li><strong>AI engineering</strong>: Building, evaluating and operating AI systems. Demand is pulled by AI adoption, but tooling churns fast: what matters is the underlying engineering, not one framework.</li><li><strong>Programming languages</strong>: Assistants write routine code in mainstream languages well. The durable value moves to design, review, debugging and owning what runs in production.</li><li><strong>Front-end and design</strong>: Component and layout code is among the most automated output today. Product judgement, accessibility and performance work still need people.</li><li><strong>Backend and architecture</strong>: Architecture trade-offs depend on context an assistant does not have: traffic, team, budget, failure history. Glue code around it is increasingly generated.</li><li><strong>Cloud platforms</strong>: Platform knowledge is well documented, so assistants are good at it. Accountability for cost, security and uptime stays with humans.</li><li><strong>DevOps and reliability</strong>: Pipelines and infrastructure code are templated and automatable. Incident response and reliability ownership are judgement under pressure.</li><li><strong>Data engineering and databases</strong>: Pipelines and queries are well-specified, hence automatable. Data modelling and governance depend on business context and accountability.</li><li><strong>Analytics and BI</strong>: Routine reporting and exploratory analysis are what assistants do best. Choosing the question, and defending the answer, is not.</li><li><strong>Security</strong>: Attackers adapt, and security carries liability. AI helps on both sides, so the field grows in complexity rather than shrinking.</li><li><strong>Compliance and risk</strong>: Drafting policy text is automatable; signing off, auditing and answering to a regulator are not.</li><li><strong>Business platforms and process</strong>: Configuration of CRM, ERP and ticketing tools is rule-based and increasingly assisted; process ownership and change management are not.</li><li><strong>Mobile and testing</strong>: Test scripts and boilerplate app code are heavily assisted; exploratory testing and platform craft remain human.</li></ul>
+<p>If you disagree with a level, tell us at <a href="mailto:admin@jetscale.com">admin@jetscale.com</a>; we will publish corrections here.</p></section>
+<section aria-labelledby="lim"><h2 id="lim">Known limits</h2>
+<ul><li>One data source, few employers, US-skewed, tech-leaning. Check the role split before generalising: some role families are over-represented relative to the labour market.</li>
+<li>Postings are demand signals, not hires. Salary ranges are advertised, not paid.</li>
+<li>Skill extraction is rule-based and imperfect.</li>
+<li>No automated decisions about people: the tools on this site describe skills, never individuals.</li></ul></section>
+<section aria-labelledby="cite"><h2 id="cite">Cite and reuse</h2>
+<p>Data licence: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Reuse it, also commercially, as long as you credit "Jetscale UG, AI Skill Demand Index" with a link to https://aiproofskills.com/. Every skill page offers a CSV download of its numbers under the same licence.</p>
+<p>Cite as: "Jetscale UG, AI Skill Demand Index, snapshot 2026-12-15, https://aiproofskills.com/". Charts can be embedded (CC BY 4.0, keep the credit link) from every skill page. Need the underlying postings? See the <a href="https://apify.com/jetscale/job-intelligence" rel="noopener">job-intelligence Actor on Apify</a>.</p></section></div></main>
+<footer class="site"><div class="wrap">
+<p>AI Skill Demand Index by <a href="/about/">Jetscale UG (haftungsbeschränkt)</a>. Numbers come from public job postings; read the <a href="/methodology/">methodology</a> and its limits before you quote them.</p>
+<ul><li><a href="/skills/">Skills</a></li><li><a href="/roles/">Roles</a></li><li><a href="/reports/">Reports</a></li><li><a href="/methodology/">Methodology</a></li><li><a href="/about/">About</a></li><li><a href="/imprint/">Imprint</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="https://apify.com/jetscale/job-intelligence" rel="noopener">Raw data (Apify)</a></li></ul>
+</div></footer>
+
+</body>
+</html>

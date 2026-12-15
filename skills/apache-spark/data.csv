@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Apache Spark,2026-12-15,overview,postings_mentioning_skill,668,0.018,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,employers,distinct_employers,108,,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,employers,largest_employer_share,0.2695,0.2695,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Python,507,0.759,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Machine Learning,363,0.5434,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,AWS,304,0.4551,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Data Pipelines,292,0.4371,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,SQL,288,0.4311,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Distributed Systems,226,0.3383,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Data Warehousing,213,0.3189,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Java,203,0.3039,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Kafka,203,0.3039,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,GCP,183,0.274,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Azure,180,0.2695,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,co_skill,Kubernetes,174,0.2605,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,software-engineering,237,0.3548,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,sales,144,0.2156,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,ai-ml,111,0.1662,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,data,107,0.1602,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,devops-sre,19,0.0284,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,customer-success,14,0.021,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,security,12,0.018,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,other,8,0.012,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,product,7,0.0105,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,marketing,6,0.009,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,operations,2,0.003,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,role_family,legal,1,0.0015,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,senior,322,0.482,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,staff,84,0.1257,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,mid,63,0.0943,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,unknown,61,0.0913,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,manager,33,0.0494,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,intern,26,0.0389,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,principal,25,0.0374,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,lead,21,0.0314,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,junior,20,0.0299,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,seniority,director,13,0.0195,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,remote_policy,hybrid,221,0.3308,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,remote_policy,unknown,188,0.2814,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,remote_policy,remote,170,0.2545,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,remote_policy,onsite,89,0.1332,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,salary_yearly,USD p25,178560,,325,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,salary_yearly,USD median,216104,,325,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,salary_yearly,USD p75,261350,,325,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,postings_with_ai_tool_mention,286,0.4281,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,llm-usage,177,0.265,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,ai-tools-usage,159,0.238,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,ai-agents,140,0.2096,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Spark,2026-12-15,ai_mentions,rag-retrieval,82,0.1228,668,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

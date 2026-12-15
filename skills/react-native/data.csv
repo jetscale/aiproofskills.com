@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+React Native,2026-12-15,overview,postings_mentioning_skill,146,0.0039,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,employers,distinct_employers,45,,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,employers,largest_employer_share,0.2397,0.2397,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,React,146,1,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,TypeScript,86,0.589,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Kotlin,79,0.5411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Python,76,0.5205,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Swift,66,0.4521,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Java,59,0.4041,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Observability,51,0.3493,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Android,48,0.3288,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,iOS,47,0.3219,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,AI Agents,46,0.3151,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,Incident Management,42,0.2877,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,co_skill,AWS,40,0.274,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,software-engineering,95,0.6507,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,ai-ml,14,0.0959,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,devops-sre,13,0.089,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,design,11,0.0753,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,sales,7,0.0479,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,product,2,0.0137,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,security,2,0.0137,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,customer-success,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,role_family,marketing,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,senior,53,0.363,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,mid,31,0.2123,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,staff,27,0.1849,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,manager,13,0.089,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,unknown,7,0.0479,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,intern,4,0.0274,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,principal,4,0.0274,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,junior,3,0.0205,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,lead,3,0.0205,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,seniority,director,1,0.0068,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,remote_policy,hybrid,79,0.5411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,remote_policy,remote,46,0.3151,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,remote_policy,unknown,15,0.1027,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,remote_policy,onsite,6,0.0411,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,salary_yearly,USD p25,171000,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,salary_yearly,USD median,205500,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,salary_yearly,USD p75,225000,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,postings_with_ai_tool_mention,95,0.6507,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,ai-tools-usage,80,0.5479,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,ai-agents,46,0.3151,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,llm-usage,42,0.2877,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+React Native,2026-12-15,ai_mentions,ai-assisted-coding,35,0.2397,146,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Zero Trust,2026-12-15,overview,postings_mentioning_skill,426,0.0115,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,employers,distinct_employers,64,,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,employers,largest_employer_share,0.3169,0.3169,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Python,172,0.4038,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Network Security,168,0.3944,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Cryptography,159,0.3732,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Cloud Architecture,148,0.3474,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,IAM,144,0.338,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,LLMs,131,0.3075,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Go,130,0.3052,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,AI Agents,127,0.2981,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,AWS,121,0.284,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Distributed Systems,121,0.284,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,CI/CD,120,0.2817,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,co_skill,Infrastructure as Code,112,0.2629,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,sales,130,0.3052,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,software-engineering,114,0.2676,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,security,85,0.1995,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,devops-sre,33,0.0775,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,customer-success,16,0.0376,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,other,14,0.0329,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,product,12,0.0282,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,marketing,9,0.0211,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,operations,7,0.0164,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,ai-ml,5,0.0117,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,role_family,finance,1,0.0023,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,senior,203,0.4765,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,staff,59,0.1385,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,principal,52,0.1221,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,unknown,48,0.1127,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,manager,19,0.0446,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,mid,15,0.0352,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,director,14,0.0329,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,lead,10,0.0235,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,intern,4,0.0094,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,seniority,junior,2,0.0047,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,remote_policy,hybrid,225,0.5282,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,remote_policy,remote,108,0.2535,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,remote_policy,unknown,60,0.1408,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,remote_policy,onsite,33,0.0775,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,USD p25,176238,,208,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,USD median,214856,,208,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,USD p75,262125,,208,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,EUR p25,78500,,40,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,EUR median,119188,,40,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,salary_yearly,EUR p75,149000,,40,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,postings_with_ai_tool_mention,305,0.716,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,ai-tools-usage,250,0.5869,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,llm-usage,162,0.3803,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,ai-agents,128,0.3005,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zero Trust,2026-12-15,ai_mentions,rag-retrieval,73,0.1714,426,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

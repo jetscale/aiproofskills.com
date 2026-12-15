@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Generative AI,2026-12-15,overview,postings_mentioning_skill,1678,0.0453,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,employers,distinct_employers,230,,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,employers,largest_employer_share,0.0912,0.0912,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Machine Learning,670,0.3993,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,LLMs,651,0.388,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Python,608,0.3623,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,AI Agents,498,0.2968,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,AWS,324,0.1931,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,SQL,324,0.1931,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Distributed Systems,254,0.1514,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,GCP,244,0.1454,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Data Pipelines,243,0.1448,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Kubernetes,224,0.1335,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Observability,218,0.1299,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,co_skill,Cloud Architecture,216,0.1287,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,ai-ml,369,0.2199,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,sales,332,0.1979,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,software-engineering,287,0.171,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,marketing,100,0.0596,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,operations,93,0.0554,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,product,87,0.0518,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,customer-success,71,0.0423,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,data,64,0.0381,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,security,63,0.0375,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,other,51,0.0304,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,finance,48,0.0286,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,design,35,0.0209,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,devops-sre,29,0.0173,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,people,25,0.0149,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,role_family,legal,24,0.0143,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,senior,692,0.4124,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,unknown,215,0.1281,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,mid,166,0.0989,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,staff,136,0.081,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,manager,119,0.0709,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,director,88,0.0524,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,lead,82,0.0489,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,junior,66,0.0393,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,intern,60,0.0358,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,seniority,principal,54,0.0322,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,remote_policy,hybrid,830,0.4946,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,remote_policy,remote,382,0.2277,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,remote_policy,unknown,261,0.1555,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,remote_policy,onsite,205,0.1222,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,USD p25,162400,,820,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,USD median,211750,,820,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,USD p75,272289,,820,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,EUR p25,81113,,50,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,EUR median,105869,,50,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,salary_yearly,EUR p75,134047,,50,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1658,0.9881,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,llm-usage,1656,0.9869,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,ai-tools-usage,902,0.5375,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,ai-agents,522,0.3111,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Generative AI,2026-12-15,ai_mentions,ai-assisted-coding,287,0.171,1678,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

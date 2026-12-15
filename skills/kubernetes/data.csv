@@ -1,0 +1,58 @@
+skill,snapshot,section,label,value,share,n,license
+Kubernetes,2026-12-15,overview,postings_mentioning_skill,2552,0.0689,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,employers,distinct_employers,272,,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,employers,largest_employer_share,0.0439,0.0439,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,AWS,1592,0.6238,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Python,1378,0.54,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Observability,1075,0.4212,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,GCP,1056,0.4138,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Go,1047,0.4103,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Distributed Systems,1036,0.406,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,CI/CD,1023,0.4009,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Cloud Architecture,995,0.3899,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Incident Management,951,0.3726,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Azure,890,0.3487,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Docker,862,0.3378,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,co_skill,Terraform,830,0.3252,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,software-engineering,1336,0.5235,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,devops-sre,385,0.1509,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,sales,223,0.0874,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,security,221,0.0866,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,ai-ml,201,0.0788,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,customer-success,68,0.0266,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,data,40,0.0157,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,product,25,0.0098,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,other,20,0.0078,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,operations,16,0.0063,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,marketing,14,0.0055,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,finance,2,0.0008,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,role_family,design,1,0.0004,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,senior,1157,0.4534,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,staff,440,0.1724,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,unknown,308,0.1207,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,mid,264,0.1034,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,manager,147,0.0576,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,principal,99,0.0388,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,lead,53,0.0208,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,director,36,0.0141,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,junior,29,0.0114,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,seniority,intern,19,0.0074,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,remote_policy,hybrid,1034,0.4052,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,remote_policy,remote,801,0.3139,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,remote_policy,unknown,359,0.1407,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,remote_policy,onsite,358,0.1403,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,USD p25,176400,,1268,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,USD median,213000,,1268,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,USD p75,249010,,1268,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,EUR p25,74800,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,EUR median,91000,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,EUR p75,109940,,109,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,CAD p25,181575,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,CAD median,207250,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,salary_yearly,CAD p75,280000,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1378,0.54,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,ai-tools-usage,848,0.3323,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,llm-usage,665,0.2606,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,ai-agents,610,0.239,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kubernetes,2026-12-15,ai_mentions,ai-assisted-coding,376,0.1473,2552,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

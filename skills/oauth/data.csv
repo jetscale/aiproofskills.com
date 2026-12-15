@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+OAuth,2026-12-15,overview,postings_mentioning_skill,709,0.0191,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,employers,distinct_employers,189,,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,employers,largest_employer_share,0.0987,0.0987,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,IAM,367,0.5176,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,Python,317,0.4471,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,AWS,286,0.4034,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,AI Agents,245,0.3456,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,REST APIs,213,0.3004,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,Kubernetes,195,0.275,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,CI/CD,192,0.2708,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,GCP,192,0.2708,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,Azure,180,0.2539,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,LLMs,167,0.2355,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,Observability,164,0.2313,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,co_skill,Cloud Architecture,160,0.2257,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,software-engineering,275,0.3879,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,security,130,0.1834,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,sales,96,0.1354,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,customer-success,52,0.0733,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,devops-sre,46,0.0649,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,ai-ml,35,0.0494,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,product,35,0.0494,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,other,17,0.024,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,operations,12,0.0169,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,marketing,6,0.0085,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,people,3,0.0042,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,design,1,0.0014,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,role_family,finance,1,0.0014,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,senior,319,0.4499,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,staff,115,0.1622,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,unknown,94,0.1326,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,mid,83,0.1171,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,principal,35,0.0494,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,manager,23,0.0324,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,lead,20,0.0282,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,director,12,0.0169,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,junior,6,0.0085,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,seniority,intern,2,0.0028,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,remote_policy,hybrid,321,0.4528,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,remote_policy,remote,206,0.2906,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,remote_policy,onsite,105,0.1481,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,remote_policy,unknown,77,0.1086,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,salary_yearly,USD p25,170000,,371,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,salary_yearly,USD median,202500,,371,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,salary_yearly,USD p75,238650,,371,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,postings_with_ai_tool_mention,454,0.6403,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,ai-tools-usage,310,0.4372,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,ai-agents,265,0.3738,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,llm-usage,208,0.2934,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OAuth,2026-12-15,ai_mentions,ai-assisted-coding,131,0.1848,709,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

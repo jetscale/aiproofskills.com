@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Prompt Engineering,2026-12-15,overview,postings_mentioning_skill,503,0.0136,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,employers,distinct_employers,112,,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,employers,largest_employer_share,0.1352,0.1352,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,AI Agents,407,0.8091,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,LLMs,392,0.7793,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,Python,271,0.5388,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,RAG,261,0.5189,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,Machine Learning,152,0.3022,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,Observability,144,0.2863,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,CI/CD,128,0.2545,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,AWS,115,0.2286,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,Generative AI,114,0.2266,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,Go,107,0.2127,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,SQL,102,0.2028,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,co_skill,TypeScript,101,0.2008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,software-engineering,182,0.3618,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,ai-ml,124,0.2465,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,sales,82,0.163,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,product,46,0.0915,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,customer-success,14,0.0278,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,data,14,0.0278,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,design,11,0.0219,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,devops-sre,6,0.0119,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,finance,5,0.0099,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,marketing,4,0.008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,operations,4,0.008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,other,4,0.008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,security,4,0.008,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,legal,2,0.004,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,role_family,people,1,0.002,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,senior,221,0.4394,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,unknown,98,0.1948,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,mid,50,0.0994,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,staff,40,0.0795,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,junior,23,0.0457,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,lead,22,0.0437,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,intern,14,0.0278,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,manager,13,0.0258,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,director,11,0.0219,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,seniority,principal,11,0.0219,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,remote_policy,hybrid,215,0.4274,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,remote_policy,remote,113,0.2247,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,remote_policy,onsite,112,0.2227,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,remote_policy,unknown,63,0.1252,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,salary_yearly,USD p25,170000,,220,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,salary_yearly,USD median,214250,,220,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,salary_yearly,USD p75,260625,,220,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,postings_with_ai_tool_mention,503,1,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,prompt-engineering,496,0.9861,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,llm-usage,417,0.829,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,ai-agents,416,0.827,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Prompt Engineering,2026-12-15,ai_mentions,ai-tools-usage,289,0.5746,503,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+ISO 27001,2026-12-15,overview,postings_mentioning_skill,323,0.0087,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,employers,distinct_employers,137,,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,employers,largest_employer_share,0.0433,0.0433,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,SOC 2,243,0.7523,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,NIST,162,0.5015,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,AWS,149,0.4613,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,Python,129,0.3994,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,IAM,128,0.3963,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,GDPR,112,0.3467,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,GCP,108,0.3344,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,Cloud Architecture,107,0.3313,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,Incident Management,106,0.3282,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,Azure,99,0.3065,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,CI/CD,91,0.2817,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,co_skill,Security Certifications,91,0.2817,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,security,160,0.4954,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,software-engineering,68,0.2105,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,devops-sre,27,0.0836,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,legal,21,0.065,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,sales,17,0.0526,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,finance,11,0.0341,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,customer-success,6,0.0186,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,operations,5,0.0155,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,ai-ml,3,0.0093,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,other,3,0.0093,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,people,1,0.0031,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,role_family,product,1,0.0031,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,senior,143,0.4427,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,unknown,50,0.1548,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,mid,39,0.1207,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,staff,34,0.1053,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,director,17,0.0526,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,lead,17,0.0526,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,manager,13,0.0402,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,principal,7,0.0217,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,intern,2,0.0062,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,seniority,junior,1,0.0031,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,remote_policy,hybrid,167,0.517,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,remote_policy,remote,64,0.1981,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,remote_policy,onsite,56,0.1734,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,remote_policy,unknown,36,0.1115,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,salary_yearly,USD p25,161356,,164,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,salary_yearly,USD median,202975,,164,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,salary_yearly,USD p75,263375,,164,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,postings_with_ai_tool_mention,180,0.5573,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,ai-tools-usage,134,0.4149,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,ai-agents,88,0.2724,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,llm-usage,66,0.2043,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ISO 27001,2026-12-15,ai_mentions,ai-assisted-coding,36,0.1115,323,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Airflow,2026-12-15,overview,postings_mentioning_skill,366,0.0099,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,employers,distinct_employers,122,,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,employers,largest_employer_share,0.0492,0.0492,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Python,298,0.8142,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Data Pipelines,219,0.5984,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,SQL,207,0.5656,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,AWS,162,0.4426,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Machine Learning,162,0.4426,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Apache Spark,152,0.4153,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Data Warehousing,146,0.3989,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Data Governance,139,0.3798,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Observability,139,0.3798,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,dbt,120,0.3279,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Kafka,120,0.3279,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,co_skill,Kubernetes,118,0.3224,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,software-engineering,129,0.3525,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,data,126,0.3443,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,ai-ml,61,0.1667,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,devops-sre,11,0.0301,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,sales,11,0.0301,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,product,9,0.0246,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,other,6,0.0164,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,finance,4,0.0109,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,operations,3,0.0082,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,customer-success,2,0.0055,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,marketing,2,0.0055,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,role_family,security,2,0.0055,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,senior,171,0.4672,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,staff,50,0.1366,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,mid,42,0.1148,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,unknown,33,0.0902,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,manager,27,0.0738,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,junior,11,0.0301,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,principal,10,0.0273,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,lead,9,0.0246,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,director,8,0.0219,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,seniority,intern,5,0.0137,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,remote_policy,hybrid,143,0.3907,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,remote_policy,remote,115,0.3142,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,remote_policy,onsite,55,0.1503,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,remote_policy,unknown,53,0.1448,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,salary_yearly,USD p25,176500,,203,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,salary_yearly,USD median,215000,,203,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,salary_yearly,USD p75,251250,,203,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,postings_with_ai_tool_mention,205,0.5601,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,ai-tools-usage,117,0.3197,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,llm-usage,117,0.3197,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,ai-agents,107,0.2923,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Airflow,2026-12-15,ai_mentions,ai-assisted-coding,54,0.1475,366,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

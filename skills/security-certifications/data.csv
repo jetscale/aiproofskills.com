@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Security Certifications,2026-12-15,overview,postings_mentioning_skill,275,0.0074,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,employers,distinct_employers,103,,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,employers,largest_employer_share,0.16,0.16,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,AWS,126,0.4582,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,NIST,104,0.3782,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Azure,95,0.3455,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,IAM,92,0.3345,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Incident Management,92,0.3345,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Cloud Security,91,0.3309,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,GCP,91,0.3309,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,ISO 27001,91,0.3309,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Python,88,0.32,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,SOC 2,77,0.28,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Cloud Architecture,75,0.2727,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,co_skill,Network Security,66,0.24,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,security,140,0.5091,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,software-engineering,34,0.1236,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,sales,33,0.12,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,finance,14,0.0509,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,other,14,0.0509,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,devops-sre,10,0.0364,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,legal,9,0.0327,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,customer-success,8,0.0291,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,product,7,0.0255,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,ai-ml,3,0.0109,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,operations,2,0.0073,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,role_family,data,1,0.0036,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,senior,127,0.4618,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,staff,31,0.1127,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,mid,30,0.1091,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,principal,23,0.0836,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,unknown,21,0.0764,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,director,18,0.0655,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,lead,13,0.0473,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,manager,11,0.04,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,seniority,junior,1,0.0036,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,remote_policy,hybrid,117,0.4255,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,remote_policy,remote,91,0.3309,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,remote_policy,onsite,36,0.1309,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,remote_policy,unknown,31,0.1127,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,salary_yearly,USD p25,172800,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,salary_yearly,USD median,190500,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,salary_yearly,USD p75,244550,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,postings_with_ai_tool_mention,152,0.5527,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,ai-tools-usage,119,0.4327,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,llm-usage,77,0.28,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,ai-agents,49,0.1782,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Security Certifications,2026-12-15,ai_mentions,ai-assisted-coding,29,0.1055,275,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

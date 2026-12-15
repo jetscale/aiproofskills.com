@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+Delta Lake,2026-12-15,overview,postings_mentioning_skill,104,0.0028,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,employers,distinct_employers,25,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,employers,largest_employer_share,0.5192,0.5192,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Apache Spark,91,0.875,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Data Pipelines,65,0.625,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Python,65,0.625,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,AWS,64,0.6154,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Machine Learning,63,0.6058,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Data Warehousing,53,0.5096,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,SQL,53,0.5096,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Azure,51,0.4904,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,Kafka,46,0.4423,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,GCP,41,0.3942,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,ETL,37,0.3558,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,co_skill,MLflow,37,0.3558,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,sales,41,0.3942,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,software-engineering,36,0.3462,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,data,13,0.125,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,ai-ml,5,0.0481,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,marketing,5,0.0481,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,product,2,0.0192,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,customer-success,1,0.0096,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,role_family,devops-sre,1,0.0096,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,senior,61,0.5865,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,staff,10,0.0962,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,manager,9,0.0865,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,mid,8,0.0769,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,unknown,6,0.0577,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,director,3,0.0288,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,lead,3,0.0288,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,junior,2,0.0192,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,seniority,principal,2,0.0192,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,remote_policy,unknown,42,0.4038,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,remote_policy,remote,29,0.2788,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,remote_policy,hybrid,27,0.2596,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,remote_policy,onsite,6,0.0577,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,salary_yearly,USD p25,184200,,63,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,salary_yearly,USD median,213750,,63,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,salary_yearly,USD p75,266225,,63,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,postings_with_ai_tool_mention,49,0.4712,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,llm-usage,32,0.3077,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,ai-tools-usage,30,0.2885,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,ai-agents,25,0.2404,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Delta Lake,2026-12-15,ai_mentions,ai-assisted-coding,13,0.125,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

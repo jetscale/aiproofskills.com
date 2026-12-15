@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+Apache Iceberg,2026-12-15,overview,postings_mentioning_skill,123,0.0033,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,employers,distinct_employers,50,,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,employers,largest_employer_share,0.0894,0.0894,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Data Warehousing,84,0.6829,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Apache Spark,75,0.6098,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Python,68,0.5528,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Distributed Systems,66,0.5366,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,AWS,61,0.4959,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Data Pipelines,58,0.4715,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Machine Learning,56,0.4553,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Kafka,53,0.4309,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Java,52,0.4228,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Observability,51,0.4146,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,Kubernetes,46,0.374,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,co_skill,SQL,46,0.374,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,software-engineering,68,0.5528,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,data,17,0.1382,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,devops-sre,12,0.0976,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,ai-ml,8,0.065,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,marketing,5,0.0407,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,product,5,0.0407,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,customer-success,4,0.0325,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,sales,3,0.0244,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,role_family,other,1,0.0081,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,senior,47,0.3821,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,staff,32,0.2602,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,manager,16,0.1301,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,mid,9,0.0732,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,principal,6,0.0488,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,intern,3,0.0244,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,junior,3,0.0244,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,lead,3,0.0244,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,unknown,3,0.0244,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,seniority,director,1,0.0081,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,remote_policy,remote,55,0.4472,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,remote_policy,hybrid,37,0.3008,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,remote_policy,unknown,17,0.1382,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,remote_policy,onsite,14,0.1138,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,salary_yearly,USD p25,178560,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,salary_yearly,USD median,215000,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,salary_yearly,USD p75,253228,,81,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,postings_with_ai_tool_mention,81,0.6585,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,ai-tools-usage,58,0.4715,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,ai-agents,43,0.3496,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,llm-usage,43,0.3496,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Apache Iceberg,2026-12-15,ai_mentions,ai-assisted-coding,27,0.2195,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

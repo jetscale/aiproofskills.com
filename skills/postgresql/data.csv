@@ -1,0 +1,56 @@
+skill,snapshot,section,label,value,share,n,license
+PostgreSQL,2026-12-15,overview,postings_mentioning_skill,975,0.0263,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,employers,distinct_employers,192,,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,employers,largest_employer_share,0.0503,0.0503,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,AWS,480,0.4923,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Kubernetes,422,0.4328,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Python,422,0.4328,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Go,337,0.3456,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Observability,337,0.3456,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Distributed Systems,333,0.3415,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,TypeScript,332,0.3405,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,React,322,0.3303,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,CI/CD,289,0.2964,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Java,285,0.2923,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,SQL,273,0.28,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,co_skill,Incident Management,270,0.2769,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,software-engineering,648,0.6646,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,devops-sre,89,0.0913,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,ai-ml,71,0.0728,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,sales,44,0.0451,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,customer-success,34,0.0349,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,security,26,0.0267,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,data,21,0.0215,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,product,18,0.0185,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,marketing,8,0.0082,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,other,7,0.0072,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,people,5,0.0051,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,operations,2,0.0021,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,finance,1,0.001,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,role_family,legal,1,0.001,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,senior,436,0.4472,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,staff,147,0.1508,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,mid,123,0.1262,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,unknown,107,0.1097,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,manager,49,0.0503,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,principal,45,0.0462,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,junior,23,0.0236,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,lead,20,0.0205,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,director,15,0.0154,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,seniority,intern,10,0.0103,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,remote_policy,remote,358,0.3672,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,remote_policy,hybrid,351,0.36,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,remote_policy,unknown,148,0.1518,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,remote_policy,onsite,118,0.121,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,USD p25,177750,,411,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,USD median,206500,,411,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,USD p75,237500,,411,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,EUR p25,78500,,58,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,EUR median,95000,,58,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,salary_yearly,EUR p75,122302,,58,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,postings_with_ai_tool_mention,578,0.5928,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,ai-tools-usage,407,0.4174,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,llm-usage,259,0.2656,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,ai-agents,242,0.2482,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PostgreSQL,2026-12-15,ai_mentions,ai-assisted-coding,221,0.2267,975,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

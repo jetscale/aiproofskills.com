@@ -1,0 +1,55 @@
+skill,snapshot,section,label,value,share,n,license
+Docker,2026-12-15,overview,postings_mentioning_skill,1078,0.0291,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,employers,distinct_employers,205,,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,employers,largest_employer_share,0.0427,0.0427,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Kubernetes,862,0.7996,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,AWS,720,0.6679,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Python,628,0.5826,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,CI/CD,595,0.5519,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,GCP,482,0.4471,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Azure,431,0.3998,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Observability,409,0.3794,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Go,369,0.3423,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Cloud Architecture,351,0.3256,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Java,350,0.3247,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Terraform,340,0.3154,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,co_skill,Distributed Systems,338,0.3135,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,software-engineering,601,0.5575,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,ai-ml,140,0.1299,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,devops-sre,122,0.1132,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,sales,60,0.0557,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,security,52,0.0482,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,customer-success,41,0.038,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,data,28,0.026,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,marketing,13,0.0121,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,other,10,0.0093,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,operations,4,0.0037,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,product,4,0.0037,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,finance,2,0.0019,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,role_family,design,1,0.0009,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,senior,501,0.4647,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,mid,153,0.1419,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,unknown,149,0.1382,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,staff,141,0.1308,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,manager,45,0.0417,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,principal,34,0.0315,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,lead,21,0.0195,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,junior,12,0.0111,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,director,11,0.0102,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,seniority,intern,11,0.0102,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,remote_policy,hybrid,481,0.4462,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,remote_policy,remote,235,0.218,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,remote_policy,unknown,208,0.1929,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,remote_policy,onsite,154,0.1429,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,USD p25,167250,,436,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,USD median,197500,,436,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,USD p75,232775,,436,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,EUR p25,70438,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,EUR median,79625,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,salary_yearly,EUR p75,102500,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,postings_with_ai_tool_mention,585,0.5427,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,ai-tools-usage,392,0.3636,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,llm-usage,320,0.2968,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,ai-agents,260,0.2412,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Docker,2026-12-15,ai_mentions,ai-assisted-coding,184,0.1707,1078,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

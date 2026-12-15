@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Microservices,2026-12-15,overview,postings_mentioning_skill,725,0.0196,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,employers,distinct_employers,145,,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,employers,largest_employer_share,0.0855,0.0855,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Kubernetes,418,0.5766,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,AWS,377,0.52,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Distributed Systems,363,0.5007,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Java,353,0.4869,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Python,331,0.4566,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Cloud Architecture,323,0.4455,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,CI/CD,268,0.3697,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Go,249,0.3434,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Observability,247,0.3407,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,GCP,225,0.3103,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,SQL,206,0.2841,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,co_skill,Kafka,205,0.2828,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,software-engineering,439,0.6055,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,sales,132,0.1821,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,ai-ml,46,0.0634,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,devops-sre,41,0.0566,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,security,29,0.04,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,other,9,0.0124,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,customer-success,7,0.0097,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,marketing,7,0.0097,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,product,7,0.0097,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,data,3,0.0041,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,finance,2,0.0028,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,people,2,0.0028,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,role_family,design,1,0.0014,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,senior,339,0.4676,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,staff,107,0.1476,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,mid,90,0.1241,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,unknown,51,0.0703,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,principal,37,0.051,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,manager,33,0.0455,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,director,23,0.0317,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,lead,23,0.0317,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,junior,13,0.0179,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,seniority,intern,9,0.0124,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,remote_policy,hybrid,350,0.4828,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,remote_policy,remote,174,0.24,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,remote_policy,unknown,123,0.1697,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,remote_policy,onsite,78,0.1076,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,salary_yearly,USD p25,167500,,312,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,salary_yearly,USD median,196300,,312,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,salary_yearly,USD p75,235000,,312,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,postings_with_ai_tool_mention,438,0.6041,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,ai-tools-usage,286,0.3945,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,llm-usage,225,0.3103,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,ai-agents,158,0.2179,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Microservices,2026-12-15,ai_mentions,ai-assisted-coding,131,0.1807,725,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+Causal Inference,2026-12-15,overview,postings_mentioning_skill,194,0.0052,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,employers,distinct_employers,78,,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,employers,largest_employer_share,0.0619,0.0619,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Python,152,0.7835,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,A/B Testing,142,0.732,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,SQL,141,0.7268,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Machine Learning,135,0.6959,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Statistics,123,0.634,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,LLMs,57,0.2938,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,R,55,0.2835,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Data Pipelines,45,0.232,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Data Visualization,39,0.201,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Recommender Systems,34,0.1753,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Amplitude,32,0.1649,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,co_skill,Data Analysis,31,0.1598,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,data,128,0.6598,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,ai-ml,41,0.2113,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,other,7,0.0361,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,product,7,0.0361,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,software-engineering,7,0.0361,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,role_family,marketing,4,0.0206,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,senior,70,0.3608,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,staff,55,0.2835,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,unknown,20,0.1031,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,mid,12,0.0619,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,intern,9,0.0464,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,manager,9,0.0464,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,principal,8,0.0412,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,director,6,0.0309,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,lead,4,0.0206,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,seniority,junior,1,0.0052,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,remote_policy,hybrid,100,0.5155,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,remote_policy,remote,53,0.2732,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,remote_policy,onsite,21,0.1082,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,remote_policy,unknown,20,0.1031,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,salary_yearly,USD p25,194688,,116,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,salary_yearly,USD median,232850,,116,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,salary_yearly,USD p75,263250,,116,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,postings_with_ai_tool_mention,106,0.5464,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,llm-usage,70,0.3608,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,ai-tools-usage,60,0.3093,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,ai-agents,29,0.1495,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Causal Inference,2026-12-15,ai_mentions,ai-assisted-coding,16,0.0825,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

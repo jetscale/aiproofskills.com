@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+CloudFormation,2026-12-15,overview,postings_mentioning_skill,115,0.0031,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,employers,distinct_employers,48,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,employers,largest_employer_share,0.0957,0.0957,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,AWS,112,0.9739,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Terraform,112,0.9739,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Infrastructure as Code,110,0.9565,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Cloud Architecture,79,0.687,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Python,79,0.687,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Kubernetes,76,0.6609,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,CI/CD,75,0.6522,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Azure,64,0.5565,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,GCP,64,0.5565,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,IAM,50,0.4348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Distributed Systems,44,0.3826,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,co_skill,Go,43,0.3739,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,software-engineering,38,0.3304,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,devops-sre,36,0.313,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,sales,13,0.113,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,security,13,0.113,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,ai-ml,8,0.0696,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,data,4,0.0348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,customer-success,2,0.0174,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,role_family,other,1,0.0087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,senior,63,0.5478,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,unknown,21,0.1826,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,staff,15,0.1304,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,mid,8,0.0696,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,principal,3,0.0261,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,lead,2,0.0174,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,manager,2,0.0174,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,seniority,intern,1,0.0087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,remote_policy,hybrid,39,0.3391,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,remote_policy,remote,28,0.2435,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,remote_policy,unknown,26,0.2261,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,remote_policy,onsite,22,0.1913,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,salary_yearly,USD p25,175000,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,salary_yearly,USD median,204000,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,salary_yearly,USD p75,234500,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,postings_with_ai_tool_mention,50,0.4348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,ai-tools-usage,27,0.2348,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,llm-usage,24,0.2087,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,ai-agents,18,0.1565,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CloudFormation,2026-12-15,ai_mentions,ai-assisted-coding,14,0.1217,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

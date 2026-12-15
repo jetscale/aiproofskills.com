@@ -1,0 +1,60 @@
+skill,snapshot,section,label,value,share,n,license
+Salesforce,2026-12-15,overview,postings_mentioning_skill,3506,0.0947,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,employers,distinct_employers,268,,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,employers,largest_employer_share,0.0454,0.0454,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,SQL,453,0.1292,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,AI Agents,365,0.1041,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Data Visualization,341,0.0973,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Excel,324,0.0924,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Tableau,313,0.0893,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Business Intelligence,279,0.0796,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Python,268,0.0764,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,AWS,230,0.0656,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,LLMs,213,0.0608,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Data Governance,207,0.059,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,Cloud Architecture,180,0.0513,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,co_skill,GCP,178,0.0508,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,sales,1953,0.557,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,software-engineering,321,0.0916,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,operations,281,0.0801,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,customer-success,237,0.0676,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,marketing,225,0.0642,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,finance,113,0.0322,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,other,104,0.0297,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,ai-ml,69,0.0197,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,product,54,0.0154,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,data,48,0.0137,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,devops-sre,42,0.012,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,legal,27,0.0077,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,people,14,0.004,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,design,10,0.0029,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,role_family,security,8,0.0023,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,senior,1219,0.3477,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,unknown,711,0.2028,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,mid,564,0.1609,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,junior,313,0.0893,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,director,213,0.0608,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,manager,186,0.0531,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,lead,178,0.0508,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,staff,45,0.0128,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,principal,39,0.0111,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,seniority,intern,38,0.0108,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,remote_policy,hybrid,1639,0.4675,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,remote_policy,remote,910,0.2596,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,remote_policy,unknown,554,0.158,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,remote_policy,onsite,403,0.1149,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,USD p25,117364,,1798,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,USD median,157500,,1798,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,USD p75,205000,,1798,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,EUR p25,46781,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,EUR median,69750,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,EUR p75,122236,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,GBP p25,51008,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,GBP median,82500,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,salary_yearly,GBP p75,115813,,39,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1450,0.4136,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,ai-tools-usage,1229,0.3505,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,ai-agents,398,0.1135,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,llm-usage,398,0.1135,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Salesforce,2026-12-15,ai_mentions,ai-assisted-coding,165,0.0471,3506,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

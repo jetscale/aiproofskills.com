@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+MLflow,2026-12-15,overview,postings_mentioning_skill,245,0.0066,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,employers,distinct_employers,80,,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,employers,largest_employer_share,0.1837,0.1837,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,Machine Learning,218,0.8898,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,Python,203,0.8286,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,AWS,155,0.6327,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,LLMs,136,0.5551,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,GCP,133,0.5429,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,MLOps,133,0.5429,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,AI Agents,116,0.4735,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,Azure,114,0.4653,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,SQL,101,0.4122,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,CI/CD,92,0.3755,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,Observability,91,0.3714,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,co_skill,Data Pipelines,89,0.3633,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,ai-ml,124,0.5061,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,sales,47,0.1918,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,software-engineering,26,0.1061,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,data,25,0.102,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,devops-sre,7,0.0286,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,marketing,7,0.0286,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,operations,2,0.0082,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,other,2,0.0082,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,product,2,0.0082,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,security,2,0.0082,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,role_family,finance,1,0.0041,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,senior,123,0.502,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,staff,42,0.1714,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,unknown,17,0.0694,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,mid,15,0.0612,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,manager,12,0.049,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,principal,12,0.049,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,director,10,0.0408,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,lead,9,0.0367,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,intern,4,0.0163,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,seniority,junior,1,0.0041,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,remote_policy,hybrid,126,0.5143,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,remote_policy,unknown,60,0.2449,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,remote_policy,remote,48,0.1959,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,remote_policy,onsite,11,0.0449,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,salary_yearly,USD p25,182469,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,salary_yearly,USD median,208313,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,salary_yearly,USD p75,241906,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,postings_with_ai_tool_mention,191,0.7796,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,llm-usage,156,0.6367,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,ai-agents,121,0.4939,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,ai-tools-usage,96,0.3918,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MLflow,2026-12-15,ai_mentions,rag-retrieval,87,0.3551,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

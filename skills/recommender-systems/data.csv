@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+Recommender Systems,2026-12-15,overview,postings_mentioning_skill,174,0.0047,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,employers,distinct_employers,57,,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,employers,largest_employer_share,0.1149,0.1149,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,Machine Learning,160,0.9195,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,A/B Testing,104,0.5977,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,Python,97,0.5575,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,LLMs,86,0.4943,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,Deep Learning,56,0.3218,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,PyTorch,55,0.3161,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,Statistics,53,0.3046,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,MLOps,48,0.2759,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,TensorFlow,42,0.2414,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,AI Agents,41,0.2356,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,SQL,41,0.2356,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,co_skill,Feature Engineering,38,0.2184,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,ai-ml,104,0.5977,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,software-engineering,28,0.1609,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,data,26,0.1494,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,product,12,0.069,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,sales,2,0.0115,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,design,1,0.0057,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,role_family,marketing,1,0.0057,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,senior,71,0.408,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,staff,36,0.2069,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,manager,16,0.092,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,unknown,15,0.0862,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,mid,12,0.069,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,principal,11,0.0632,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,intern,7,0.0402,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,lead,3,0.0172,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,director,2,0.0115,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,seniority,junior,1,0.0057,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,remote_policy,hybrid,83,0.477,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,remote_policy,remote,56,0.3218,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,remote_policy,onsite,20,0.1149,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,remote_policy,unknown,15,0.0862,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,salary_yearly,USD p25,199450,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,salary_yearly,USD median,243000,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,salary_yearly,USD p75,291140,,115,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,postings_with_ai_tool_mention,130,0.7471,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,llm-usage,97,0.5575,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,ai-tools-usage,68,0.3908,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,ai-agents,42,0.2414,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Recommender Systems,2026-12-15,ai_mentions,rag-retrieval,41,0.2356,174,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

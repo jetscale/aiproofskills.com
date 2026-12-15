@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+NIST,2026-12-15,overview,postings_mentioning_skill,439,0.0119,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,employers,distinct_employers,116,,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,employers,largest_employer_share,0.0615,0.0615,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,AWS,207,0.4715,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Python,190,0.4328,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,SOC 2,179,0.4077,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,ISO 27001,162,0.369,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,IAM,153,0.3485,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Cloud Architecture,146,0.3326,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Incident Management,144,0.328,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,AI Agents,127,0.2893,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,GCP,126,0.287,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Azure,125,0.2847,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Kubernetes,122,0.2779,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,co_skill,Security Certifications,104,0.2369,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,security,182,0.4146,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,software-engineering,92,0.2096,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,sales,49,0.1116,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,devops-sre,36,0.082,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,legal,18,0.041,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,ai-ml,10,0.0228,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,product,9,0.0205,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,customer-success,8,0.0182,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,finance,8,0.0182,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,marketing,8,0.0182,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,operations,8,0.0182,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,data,6,0.0137,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,role_family,other,5,0.0114,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,senior,176,0.4009,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,staff,67,0.1526,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,mid,54,0.123,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,unknown,53,0.1207,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,principal,23,0.0524,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,lead,22,0.0501,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,director,21,0.0478,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,manager,20,0.0456,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,intern,2,0.0046,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,seniority,junior,1,0.0023,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,remote_policy,hybrid,179,0.4077,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,remote_policy,remote,125,0.2847,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,remote_policy,onsite,74,0.1686,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,remote_policy,unknown,61,0.139,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,salary_yearly,USD p25,167500,,286,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,salary_yearly,USD median,206400,,286,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,salary_yearly,USD p75,250000,,286,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,postings_with_ai_tool_mention,267,0.6082,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,ai-tools-usage,184,0.4191,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,ai-agents,131,0.2984,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,llm-usage,113,0.2574,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NIST,2026-12-15,ai_mentions,ai-assisted-coding,59,0.1344,439,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

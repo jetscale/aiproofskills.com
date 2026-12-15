@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Grafana,2026-12-15,overview,postings_mentioning_skill,593,0.016,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,employers,distinct_employers,131,,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,employers,largest_employer_share,0.199,0.199,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Observability,403,0.6796,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Kubernetes,348,0.5868,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,AWS,327,0.5514,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Prometheus,321,0.5413,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Python,292,0.4924,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Incident Management,278,0.4688,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Go,238,0.4013,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,GCP,237,0.3997,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Terraform,237,0.3997,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,SRE,211,0.3558,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,CI/CD,208,0.3508,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,co_skill,Cloud Architecture,194,0.3272,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,software-engineering,264,0.4452,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,devops-sre,154,0.2597,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,sales,44,0.0742,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,ai-ml,25,0.0422,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,customer-success,19,0.032,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,security,17,0.0287,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,marketing,16,0.027,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,data,14,0.0236,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,product,14,0.0236,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,operations,7,0.0118,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,other,7,0.0118,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,finance,4,0.0067,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,people,4,0.0067,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,legal,3,0.0051,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,role_family,design,1,0.0017,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,senior,280,0.4722,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,unknown,92,0.1551,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,staff,67,0.113,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,mid,58,0.0978,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,manager,30,0.0506,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,principal,26,0.0438,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,lead,17,0.0287,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,junior,12,0.0202,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,director,8,0.0135,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,seniority,intern,3,0.0051,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,remote_policy,remote,233,0.3929,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,remote_policy,hybrid,184,0.3103,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,remote_policy,onsite,108,0.1821,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,remote_policy,unknown,68,0.1147,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,USD p25,174078,,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,USD median,208312,,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,USD p75,239250,,255,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,EUR p25,78500,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,EUR median,106531,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,salary_yearly,EUR p75,133241,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,postings_with_ai_tool_mention,331,0.5582,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,ai-tools-usage,220,0.371,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,llm-usage,160,0.2698,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,ai-agents,131,0.2209,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Grafana,2026-12-15,ai_mentions,ai-assisted-coding,92,0.1551,593,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

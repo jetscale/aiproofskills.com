@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Vue.js,2026-12-15,overview,postings_mentioning_skill,248,0.0067,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,employers,distinct_employers,55,,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,employers,largest_employer_share,0.3226,0.3226,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,React,101,0.4073,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Python,80,0.3226,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,JavaScript,71,0.2863,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,TypeScript,60,0.2419,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,AWS,59,0.2379,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Kubernetes,52,0.2097,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Agile,49,0.1976,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Incident Management,48,0.1935,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Node.js,45,0.1815,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,Angular,43,0.1734,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,AI Agents,42,0.1694,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,co_skill,PostgreSQL,41,0.1653,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,software-engineering,106,0.4274,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,other,71,0.2863,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,marketing,11,0.0444,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,sales,9,0.0363,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,design,8,0.0323,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,security,7,0.0282,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,ai-ml,6,0.0242,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,customer-success,6,0.0242,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,operations,6,0.0242,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,data,4,0.0161,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,devops-sre,4,0.0161,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,people,4,0.0161,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,legal,3,0.0121,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,finance,2,0.0081,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,role_family,product,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,unknown,111,0.4476,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,senior,58,0.2339,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,mid,34,0.1371,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,staff,19,0.0766,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,lead,14,0.0565,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,principal,6,0.0242,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,intern,3,0.0121,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,director,2,0.0081,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,seniority,manager,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,remote_policy,onsite,105,0.4234,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,remote_policy,remote,74,0.2984,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,remote_policy,hybrid,58,0.2339,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,remote_policy,unknown,11,0.0444,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,salary_yearly,USD p25,158000,,49,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,salary_yearly,USD median,190000,,49,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,salary_yearly,USD p75,211000,,49,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,postings_with_ai_tool_mention,80,0.3226,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,ai-tools-usage,53,0.2137,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,ai-agents,49,0.1976,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,llm-usage,32,0.129,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vue.js,2026-12-15,ai_mentions,ai-assisted-coding,24,0.0968,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

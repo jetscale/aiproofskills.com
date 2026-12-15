@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Excel,2026-12-15,overview,postings_mentioning_skill,2124,0.0574,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,employers,distinct_employers,268,,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,employers,largest_employer_share,0.0452,0.0452,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,SQL,472,0.2222,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Data Visualization,369,0.1737,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Business Intelligence,360,0.1695,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Salesforce,324,0.1525,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Data Analysis,321,0.1511,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,SAP,211,0.0993,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Power BI,209,0.0984,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Tableau,201,0.0946,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Data Governance,173,0.0815,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Python,173,0.0815,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,Looker,148,0.0697,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,co_skill,NetSuite,136,0.064,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,operations,479,0.2255,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,finance,410,0.193,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,other,338,0.1591,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,sales,286,0.1347,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,software-engineering,137,0.0645,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,customer-success,92,0.0433,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,marketing,85,0.04,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,people,82,0.0386,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,data,46,0.0217,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,product,45,0.0212,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,legal,35,0.0165,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,security,35,0.0165,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,ai-ml,29,0.0137,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,design,17,0.008,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,role_family,devops-sre,8,0.0038,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,senior,697,0.3282,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,mid,405,0.1907,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,unknown,297,0.1398,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,junior,248,0.1168,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,intern,146,0.0687,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,manager,126,0.0593,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,lead,103,0.0485,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,director,67,0.0315,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,staff,21,0.0099,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,seniority,principal,14,0.0066,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,remote_policy,hybrid,856,0.403,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,remote_policy,onsite,515,0.2425,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,remote_policy,unknown,481,0.2265,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,remote_policy,remote,272,0.1281,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,USD p25,100000,,833,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,USD median,130000,,833,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,USD p75,172000,,833,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,EUR p25,31210,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,EUR median,47000,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,salary_yearly,EUR p75,75275,,35,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,postings_with_ai_tool_mention,572,0.2693,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,ai-tools-usage,502,0.2363,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,llm-usage,155,0.073,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,ai-agents,84,0.0395,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Excel,2026-12-15,ai_mentions,ai-assisted-coding,66,0.0311,2124,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

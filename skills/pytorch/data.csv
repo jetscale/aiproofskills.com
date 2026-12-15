@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+PyTorch,2026-12-15,overview,postings_mentioning_skill,515,0.0139,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,employers,distinct_employers,112,,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,employers,largest_employer_share,0.1262,0.1262,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Machine Learning,491,0.9534,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Python,419,0.8136,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,LLMs,281,0.5456,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,TensorFlow,249,0.4835,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Deep Learning,221,0.4291,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,MLOps,163,0.3165,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,AI Agents,147,0.2854,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Generative AI,143,0.2777,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Fine-tuning,138,0.268,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,Multimodal Models,137,0.266,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,scikit-learn,129,0.2505,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,co_skill,C++,121,0.235,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,ai-ml,358,0.6951,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,software-engineering,72,0.1398,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,data,29,0.0563,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,other,29,0.0563,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,sales,14,0.0272,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,product,3,0.0058,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,security,3,0.0058,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,devops-sre,2,0.0039,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,customer-success,1,0.0019,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,finance,1,0.0019,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,legal,1,0.0019,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,marketing,1,0.0019,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,role_family,operations,1,0.0019,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,senior,171,0.332,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,unknown,88,0.1709,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,staff,76,0.1476,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,intern,61,0.1184,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,mid,43,0.0835,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,principal,24,0.0466,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,junior,22,0.0427,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,lead,16,0.0311,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,manager,10,0.0194,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,seniority,director,4,0.0078,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,remote_policy,hybrid,278,0.5398,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,remote_policy,remote,95,0.1845,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,remote_policy,unknown,86,0.167,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,remote_policy,onsite,56,0.1087,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,salary_yearly,USD p25,183356,,290,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,salary_yearly,USD median,231000,,290,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,salary_yearly,USD p75,276000,,290,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,postings_with_ai_tool_mention,376,0.7301,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,llm-usage,319,0.6194,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,ai-agents,152,0.2951,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,ai-tools-usage,150,0.2913,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PyTorch,2026-12-15,ai_mentions,rag-retrieval,111,0.2155,515,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+Database Design,2026-12-15,overview,postings_mentioning_skill,262,0.0071,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,employers,distinct_employers,100,,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,employers,largest_employer_share,0.0878,0.0878,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,SQL,152,0.5802,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Python,127,0.4847,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,AWS,118,0.4504,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Observability,104,0.3969,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,PostgreSQL,102,0.3893,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,CI/CD,101,0.3855,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Kubernetes,87,0.3321,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Distributed Systems,80,0.3053,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Data Modeling,78,0.2977,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,GCP,78,0.2977,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,REST APIs,75,0.2863,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,co_skill,Cloud Architecture,71,0.271,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,software-engineering,138,0.5267,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,data,32,0.1221,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,customer-success,29,0.1107,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,ai-ml,26,0.0992,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,devops-sre,10,0.0382,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,sales,10,0.0382,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,product,9,0.0344,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,security,4,0.0153,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,other,3,0.0115,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,role_family,operations,1,0.0038,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,senior,128,0.4885,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,staff,33,0.126,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,mid,22,0.084,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,unknown,22,0.084,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,junior,19,0.0725,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,principal,16,0.0611,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,lead,13,0.0496,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,seniority,manager,9,0.0344,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,remote_policy,hybrid,109,0.416,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,remote_policy,remote,68,0.2595,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,remote_policy,unknown,44,0.1679,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,remote_policy,onsite,41,0.1565,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,salary_yearly,USD p25,160138,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,salary_yearly,USD median,192500,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,salary_yearly,USD p75,244514,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,postings_with_ai_tool_mention,142,0.542,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,ai-tools-usage,101,0.3855,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,llm-usage,73,0.2786,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,ai-agents,69,0.2634,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Database Design,2026-12-15,ai_mentions,ai-assisted-coding,46,0.1756,262,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+Ruby on Rails,2026-12-15,overview,postings_mentioning_skill,243,0.0066,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,employers,distinct_employers,40,,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,employers,largest_employer_share,0.214,0.214,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Ruby,208,0.856,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,React,146,0.6008,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Python,109,0.4486,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,TypeScript,106,0.4362,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Observability,103,0.4239,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Kubernetes,83,0.3416,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Incident Management,79,0.3251,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,AI Agents,76,0.3128,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Distributed Systems,70,0.2881,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Go,70,0.2881,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,AWS,68,0.2798,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,co_skill,Java,63,0.2593,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,software-engineering,167,0.6872,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,ai-ml,34,0.1399,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,devops-sre,16,0.0658,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,customer-success,10,0.0412,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,security,6,0.0247,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,sales,4,0.0165,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,design,3,0.0123,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,marketing,2,0.0082,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,role_family,product,1,0.0041,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,senior,105,0.4321,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,staff,61,0.251,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,mid,25,0.1029,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,manager,19,0.0782,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,unknown,12,0.0494,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,principal,7,0.0288,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,intern,5,0.0206,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,junior,4,0.0165,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,lead,3,0.0123,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,seniority,director,2,0.0082,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,remote_policy,hybrid,160,0.6584,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,remote_policy,remote,64,0.2634,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,remote_policy,onsite,11,0.0453,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,remote_policy,unknown,8,0.0329,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,salary_yearly,USD p25,180521,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,salary_yearly,USD median,208300,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,salary_yearly,USD p75,236625,,108,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,postings_with_ai_tool_mention,154,0.6337,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,ai-tools-usage,115,0.4733,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,ai-agents,79,0.3251,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,ai-assisted-coding,56,0.2305,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Ruby on Rails,2026-12-15,ai_mentions,llm-usage,50,0.2058,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

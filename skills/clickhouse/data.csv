@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+ClickHouse,2026-12-15,overview,postings_mentioning_skill,155,0.0042,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,employers,distinct_employers,47,,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,employers,largest_employer_share,0.1806,0.1806,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Kubernetes,89,0.5742,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Go,88,0.5677,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Observability,88,0.5677,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Incident Management,86,0.5548,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Distributed Systems,84,0.5419,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Python,63,0.4065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,AWS,62,0.4,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,GCP,60,0.3871,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,Kafka,59,0.3806,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,PostgreSQL,54,0.3484,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,AI Agents,47,0.3032,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,co_skill,CI/CD,46,0.2968,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,software-engineering,95,0.6129,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,devops-sre,24,0.1548,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,data,13,0.0839,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,security,9,0.0581,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,ai-ml,7,0.0452,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,sales,3,0.0194,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,finance,1,0.0065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,marketing,1,0.0065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,operations,1,0.0065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,role_family,product,1,0.0065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,senior,60,0.3871,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,staff,29,0.1871,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,unknown,18,0.1161,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,mid,17,0.1097,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,manager,14,0.0903,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,principal,9,0.0581,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,lead,4,0.0258,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,director,3,0.0194,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,seniority,intern,1,0.0065,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,remote_policy,remote,61,0.3935,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,remote_policy,hybrid,56,0.3613,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,remote_policy,onsite,29,0.1871,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,remote_policy,unknown,9,0.0581,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,salary_yearly,USD p25,189000,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,salary_yearly,USD median,228950,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,salary_yearly,USD p75,269270,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,postings_with_ai_tool_mention,96,0.6194,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,ai-agents,50,0.3226,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,ai-tools-usage,48,0.3097,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,llm-usage,38,0.2452,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ClickHouse,2026-12-15,ai_mentions,ai-assisted-coding,22,0.1419,155,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

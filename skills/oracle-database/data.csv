@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Oracle Database,2026-12-15,overview,postings_mentioning_skill,272,0.0073,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,employers,distinct_employers,67,,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,employers,largest_employer_share,0.2721,0.2721,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,SAP,161,0.5919,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,SQL,145,0.5331,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Python,99,0.364,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,AWS,86,0.3162,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Salesforce,73,0.2684,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Azure,70,0.2574,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,GCP,60,0.2206,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Workday,58,0.2132,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Cloud Architecture,57,0.2096,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,AI Agents,56,0.2059,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,NetSuite,48,0.1765,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,co_skill,Data Pipelines,47,0.1728,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,software-engineering,89,0.3272,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,sales,51,0.1875,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,finance,41,0.1507,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,ai-ml,28,0.1029,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,operations,23,0.0846,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,devops-sre,8,0.0294,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,other,8,0.0294,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,product,8,0.0294,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,customer-success,7,0.0257,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,data,4,0.0147,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,legal,3,0.011,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,role_family,marketing,2,0.0074,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,senior,130,0.4779,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,mid,34,0.125,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,unknown,26,0.0956,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,junior,20,0.0735,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,lead,17,0.0625,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,principal,17,0.0625,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,staff,10,0.0368,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,manager,8,0.0294,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,director,5,0.0184,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,seniority,intern,5,0.0184,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,remote_policy,hybrid,142,0.5221,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,remote_policy,unknown,52,0.1912,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,remote_policy,remote,45,0.1654,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,remote_policy,onsite,33,0.1213,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,salary_yearly,USD p25,142500,,114,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,salary_yearly,USD median,170769,,114,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,salary_yearly,USD p75,201875,,114,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,postings_with_ai_tool_mention,133,0.489,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,ai-tools-usage,88,0.3235,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,ai-agents,56,0.2059,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,llm-usage,45,0.1654,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Oracle Database,2026-12-15,ai_mentions,ai-assisted-coding,26,0.0956,272,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Unit Testing,2026-12-15,overview,postings_mentioning_skill,355,0.0096,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,employers,distinct_employers,114,,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,employers,largest_employer_share,0.0901,0.0901,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,CI/CD,171,0.4817,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Python,139,0.3915,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Java,103,0.2901,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,AWS,92,0.2592,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Kubernetes,91,0.2563,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,REST APIs,84,0.2366,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,C++,80,0.2254,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Observability,78,0.2197,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,TypeScript,75,0.2113,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Distributed Systems,72,0.2028,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Test Automation,72,0.2028,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,co_skill,Agile,71,0.2,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,software-engineering,282,0.7944,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,other,16,0.0451,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,devops-sre,13,0.0366,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,ai-ml,12,0.0338,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,sales,7,0.0197,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,data,6,0.0169,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,people,5,0.0141,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,security,4,0.0113,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,finance,3,0.0085,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,operations,3,0.0085,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,marketing,2,0.0056,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,customer-success,1,0.0028,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,role_family,product,1,0.0028,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,senior,152,0.4282,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,mid,59,0.1662,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,staff,45,0.1268,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,unknown,40,0.1127,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,lead,18,0.0507,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,intern,14,0.0394,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,manager,9,0.0254,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,junior,7,0.0197,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,principal,7,0.0197,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,seniority,director,4,0.0113,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,remote_policy,hybrid,145,0.4085,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,remote_policy,unknown,91,0.2563,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,remote_policy,remote,60,0.169,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,remote_policy,onsite,59,0.1662,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,salary_yearly,USD p25,148625,,148,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,salary_yearly,USD median,182458,,148,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,salary_yearly,USD p75,225988,,148,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,postings_with_ai_tool_mention,155,0.4366,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,ai-tools-usage,119,0.3352,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,ai-assisted-coding,82,0.231,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,llm-usage,78,0.2197,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unit Testing,2026-12-15,ai_mentions,ai-agents,77,0.2169,355,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+ArgoCD,2026-12-15,overview,postings_mentioning_skill,281,0.0076,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,employers,distinct_employers,100,,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,employers,largest_employer_share,0.0819,0.0819,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Kubernetes,251,0.8932,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Terraform,210,0.7473,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Python,196,0.6975,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Infrastructure as Code,185,0.6584,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,AWS,182,0.6477,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Observability,178,0.6335,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Go,168,0.5979,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,CI/CD,163,0.5801,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Incident Management,163,0.5801,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,GCP,140,0.4982,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,Cloud Architecture,121,0.4306,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,co_skill,SRE,119,0.4235,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,devops-sre,122,0.4342,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,software-engineering,103,0.3665,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,ai-ml,22,0.0783,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,security,15,0.0534,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,data,10,0.0356,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,sales,4,0.0142,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,customer-success,2,0.0071,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,marketing,2,0.0071,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,role_family,other,1,0.0036,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,senior,157,0.5587,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,unknown,42,0.1495,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,staff,35,0.1246,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,mid,23,0.0819,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,manager,12,0.0427,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,principal,9,0.032,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,intern,1,0.0036,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,junior,1,0.0036,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,seniority,lead,1,0.0036,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,remote_policy,hybrid,106,0.3772,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,remote_policy,remote,105,0.3737,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,remote_policy,onsite,36,0.1281,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,remote_policy,unknown,34,0.121,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,salary_yearly,USD p25,180031,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,salary_yearly,USD median,212125,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,salary_yearly,USD p75,247500,,128,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,postings_with_ai_tool_mention,161,0.573,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,ai-tools-usage,113,0.4021,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,ai-agents,75,0.2669,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,llm-usage,65,0.2313,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+ArgoCD,2026-12-15,ai_mentions,ai-assisted-coding,58,0.2064,281,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,42 @@
+skill,snapshot,section,label,value,share,n,license
+FastAPI,2026-12-15,overview,postings_mentioning_skill,102,0.0028,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,employers,distinct_employers,47,,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,employers,largest_employer_share,0.0882,0.0882,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,Python,100,0.9804,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,AWS,59,0.5784,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,PostgreSQL,58,0.5686,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,Kubernetes,53,0.5196,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,Docker,52,0.5098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,CI/CD,50,0.4902,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,AI Agents,49,0.4804,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,LLMs,48,0.4706,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,Observability,44,0.4314,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,TypeScript,42,0.4118,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,GCP,40,0.3922,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,co_skill,React,40,0.3922,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,role_family,software-engineering,60,0.5882,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,role_family,ai-ml,35,0.3431,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,role_family,data,6,0.0588,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,role_family,marketing,1,0.0098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,senior,48,0.4706,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,mid,14,0.1373,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,staff,14,0.1373,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,unknown,12,0.1176,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,manager,7,0.0686,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,intern,4,0.0392,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,director,1,0.0098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,junior,1,0.0098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,seniority,lead,1,0.0098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,remote_policy,hybrid,50,0.4902,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,remote_policy,unknown,24,0.2353,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,remote_policy,remote,16,0.1569,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,remote_policy,onsite,12,0.1176,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,salary_yearly,USD p25,161000,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,salary_yearly,USD median,185000,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,salary_yearly,USD p75,227700,,45,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,postings_with_ai_tool_mention,72,0.7059,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,ai-agents,52,0.5098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,llm-usage,52,0.5098,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,ai-tools-usage,41,0.402,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+FastAPI,2026-12-15,ai_mentions,ai-assisted-coding,26,0.2549,102,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

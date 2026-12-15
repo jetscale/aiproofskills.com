@@ -1,0 +1,58 @@
+skill,snapshot,section,label,value,share,n,license
+Go,2026-12-15,overview,postings_mentioning_skill,2184,0.059,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,employers,distinct_employers,242,,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,employers,largest_employer_share,0.0632,0.0632,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Python,1389,0.636,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Kubernetes,1047,0.4794,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Distributed Systems,987,0.4519,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,AWS,900,0.4121,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Observability,887,0.4061,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Incident Management,761,0.3484,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Java,757,0.3466,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,Cloud Architecture,706,0.3233,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,CI/CD,677,0.31,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,GCP,647,0.2962,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,TypeScript,597,0.2734,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,co_skill,AI Agents,593,0.2715,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,software-engineering,1317,0.603,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,devops-sre,282,0.1291,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,security,238,0.109,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,ai-ml,145,0.0664,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,sales,101,0.0462,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,customer-success,27,0.0124,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,data,25,0.0114,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,marketing,18,0.0082,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,product,14,0.0064,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,other,11,0.005,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,operations,3,0.0014,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,design,2,0.0009,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,role_family,finance,1,0.0005,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,senior,936,0.4286,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,staff,374,0.1712,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,unknown,319,0.1461,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,mid,241,0.1103,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,manager,97,0.0444,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,principal,84,0.0385,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,junior,46,0.0211,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,intern,41,0.0188,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,lead,36,0.0165,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,seniority,director,10,0.0046,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,remote_policy,hybrid,825,0.3777,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,remote_policy,remote,668,0.3059,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,remote_policy,onsite,380,0.174,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,remote_policy,unknown,311,0.1424,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,USD p25,182500,,1153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,USD median,215000,,1153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,USD p75,250475,,1153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,EUR p25,75200,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,EUR median,87026,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,EUR p75,114425,,90,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,GBP p25,115000,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,GBP median,143250,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,salary_yearly,GBP p75,232500,,36,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1226,0.5614,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,ai-tools-usage,781,0.3576,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,ai-agents,617,0.2825,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,llm-usage,590,0.2701,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Go,2026-12-15,ai_mentions,ai-assisted-coding,372,0.1703,2184,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

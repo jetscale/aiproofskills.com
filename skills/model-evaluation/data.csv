@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Model Evaluation,2026-12-15,overview,postings_mentioning_skill,715,0.0193,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,employers,distinct_employers,159,,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,employers,largest_employer_share,0.1189,0.1189,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,LLMs,493,0.6895,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,AI Agents,412,0.5762,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,Python,379,0.5301,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,Machine Learning,362,0.5063,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,Observability,203,0.2839,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,A/B Testing,169,0.2364,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,AWS,142,0.1986,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,MCP,140,0.1958,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,RAG,129,0.1804,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,TypeScript,129,0.1804,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,CI/CD,121,0.1692,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,co_skill,SQL,121,0.1692,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,ai-ml,327,0.4573,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,software-engineering,171,0.2392,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,product,57,0.0797,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,data,38,0.0531,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,security,27,0.0378,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,sales,23,0.0322,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,marketing,17,0.0238,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,design,12,0.0168,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,operations,11,0.0154,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,other,11,0.0154,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,customer-success,8,0.0112,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,devops-sre,6,0.0084,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,legal,3,0.0042,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,finance,2,0.0028,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,role_family,people,2,0.0028,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,senior,254,0.3552,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,staff,134,0.1874,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,unknown,128,0.179,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,mid,58,0.0811,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,manager,40,0.0559,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,lead,32,0.0448,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,principal,28,0.0392,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,director,18,0.0252,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,intern,14,0.0196,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,seniority,junior,9,0.0126,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,remote_policy,hybrid,342,0.4783,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,remote_policy,remote,183,0.2559,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,remote_policy,unknown,120,0.1678,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,remote_policy,onsite,70,0.0979,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,salary_yearly,USD p25,205500,,467,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,salary_yearly,USD median,247375,,467,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,salary_yearly,USD p75,290725,,467,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,postings_with_ai_tool_mention,639,0.8937,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,llm-usage,532,0.7441,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,ai-agents,437,0.6112,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,ai-tools-usage,336,0.4699,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Model Evaluation,2026-12-15,ai_mentions,rag-retrieval,148,0.207,715,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

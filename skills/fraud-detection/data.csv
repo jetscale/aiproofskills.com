@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Fraud Detection,2026-12-15,overview,postings_mentioning_skill,494,0.0133,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,employers,distinct_employers,112,,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,employers,largest_employer_share,0.085,0.085,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Machine Learning,129,0.2611,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Python,116,0.2348,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,SQL,108,0.2186,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,LLMs,69,0.1397,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,AI Agents,66,0.1336,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,AWS,58,0.1174,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Incident Management,57,0.1154,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Data Analysis,49,0.0992,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Data Visualization,43,0.087,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Data Pipelines,42,0.085,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,A/B Testing,38,0.0769,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,co_skill,Distributed Systems,38,0.0769,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,software-engineering,84,0.17,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,legal,81,0.164,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,operations,63,0.1275,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,ai-ml,45,0.0911,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,sales,45,0.0911,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,finance,40,0.081,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,product,39,0.0789,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,customer-success,32,0.0648,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,data,24,0.0486,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,other,18,0.0364,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,security,14,0.0283,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,marketing,6,0.0121,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,design,2,0.004,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,role_family,people,1,0.002,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,senior,194,0.3927,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,unknown,56,0.1134,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,mid,50,0.1012,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,staff,49,0.0992,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,lead,37,0.0749,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,junior,33,0.0668,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,manager,32,0.0648,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,director,24,0.0486,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,intern,10,0.0202,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,seniority,principal,9,0.0182,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,remote_policy,hybrid,174,0.3522,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,remote_policy,remote,119,0.2409,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,remote_policy,unknown,116,0.2348,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,remote_policy,onsite,85,0.1721,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,salary_yearly,USD p25,155000,,201,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,salary_yearly,USD median,202500,,201,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,salary_yearly,USD p75,250583,,201,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,postings_with_ai_tool_mention,234,0.4737,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,ai-tools-usage,166,0.336,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,llm-usage,98,0.1984,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,ai-agents,68,0.1377,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Fraud Detection,2026-12-15,ai_mentions,ai-assisted-coding,26,0.0526,494,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

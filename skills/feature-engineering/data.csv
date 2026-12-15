@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Feature Engineering,2026-12-15,overview,postings_mentioning_skill,181,0.0049,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,employers,distinct_employers,78,,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,employers,largest_employer_share,0.0497,0.0497,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Machine Learning,169,0.9337,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Python,129,0.7127,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,MLOps,92,0.5083,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,LLMs,76,0.4199,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Data Pipelines,74,0.4088,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,AWS,69,0.3812,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Observability,69,0.3812,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,A/B Testing,67,0.3702,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Statistics,65,0.3591,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,Apache Spark,63,0.3481,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,PyTorch,57,0.3149,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,co_skill,SQL,56,0.3094,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,ai-ml,103,0.5691,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,data,33,0.1823,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,software-engineering,25,0.1381,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,sales,10,0.0552,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,product,3,0.0166,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,devops-sre,2,0.011,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,marketing,2,0.011,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,customer-success,1,0.0055,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,operations,1,0.0055,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,role_family,other,1,0.0055,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,senior,91,0.5028,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,staff,34,0.1878,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,manager,13,0.0718,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,mid,10,0.0552,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,principal,9,0.0497,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,lead,8,0.0442,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,unknown,7,0.0387,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,intern,6,0.0331,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,junior,2,0.011,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,seniority,director,1,0.0055,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,remote_policy,hybrid,86,0.4751,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,remote_policy,remote,51,0.2818,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,remote_policy,unknown,27,0.1492,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,remote_policy,onsite,17,0.0939,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,salary_yearly,USD p25,184744,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,salary_yearly,USD median,225000,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,salary_yearly,USD p75,260050,,104,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,postings_with_ai_tool_mention,119,0.6575,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,llm-usage,94,0.5193,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,ai-agents,55,0.3039,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,ai-tools-usage,49,0.2707,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Feature Engineering,2026-12-15,ai_mentions,rag-retrieval,48,0.2652,181,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+JAX,2026-12-15,overview,postings_mentioning_skill,113,0.0031,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,employers,distinct_employers,29,,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,employers,largest_employer_share,0.5221,0.5221,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,PyTorch,106,0.9381,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Machine Learning,105,0.9292,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Python,92,0.8142,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Deep Learning,62,0.5487,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,LLMs,61,0.5398,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,TensorFlow,58,0.5133,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,C++,50,0.4425,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Reinforcement Learning,45,0.3982,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Multimodal Models,31,0.2743,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Fine-tuning,24,0.2124,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,MLOps,23,0.2035,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,co_skill,Computer Vision,22,0.1947,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,ai-ml,83,0.7345,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,other,14,0.1239,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,software-engineering,13,0.115,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,data,1,0.0088,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,operations,1,0.0088,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,role_family,security,1,0.0088,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,intern,29,0.2566,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,senior,24,0.2124,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,staff,22,0.1947,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,unknown,19,0.1681,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,mid,9,0.0796,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,junior,3,0.0265,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,lead,3,0.0265,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,principal,2,0.0177,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,director,1,0.0088,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,seniority,manager,1,0.0088,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,remote_policy,hybrid,70,0.6195,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,remote_policy,unknown,23,0.2035,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,remote_policy,remote,11,0.0973,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,remote_policy,onsite,9,0.0796,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,salary_yearly,USD p25,176800,,84,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,salary_yearly,USD median,238000,,84,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,salary_yearly,USD p75,282500,,84,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,postings_with_ai_tool_mention,74,0.6549,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,llm-usage,66,0.5841,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,ai-agents,19,0.1681,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,ai-tools-usage,14,0.1239,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+JAX,2026-12-15,ai_mentions,rag-retrieval,6,0.0531,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+DynamoDB,2026-12-15,overview,postings_mentioning_skill,205,0.0055,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,employers,distinct_employers,58,,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,employers,largest_employer_share,0.1707,0.1707,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,AWS,151,0.7366,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,PostgreSQL,117,0.5707,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Python,102,0.4976,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Go,89,0.4341,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Kubernetes,82,0.4,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Java,75,0.3659,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Distributed Systems,74,0.361,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,TypeScript,72,0.3512,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,React,64,0.3122,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,Observability,62,0.3024,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,AI Agents,61,0.2976,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,co_skill,CI/CD,61,0.2976,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,software-engineering,164,0.8,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,ai-ml,16,0.078,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,devops-sre,8,0.039,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,security,7,0.0341,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,data,5,0.0244,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,sales,3,0.0146,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,customer-success,1,0.0049,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,role_family,operations,1,0.0049,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,senior,82,0.4,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,staff,36,0.1756,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,mid,31,0.1512,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,unknown,25,0.122,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,junior,10,0.0488,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,manager,8,0.039,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,lead,6,0.0293,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,principal,5,0.0244,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,director,1,0.0049,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,seniority,intern,1,0.0049,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,remote_policy,hybrid,88,0.4293,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,remote_policy,remote,67,0.3268,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,remote_policy,unknown,31,0.1512,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,remote_policy,onsite,19,0.0927,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,salary_yearly,USD p25,153025,,99,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,salary_yearly,USD median,185000,,99,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,salary_yearly,USD p75,237631,,99,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,postings_with_ai_tool_mention,149,0.7268,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,ai-tools-usage,108,0.5268,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,ai-assisted-coding,74,0.361,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,ai-agents,69,0.3366,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DynamoDB,2026-12-15,ai_mentions,llm-usage,57,0.278,205,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

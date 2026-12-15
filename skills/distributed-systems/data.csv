@@ -1,0 +1,56 @@
+skill,snapshot,section,label,value,share,n,license
+Distributed Systems,2026-12-15,overview,postings_mentioning_skill,2641,0.0713,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,employers,distinct_employers,251,,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,employers,largest_employer_share,0.0519,0.0519,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Python,1193,0.4517,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Observability,1061,0.4017,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Kubernetes,1036,0.3923,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Go,987,0.3737,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,AWS,985,0.373,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Cloud Architecture,875,0.3313,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Java,847,0.3207,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Incident Management,823,0.3116,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,Machine Learning,718,0.2719,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,CI/CD,641,0.2427,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,AI Agents,633,0.2397,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,co_skill,GCP,611,0.2314,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,software-engineering,1689,0.6395,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,ai-ml,275,0.1041,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,devops-sre,189,0.0716,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,sales,183,0.0693,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,security,104,0.0394,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,customer-success,57,0.0216,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,product,53,0.0201,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,data,29,0.011,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,operations,20,0.0076,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,other,18,0.0068,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,marketing,16,0.0061,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,people,4,0.0015,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,design,3,0.0011,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,role_family,finance,1,0.0004,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,senior,1110,0.4203,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,staff,528,0.1999,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,unknown,278,0.1053,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,mid,216,0.0818,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,manager,203,0.0769,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,principal,158,0.0598,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,director,47,0.0178,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,lead,36,0.0136,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,junior,35,0.0133,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,seniority,intern,30,0.0114,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,remote_policy,hybrid,1096,0.415,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,remote_policy,remote,764,0.2893,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,remote_policy,unknown,448,0.1696,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,remote_policy,onsite,333,0.1261,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,USD p25,187000,,1422,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,USD median,225000,,1422,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,USD p75,265500,,1422,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,EUR p25,78500,,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,EUR median,90650,,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,salary_yearly,EUR p75,112700,,123,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1450,0.549,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,ai-tools-usage,906,0.3431,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,llm-usage,732,0.2772,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,ai-agents,660,0.2499,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Distributed Systems,2026-12-15,ai_mentions,ai-assisted-coding,363,0.1374,2641,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

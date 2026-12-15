@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+Helm,2026-12-15,overview,postings_mentioning_skill,209,0.0056,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,employers,distinct_employers,82,,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,employers,largest_employer_share,0.0766,0.0766,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Kubernetes,202,0.9665,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Terraform,163,0.7799,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Observability,146,0.6986,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,AWS,139,0.6651,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Incident Management,133,0.6364,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Python,130,0.622,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Infrastructure as Code,119,0.5694,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,CI/CD,117,0.5598,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Go,105,0.5024,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,ArgoCD,102,0.488,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,GCP,101,0.4833,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,co_skill,Cloud Architecture,93,0.445,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,software-engineering,87,0.4163,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,devops-sre,82,0.3923,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,sales,11,0.0526,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,ai-ml,10,0.0478,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,data,8,0.0383,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,customer-success,4,0.0191,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,security,4,0.0191,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,marketing,2,0.0096,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,role_family,operations,1,0.0048,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,senior,113,0.5407,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,unknown,28,0.134,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,mid,27,0.1292,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,staff,26,0.1244,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,manager,5,0.0239,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,principal,4,0.0191,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,lead,3,0.0144,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,director,2,0.0096,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,seniority,junior,1,0.0048,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,remote_policy,remote,90,0.4306,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,remote_policy,hybrid,75,0.3589,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,remote_policy,onsite,24,0.1148,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,remote_policy,unknown,20,0.0957,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,salary_yearly,USD p25,175000,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,salary_yearly,USD median,196000,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,salary_yearly,USD p75,230000,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,postings_with_ai_tool_mention,128,0.6124,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,ai-tools-usage,73,0.3493,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,ai-agents,63,0.3014,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,llm-usage,48,0.2297,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Helm,2026-12-15,ai_mentions,ai-assisted-coding,41,0.1962,209,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

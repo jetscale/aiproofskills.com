@@ -1,0 +1,42 @@
+skill,snapshot,section,label,value,share,n,license
+Spring Boot,2026-12-15,overview,postings_mentioning_skill,118,0.0032,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,employers,distinct_employers,35,,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,employers,largest_employer_share,0.1441,0.1441,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Java,114,0.9661,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,AWS,81,0.6864,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,REST APIs,65,0.5508,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Kubernetes,57,0.4831,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,CI/CD,52,0.4407,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Microservices,48,0.4068,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Distributed Systems,45,0.3814,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Kafka,45,0.3814,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Cloud Architecture,42,0.3559,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,React,36,0.3051,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,SQL,34,0.2881,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,co_skill,Docker,33,0.2797,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,software-engineering,107,0.9068,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,ai-ml,3,0.0254,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,devops-sre,3,0.0254,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,security,3,0.0254,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,data,1,0.0085,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,role_family,sales,1,0.0085,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,senior,40,0.339,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,staff,36,0.3051,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,unknown,15,0.1271,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,mid,9,0.0763,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,principal,8,0.0678,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,manager,4,0.0339,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,junior,2,0.0169,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,lead,2,0.0169,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,director,1,0.0085,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,seniority,intern,1,0.0085,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,remote_policy,hybrid,72,0.6102,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,remote_policy,onsite,19,0.161,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,remote_policy,remote,18,0.1525,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,remote_policy,unknown,9,0.0763,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,postings_with_ai_tool_mention,54,0.4576,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,ai-tools-usage,40,0.339,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,ai-agents,28,0.2373,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,ai-assisted-coding,28,0.2373,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Spring Boot,2026-12-15,ai_mentions,llm-usage,24,0.2034,118,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

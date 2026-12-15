@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+GitLab,2026-12-15,overview,postings_mentioning_skill,163,0.0044,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,employers,distinct_employers,61,,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,employers,largest_employer_share,0.1043,0.1043,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,CI/CD,129,0.7914,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Python,108,0.6626,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Kubernetes,94,0.5767,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,AWS,89,0.546,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,GitHub,78,0.4785,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Terraform,71,0.4356,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Docker,67,0.411,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Git,62,0.3804,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Observability,59,0.362,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,GitLab CI,57,0.3497,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Infrastructure as Code,56,0.3436,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,co_skill,Cloud Architecture,53,0.3252,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,software-engineering,56,0.3436,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,devops-sre,34,0.2086,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,sales,17,0.1043,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,ai-ml,12,0.0736,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,data,10,0.0613,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,other,10,0.0613,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,security,10,0.0613,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,customer-success,4,0.0245,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,marketing,4,0.0245,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,operations,4,0.0245,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,design,1,0.0061,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,role_family,product,1,0.0061,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,senior,64,0.3926,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,unknown,42,0.2577,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,mid,23,0.1411,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,staff,11,0.0675,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,manager,9,0.0552,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,principal,5,0.0307,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,junior,4,0.0245,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,intern,3,0.0184,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,director,1,0.0061,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,seniority,lead,1,0.0061,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,remote_policy,hybrid,59,0.362,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,remote_policy,onsite,43,0.2638,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,remote_policy,remote,36,0.2209,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,remote_policy,unknown,25,0.1534,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,salary_yearly,USD p25,150000,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,salary_yearly,USD median,187500,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,salary_yearly,USD p75,219500,,57,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,postings_with_ai_tool_mention,86,0.5276,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,ai-tools-usage,57,0.3497,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,ai-agents,52,0.319,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,ai-assisted-coding,42,0.2577,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GitLab,2026-12-15,ai_mentions,llm-usage,39,0.2393,163,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+Penetration Testing,2026-12-15,overview,postings_mentioning_skill,172,0.0046,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,employers,distinct_employers,87,,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,employers,largest_employer_share,0.064,0.064,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Application Security,114,0.6628,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Python,107,0.6221,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Vulnerability Management,90,0.5233,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Threat Modeling,89,0.5174,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,CI/CD,72,0.4186,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,AWS,69,0.4012,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,LLMs,67,0.3895,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Go,64,0.3721,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Incident Management,64,0.3721,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,AI Agents,63,0.3663,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,Cloud Architecture,56,0.3256,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,co_skill,GCP,55,0.3198,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,security,158,0.9186,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,software-engineering,5,0.0291,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,other,3,0.0174,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,customer-success,2,0.0116,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,sales,2,0.0116,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,ai-ml,1,0.0058,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,role_family,devops-sre,1,0.0058,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,senior,59,0.343,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,staff,39,0.2267,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,mid,27,0.157,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,unknown,22,0.1279,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,principal,8,0.0465,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,lead,6,0.0349,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,director,4,0.0233,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,manager,4,0.0233,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,intern,2,0.0116,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,seniority,junior,1,0.0058,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,remote_policy,hybrid,71,0.4128,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,remote_policy,remote,58,0.3372,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,remote_policy,onsite,25,0.1453,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,remote_policy,unknown,18,0.1047,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,salary_yearly,USD p25,175500,,87,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,salary_yearly,USD median,225000,,87,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,salary_yearly,USD p75,266000,,87,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,postings_with_ai_tool_mention,116,0.6744,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,llm-usage,74,0.4302,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,ai-tools-usage,73,0.4244,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,ai-agents,67,0.3895,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Penetration Testing,2026-12-15,ai_mentions,ai-assisted-coding,25,0.1453,172,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

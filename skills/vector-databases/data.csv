@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Vector Databases,2026-12-15,overview,postings_mentioning_skill,375,0.0101,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,employers,distinct_employers,89,,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,employers,largest_employer_share,0.1973,0.1973,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Python,237,0.632,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Machine Learning,229,0.6107,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,RAG,218,0.5813,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,AI Agents,202,0.5387,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,LLMs,194,0.5173,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Observability,164,0.4373,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,AWS,162,0.432,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Kubernetes,146,0.3893,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,GCP,141,0.376,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Distributed Systems,139,0.3707,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Java,131,0.3493,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,co_skill,Azure,127,0.3387,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,ai-ml,129,0.344,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,software-engineering,108,0.288,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,sales,90,0.24,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,marketing,16,0.0427,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,security,8,0.0213,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,devops-sre,6,0.016,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,customer-success,5,0.0133,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,data,5,0.0133,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,product,5,0.0133,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,other,2,0.0053,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,role_family,operations,1,0.0027,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,senior,217,0.5787,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,principal,41,0.1093,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,staff,32,0.0853,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,mid,26,0.0693,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,unknown,22,0.0587,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,lead,14,0.0373,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,manager,13,0.0347,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,junior,6,0.016,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,director,3,0.008,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,seniority,intern,1,0.0027,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,remote_policy,hybrid,162,0.432,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,remote_policy,remote,119,0.3173,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,remote_policy,unknown,61,0.1627,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,remote_policy,onsite,33,0.088,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,salary_yearly,USD p25,165863,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,salary_yearly,USD median,198800,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,salary_yearly,USD p75,243000,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,postings_with_ai_tool_mention,368,0.9813,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,rag-retrieval,364,0.9707,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,llm-usage,254,0.6773,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,ai-agents,202,0.5387,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Vector Databases,2026-12-15,ai_mentions,ai-tools-usage,190,0.5067,375,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

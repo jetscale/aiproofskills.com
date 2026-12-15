@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+MATLAB,2026-12-15,overview,postings_mentioning_skill,248,0.0067,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,employers,distinct_employers,25,,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,employers,largest_employer_share,0.254,0.254,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Python,201,0.8105,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Data Analysis,71,0.2863,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,C++,65,0.2621,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,C,49,0.1976,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,R,44,0.1774,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,SQL,42,0.1694,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,System Design,36,0.1452,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Git,28,0.1129,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Test Automation,27,0.1089,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,GDPR,14,0.0565,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Statistics,14,0.0565,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,co_skill,Jira,13,0.0524,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,other,110,0.4435,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,software-engineering,104,0.4194,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,devops-sre,25,0.1008,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,operations,3,0.0121,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,security,2,0.0081,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,ai-ml,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,customer-success,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,data,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,role_family,design,1,0.004,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,senior,107,0.4315,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,unknown,50,0.2016,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,mid,33,0.1331,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,intern,21,0.0847,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,junior,18,0.0726,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,staff,9,0.0363,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,principal,7,0.0282,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,seniority,manager,3,0.0121,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,remote_policy,unknown,127,0.5121,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,remote_policy,onsite,74,0.2984,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,remote_policy,hybrid,34,0.1371,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,remote_policy,remote,13,0.0524,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,salary_yearly,USD p25,139178,,110,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,salary_yearly,USD median,153400,,110,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,salary_yearly,USD p75,201750,,110,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,ai_mentions,postings_with_ai_tool_mention,11,0.0444,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,ai_mentions,ai-tools-usage,10,0.0403,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,ai_mentions,ai-agents,2,0.0081,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+MATLAB,2026-12-15,ai_mentions,llm-usage,2,0.0081,248,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

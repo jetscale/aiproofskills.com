@@ -1,0 +1,43 @@
+skill,snapshot,section,label,value,share,n,license
+Pulumi,2026-12-15,overview,postings_mentioning_skill,149,0.004,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,employers,distinct_employers,45,,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,employers,largest_employer_share,0.3289,0.3289,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Terraform,147,0.9866,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Infrastructure as Code,143,0.9597,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Observability,105,0.7047,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Python,104,0.698,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,CI/CD,103,0.6913,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Cloud Architecture,98,0.6577,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Go,92,0.6174,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Distributed Systems,87,0.5839,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,AWS,85,0.5705,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,Kubernetes,76,0.5101,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,AI Agents,70,0.4698,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,co_skill,LLMs,67,0.4497,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,sales,53,0.3557,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,software-engineering,43,0.2886,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,devops-sre,38,0.255,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,ai-ml,8,0.0537,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,data,3,0.0201,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,security,3,0.0201,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,role_family,marketing,1,0.0067,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,senior,91,0.6107,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,unknown,21,0.1409,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,staff,16,0.1074,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,mid,8,0.0537,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,manager,6,0.0403,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,principal,5,0.0336,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,seniority,lead,2,0.0134,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,remote_policy,hybrid,73,0.4899,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,remote_policy,remote,39,0.2617,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,remote_policy,unknown,24,0.1611,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,remote_policy,onsite,13,0.0872,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,salary_yearly,USD p25,197500,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,salary_yearly,USD median,235050,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,salary_yearly,USD p75,262220,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,postings_with_ai_tool_mention,98,0.6577,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,ai-tools-usage,72,0.4832,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,ai-agents,71,0.4765,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,llm-usage,70,0.4698,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Pulumi,2026-12-15,ai_mentions,rag-retrieval,52,0.349,149,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

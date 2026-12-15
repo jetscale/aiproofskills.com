@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Android,2026-12-15,overview,postings_mentioning_skill,365,0.0099,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,employers,distinct_employers,115,,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,employers,largest_employer_share,0.063,0.063,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,iOS,247,0.6767,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Kotlin,155,0.4247,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Java,99,0.2712,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,React,96,0.263,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Python,93,0.2548,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,CI/CD,80,0.2192,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Swift,72,0.1973,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,AWS,57,0.1562,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,C++,55,0.1507,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,AI Agents,53,0.1452,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Incident Management,49,0.1342,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,co_skill,Observability,48,0.1315,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,software-engineering,238,0.6521,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,sales,29,0.0795,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,devops-sre,21,0.0575,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,customer-success,18,0.0493,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,design,13,0.0356,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,product,12,0.0329,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,security,12,0.0329,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,marketing,7,0.0192,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,other,6,0.0164,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,ai-ml,4,0.011,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,data,2,0.0055,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,operations,2,0.0055,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,role_family,people,1,0.0027,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,senior,140,0.3836,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,staff,61,0.1671,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,mid,47,0.1288,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,unknown,45,0.1233,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,manager,25,0.0685,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,junior,14,0.0384,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,lead,10,0.0274,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,principal,10,0.0274,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,intern,8,0.0219,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,seniority,director,5,0.0137,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,remote_policy,hybrid,157,0.4301,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,remote_policy,remote,93,0.2548,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,remote_policy,onsite,59,0.1616,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,remote_policy,unknown,56,0.1534,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,salary_yearly,USD p25,167500,,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,salary_yearly,USD median,210000,,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,salary_yearly,USD p75,250750,,194,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,postings_with_ai_tool_mention,166,0.4548,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,ai-tools-usage,138,0.3781,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,ai-assisted-coding,65,0.1781,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,llm-usage,64,0.1753,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Android,2026-12-15,ai_mentions,ai-agents,57,0.1562,365,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,59 @@
+skill,snapshot,section,label,value,share,n,license
+TypeScript,2026-12-15,overview,postings_mentioning_skill,1703,0.046,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,employers,distinct_employers,254,,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,employers,largest_employer_share,0.0693,0.0693,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Python,904,0.5308,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,React,862,0.5062,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,AI Agents,640,0.3758,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Go,597,0.3506,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,AWS,576,0.3382,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,JavaScript,567,0.3329,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Observability,537,0.3153,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,CI/CD,493,0.2895,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,LLMs,477,0.2801,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Kubernetes,472,0.2772,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Java,429,0.2519,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,co_skill,Incident Management,387,0.2272,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,software-engineering,1181,0.6935,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,ai-ml,181,0.1063,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,security,92,0.054,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,devops-sre,91,0.0534,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,sales,34,0.02,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,design,29,0.017,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,marketing,29,0.017,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,customer-success,28,0.0164,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,product,17,0.01,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,data,8,0.0047,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,other,5,0.0029,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,people,5,0.0029,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,finance,2,0.0012,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,role_family,operations,1,0.0006,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,senior,674,0.3958,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,staff,258,0.1515,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,unknown,245,0.1439,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,mid,204,0.1198,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,manager,87,0.0511,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,junior,75,0.044,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,intern,68,0.0399,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,principal,40,0.0235,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,lead,38,0.0223,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,seniority,director,14,0.0082,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,remote_policy,hybrid,685,0.4022,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,remote_policy,remote,482,0.283,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,remote_policy,onsite,340,0.1996,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,remote_policy,unknown,196,0.1151,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,USD p25,172500,,873,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,USD median,210000,,873,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,USD p75,245000,,873,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,EUR p25,72050,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,EUR median,95000,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,EUR p75,126500,,97,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,GBP p25,112500,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,GBP median,188000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,salary_yearly,GBP p75,232500,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1150,0.6753,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,ai-tools-usage,696,0.4087,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,ai-agents,680,0.3993,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,llm-usage,594,0.3488,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TypeScript,2026-12-15,ai_mentions,ai-assisted-coding,409,0.2402,1703,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Kotlin,2026-12-15,overview,postings_mentioning_skill,530,0.0143,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,employers,distinct_employers,102,,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,employers,largest_employer_share,0.1642,0.1642,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Java,294,0.5547,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Python,258,0.4868,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,AWS,239,0.4509,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,React,199,0.3755,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Kubernetes,174,0.3283,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Distributed Systems,171,0.3226,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,TypeScript,168,0.317,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Incident Management,167,0.3151,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Android,155,0.2925,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Observability,142,0.2679,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,CI/CD,134,0.2528,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,co_skill,Swift,131,0.2472,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,software-engineering,418,0.7887,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,ai-ml,46,0.0868,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,devops-sre,23,0.0434,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,security,16,0.0302,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,design,9,0.017,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,sales,5,0.0094,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,marketing,4,0.0075,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,product,4,0.0075,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,customer-success,3,0.0057,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,role_family,data,2,0.0038,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,senior,239,0.4509,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,staff,105,0.1981,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,mid,73,0.1377,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,manager,38,0.0717,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,unknown,22,0.0415,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,junior,14,0.0264,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,principal,13,0.0245,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,intern,12,0.0226,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,lead,9,0.017,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,seniority,director,5,0.0094,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,remote_policy,remote,212,0.4,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,remote_policy,hybrid,204,0.3849,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,remote_policy,unknown,63,0.1189,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,remote_policy,onsite,51,0.0962,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,salary_yearly,USD p25,180875,,278,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,salary_yearly,USD median,211000,,278,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,salary_yearly,USD p75,239760,,278,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,postings_with_ai_tool_mention,283,0.534,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,ai-tools-usage,220,0.4151,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,ai-assisted-coding,125,0.2358,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,llm-usage,121,0.2283,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Kotlin,2026-12-15,ai_mentions,ai-agents,118,0.2226,530,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

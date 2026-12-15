@@ -1,0 +1,43 @@
+skill,snapshot,section,label,value,share,n,license
+Cassandra,2026-12-15,overview,postings_mentioning_skill,153,0.0041,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,employers,distinct_employers,31,,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,employers,largest_employer_share,0.3137,0.3137,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Java,111,0.7255,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Python,84,0.549,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,PostgreSQL,74,0.4837,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Kubernetes,71,0.4641,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,GitHub,66,0.4314,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,AWS,62,0.4052,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Go,62,0.4052,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Cloud Architecture,59,0.3856,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,C++,56,0.366,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Elasticsearch,56,0.366,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,CI/CD,54,0.3529,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,co_skill,Distributed Systems,52,0.3399,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,role_family,software-engineering,121,0.7908,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,role_family,devops-sre,16,0.1046,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,role_family,sales,12,0.0784,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,role_family,ai-ml,3,0.0196,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,role_family,data,1,0.0065,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,senior,62,0.4052,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,unknown,22,0.1438,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,staff,18,0.1176,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,principal,17,0.1111,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,intern,13,0.085,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,junior,11,0.0719,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,mid,7,0.0458,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,lead,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,seniority,manager,1,0.0065,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,remote_policy,remote,58,0.3791,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,remote_policy,hybrid,50,0.3268,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,remote_policy,onsite,28,0.183,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,remote_policy,unknown,17,0.1111,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,salary_yearly,USD p25,167138,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,salary_yearly,USD median,171850,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,salary_yearly,USD p75,210000,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,postings_with_ai_tool_mention,59,0.3856,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,ai-tools-usage,46,0.3007,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,rag-retrieval,28,0.183,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,ai-assisted-coding,14,0.0915,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cassandra,2026-12-15,ai_mentions,ai-agents,11,0.0719,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

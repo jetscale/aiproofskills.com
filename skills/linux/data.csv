@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+Linux,2026-12-15,overview,postings_mentioning_skill,1304,0.0352,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,employers,distinct_employers,168,,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,employers,largest_employer_share,0.0736,0.0736,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Python,690,0.5291,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Kubernetes,498,0.3819,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,AWS,454,0.3482,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Go,383,0.2937,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Incident Management,370,0.2837,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,CI/CD,364,0.2791,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,C++,348,0.2669,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Distributed Systems,334,0.2561,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Azure,308,0.2362,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,GCP,308,0.2362,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Observability,299,0.2293,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,co_skill,Cloud Architecture,293,0.2247,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,software-engineering,578,0.4433,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,devops-sre,263,0.2017,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,customer-success,124,0.0951,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,security,112,0.0859,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,sales,93,0.0713,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,other,44,0.0337,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,ai-ml,40,0.0307,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,operations,16,0.0123,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,data,10,0.0077,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,marketing,10,0.0077,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,product,8,0.0061,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,design,2,0.0015,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,finance,2,0.0015,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,legal,1,0.0008,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,role_family,people,1,0.0008,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,senior,573,0.4394,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,unknown,246,0.1887,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,mid,155,0.1189,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,staff,141,0.1081,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,manager,43,0.033,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,junior,40,0.0307,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,principal,38,0.0291,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,lead,31,0.0238,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,intern,23,0.0176,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,seniority,director,14,0.0107,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,remote_policy,hybrid,511,0.3919,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,remote_policy,onsite,286,0.2193,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,remote_policy,remote,285,0.2186,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,remote_policy,unknown,222,0.1702,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,USD p25,164688,,596,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,USD median,200450,,596,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,USD p75,242540,,596,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,EUR p25,71250,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,EUR median,82500,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,salary_yearly,EUR p75,102500,,69,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,postings_with_ai_tool_mention,462,0.3543,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,ai-tools-usage,324,0.2485,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,llm-usage,166,0.1273,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,ai-agents,154,0.1181,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Linux,2026-12-15,ai_mentions,ai-assisted-coding,96,0.0736,1304,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

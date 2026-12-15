@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Zendesk,2026-12-15,overview,postings_mentioning_skill,227,0.0061,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,employers,distinct_employers,86,,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,employers,largest_employer_share,0.0661,0.0661,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Salesforce,96,0.4229,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Jira,78,0.3436,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,SQL,55,0.2423,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Python,45,0.1982,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,AI Agents,37,0.163,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Incident Management,35,0.1542,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Data Visualization,32,0.141,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,REST APIs,30,0.1322,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,LLMs,27,0.1189,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,JavaScript,25,0.1101,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Linux,25,0.1101,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,co_skill,Workday,25,0.1101,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,customer-success,99,0.4361,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,software-engineering,27,0.1189,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,operations,26,0.1145,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,people,16,0.0705,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,ai-ml,12,0.0529,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,devops-sre,11,0.0485,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,product,8,0.0352,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,sales,8,0.0352,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,other,6,0.0264,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,legal,5,0.022,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,finance,4,0.0176,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,data,2,0.0088,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,security,2,0.0088,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,role_family,marketing,1,0.0044,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,senior,72,0.3172,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,mid,56,0.2467,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,unknown,25,0.1101,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,junior,23,0.1013,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,manager,22,0.0969,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,lead,12,0.0529,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,staff,9,0.0396,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,director,5,0.022,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,intern,2,0.0088,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,seniority,principal,1,0.0044,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,remote_policy,hybrid,107,0.4714,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,remote_policy,remote,68,0.2996,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,remote_policy,onsite,28,0.1233,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,remote_policy,unknown,24,0.1057,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,salary_yearly,USD p25,104250,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,salary_yearly,USD median,138000,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,salary_yearly,USD p75,187130,,95,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,postings_with_ai_tool_mention,94,0.4141,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,ai-tools-usage,71,0.3128,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,llm-usage,49,0.2159,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,ai-agents,40,0.1762,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Zendesk,2026-12-15,ai_mentions,ai-assisted-coding,15,0.0661,227,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Anthropic API,2026-12-15,overview,postings_mentioning_skill,697,0.0188,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,employers,distinct_employers,184,,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,employers,largest_employer_share,0.0459,0.0459,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,AI Agents,385,0.5524,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,Python,361,0.5179,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,LLMs,257,0.3687,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,AWS,249,0.3572,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,SQL,204,0.2927,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,CI/CD,200,0.2869,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,Observability,192,0.2755,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,Machine Learning,166,0.2382,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,TypeScript,155,0.2224,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,MCP,149,0.2138,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,GCP,147,0.2109,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,co_skill,Kubernetes,136,0.1951,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,software-engineering,291,0.4175,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,ai-ml,123,0.1765,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,sales,67,0.0961,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,data,49,0.0703,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,security,29,0.0416,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,product,28,0.0402,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,design,25,0.0359,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,marketing,24,0.0344,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,operations,18,0.0258,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,devops-sre,17,0.0244,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,customer-success,14,0.0201,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,finance,8,0.0115,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,other,3,0.0043,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,role_family,legal,1,0.0014,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,senior,301,0.4319,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,staff,106,0.1521,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,mid,69,0.099,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,unknown,65,0.0933,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,lead,48,0.0689,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,director,35,0.0502,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,manager,29,0.0416,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,principal,22,0.0316,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,junior,12,0.0172,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,seniority,intern,10,0.0143,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,remote_policy,hybrid,337,0.4835,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,remote_policy,remote,195,0.2798,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,remote_policy,unknown,94,0.1349,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,remote_policy,onsite,71,0.1019,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,salary_yearly,USD p25,163875,,368,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,salary_yearly,USD median,192411,,368,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,salary_yearly,USD p75,228625,,368,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,postings_with_ai_tool_mention,689,0.9885,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,ai-assisted-coding,589,0.8451,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,ai-tools-usage,480,0.6887,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,ai-agents,409,0.5868,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Anthropic API,2026-12-15,ai_mentions,llm-usage,328,0.4706,697,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

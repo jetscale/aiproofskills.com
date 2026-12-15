@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Datadog,2026-12-15,overview,postings_mentioning_skill,391,0.0106,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,employers,distinct_employers,116,,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,employers,largest_employer_share,0.0691,0.0691,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,AWS,277,0.7084,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Observability,254,0.6496,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Kubernetes,250,0.6394,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Python,225,0.5754,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Incident Management,209,0.5345,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Terraform,174,0.445,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,CI/CD,164,0.4194,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Go,148,0.3785,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,GCP,143,0.3657,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,SRE,141,0.3606,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Infrastructure as Code,133,0.3402,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,co_skill,Grafana,131,0.335,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,software-engineering,201,0.5141,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,devops-sre,97,0.2481,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,customer-success,30,0.0767,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,ai-ml,17,0.0435,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,security,13,0.0332,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,data,10,0.0256,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,sales,7,0.0179,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,product,6,0.0153,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,operations,3,0.0077,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,other,3,0.0077,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,marketing,2,0.0051,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,design,1,0.0026,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,role_family,finance,1,0.0026,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,senior,185,0.4731,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,unknown,56,0.1432,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,mid,46,0.1176,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,staff,46,0.1176,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,manager,29,0.0742,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,lead,13,0.0332,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,principal,7,0.0179,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,director,5,0.0128,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,junior,3,0.0077,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,seniority,intern,1,0.0026,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,remote_policy,hybrid,182,0.4655,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,remote_policy,remote,106,0.2711,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,remote_policy,unknown,53,0.1355,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,remote_policy,onsite,50,0.1279,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,salary_yearly,USD p25,173953,,191,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,salary_yearly,USD median,195800,,191,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,salary_yearly,USD p75,225000,,191,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,postings_with_ai_tool_mention,218,0.5575,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,ai-tools-usage,151,0.3862,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,llm-usage,109,0.2788,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,ai-agents,83,0.2123,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Datadog,2026-12-15,ai_mentions,ai-assisted-coding,80,0.2046,391,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

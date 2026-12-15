@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Redis,2026-12-15,overview,postings_mentioning_skill,345,0.0093,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,employers,distinct_employers,95,,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,employers,largest_employer_share,0.0725,0.0725,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,PostgreSQL,211,0.6116,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Kubernetes,203,0.5884,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,AWS,167,0.4841,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Python,166,0.4812,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Observability,157,0.4551,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Distributed Systems,154,0.4464,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Go,152,0.4406,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,TypeScript,144,0.4174,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,Kafka,133,0.3855,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,React,120,0.3478,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,CI/CD,114,0.3304,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,co_skill,GCP,112,0.3246,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,software-engineering,243,0.7043,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,devops-sre,41,0.1188,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,ai-ml,36,0.1043,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,security,11,0.0319,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,people,5,0.0145,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,sales,5,0.0145,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,customer-success,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,data,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,operations,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,role_family,other,1,0.0029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,senior,145,0.4203,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,staff,84,0.2435,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,mid,45,0.1304,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,unknown,22,0.0638,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,manager,21,0.0609,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,principal,10,0.029,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,lead,9,0.0261,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,junior,4,0.0116,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,director,3,0.0087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,seniority,intern,2,0.0058,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,remote_policy,remote,137,0.3971,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,remote_policy,hybrid,135,0.3913,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,remote_policy,unknown,43,0.1246,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,remote_policy,onsite,30,0.087,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,salary_yearly,USD p25,191800,,147,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,salary_yearly,USD median,218161,,147,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,salary_yearly,USD p75,249000,,147,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,postings_with_ai_tool_mention,227,0.658,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,ai-tools-usage,122,0.3536,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,llm-usage,112,0.3246,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,ai-agents,96,0.2783,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redis,2026-12-15,ai_mentions,ai-assisted-coding,94,0.2725,345,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

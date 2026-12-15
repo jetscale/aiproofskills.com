@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+SAP,2026-12-15,overview,postings_mentioning_skill,849,0.0229,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,employers,distinct_employers,92,,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,employers,largest_employer_share,0.1461,0.1461,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Excel,211,0.2485,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,SQL,176,0.2073,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Oracle Database,161,0.1896,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Python,140,0.1649,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Data Visualization,127,0.1496,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Data Analysis,123,0.1449,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Salesforce,123,0.1449,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Business Intelligence,119,0.1402,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Data Governance,106,0.1249,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Agile,104,0.1225,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,AI Agents,100,0.1178,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,co_skill,Workday,92,0.1084,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,other,179,0.2108,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,software-engineering,171,0.2014,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,operations,153,0.1802,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,finance,150,0.1767,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,sales,74,0.0872,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,ai-ml,39,0.0459,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,customer-success,22,0.0259,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,product,17,0.02,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,data,11,0.013,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,legal,9,0.0106,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,people,7,0.0082,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,marketing,6,0.0071,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,security,6,0.0071,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,devops-sre,4,0.0047,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,role_family,design,1,0.0012,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,senior,324,0.3816,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,unknown,147,0.1731,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,mid,115,0.1355,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,junior,72,0.0848,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,lead,63,0.0742,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,manager,34,0.04,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,intern,33,0.0389,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,director,32,0.0377,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,principal,21,0.0247,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,seniority,staff,8,0.0094,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,remote_policy,hybrid,366,0.4311,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,remote_policy,onsite,307,0.3616,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,remote_policy,unknown,109,0.1284,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,remote_policy,remote,67,0.0789,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,salary_yearly,USD p25,140375,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,salary_yearly,USD median,184050,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,salary_yearly,USD p75,216466,,166,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,postings_with_ai_tool_mention,272,0.3204,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,ai-tools-usage,201,0.2367,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,ai-agents,104,0.1225,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,llm-usage,88,0.1037,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+SAP,2026-12-15,ai_mentions,ai-assisted-coding,46,0.0542,849,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

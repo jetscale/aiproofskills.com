@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+Jenkins,2026-12-15,overview,postings_mentioning_skill,232,0.0063,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,employers,distinct_employers,73,,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,employers,largest_employer_share,0.1121,0.1121,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,CI/CD,186,0.8017,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,AWS,154,0.6638,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Python,142,0.6121,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Kubernetes,136,0.5862,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Docker,108,0.4655,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,GCP,103,0.444,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,GitHub,96,0.4138,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Azure,94,0.4052,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Terraform,93,0.4009,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Git,86,0.3707,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,GitHub Actions,79,0.3405,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,co_skill,Infrastructure as Code,77,0.3319,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,software-engineering,115,0.4957,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,devops-sre,47,0.2026,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,customer-success,24,0.1034,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,sales,18,0.0776,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,security,10,0.0431,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,other,7,0.0302,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,ai-ml,4,0.0172,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,data,4,0.0172,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,operations,2,0.0086,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,role_family,marketing,1,0.0043,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,senior,114,0.4914,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,unknown,37,0.1595,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,mid,35,0.1509,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,staff,16,0.069,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,manager,9,0.0388,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,junior,8,0.0345,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,principal,7,0.0302,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,seniority,lead,6,0.0259,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,remote_policy,hybrid,108,0.4655,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,remote_policy,remote,47,0.2026,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,remote_policy,unknown,40,0.1724,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,remote_policy,onsite,37,0.1595,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,salary_yearly,USD p25,161300,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,salary_yearly,USD median,195000,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,salary_yearly,USD p75,216000,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,postings_with_ai_tool_mention,102,0.4397,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,ai-tools-usage,71,0.306,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,llm-usage,44,0.1897,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,ai-assisted-coding,43,0.1853,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Jenkins,2026-12-15,ai_mentions,ai-agents,41,0.1767,232,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

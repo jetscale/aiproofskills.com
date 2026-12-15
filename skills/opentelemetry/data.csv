@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+OpenTelemetry,2026-12-15,overview,postings_mentioning_skill,213,0.0058,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,employers,distinct_employers,78,,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,employers,largest_employer_share,0.1315,0.1315,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Observability,194,0.9108,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Kubernetes,143,0.6714,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Incident Management,134,0.6291,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Grafana,116,0.5446,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Go,111,0.5211,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Prometheus,110,0.5164,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Python,107,0.5023,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,SRE,106,0.4977,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,AWS,101,0.4742,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Distributed Systems,96,0.4507,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Cloud Architecture,93,0.4366,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,co_skill,Terraform,91,0.4272,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,software-engineering,102,0.4789,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,devops-sre,59,0.277,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,product,13,0.061,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,marketing,10,0.0469,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,ai-ml,9,0.0423,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,data,7,0.0329,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,sales,4,0.0188,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,customer-success,3,0.0141,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,other,3,0.0141,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,security,2,0.0094,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,role_family,operations,1,0.0047,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,senior,100,0.4695,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,staff,33,0.1549,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,unknown,29,0.1362,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,manager,17,0.0798,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,mid,17,0.0798,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,lead,8,0.0376,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,principal,7,0.0329,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,seniority,director,2,0.0094,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,remote_policy,remote,96,0.4507,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,remote_policy,hybrid,82,0.385,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,remote_policy,onsite,23,0.108,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,remote_policy,unknown,12,0.0563,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,salary_yearly,USD p25,175289,,96,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,salary_yearly,USD median,210000,,96,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,salary_yearly,USD p75,244625,,96,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,postings_with_ai_tool_mention,156,0.7324,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,ai-tools-usage,102,0.4789,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,ai-agents,72,0.338,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,llm-usage,66,0.3099,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+OpenTelemetry,2026-12-15,ai_mentions,ai-assisted-coding,47,0.2207,213,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

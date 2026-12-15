@@ -1,0 +1,60 @@
+skill,snapshot,section,label,value,share,n,license
+A/B Testing,2026-12-15,overview,postings_mentioning_skill,1869,0.0505,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,employers,distinct_employers,259,,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,employers,largest_employer_share,0.0503,0.0503,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Python,633,0.3387,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Machine Learning,596,0.3189,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,SQL,467,0.2499,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,AI Agents,451,0.2413,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,LLMs,359,0.1921,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Observability,276,0.1477,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Statistics,253,0.1354,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Data Pipelines,247,0.1322,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Data Visualization,232,0.1241,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Generative AI,197,0.1054,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,Distributed Systems,177,0.0947,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,co_skill,AWS,173,0.0926,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,software-engineering,401,0.2146,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,ai-ml,325,0.1739,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,marketing,235,0.1257,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,product,230,0.1231,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,data,229,0.1225,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,sales,128,0.0685,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,design,81,0.0433,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,operations,73,0.0391,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,other,54,0.0289,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,customer-success,44,0.0235,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,security,20,0.0107,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,people,19,0.0102,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,devops-sre,14,0.0075,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,finance,12,0.0064,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,role_family,legal,4,0.0021,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,senior,724,0.3874,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,unknown,257,0.1375,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,staff,216,0.1156,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,mid,148,0.0792,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,manager,138,0.0738,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,director,130,0.0696,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,lead,117,0.0626,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,principal,60,0.0321,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,junior,43,0.023,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,seniority,intern,36,0.0193,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,remote_policy,hybrid,858,0.4591,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,remote_policy,remote,509,0.2723,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,remote_policy,unknown,261,0.1396,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,remote_policy,onsite,241,0.1289,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,USD p25,171000,,1051,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,USD median,213500,,1051,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,USD p75,260000,,1051,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,GBP p25,83207,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,GBP median,113750,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,GBP p75,132500,,34,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,EUR p25,67500,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,EUR median,84750,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,salary_yearly,EUR p75,118492,,30,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1150,0.6153,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,ai-tools-usage,837,0.4478,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,llm-usage,511,0.2734,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,ai-agents,466,0.2493,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+A/B Testing,2026-12-15,ai_mentions,ai-assisted-coding,244,0.1306,1869,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

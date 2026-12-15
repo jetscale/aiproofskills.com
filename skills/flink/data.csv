@@ -1,0 +1,45 @@
+skill,snapshot,section,label,value,share,n,license
+Flink,2026-12-15,overview,postings_mentioning_skill,162,0.0044,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,employers,distinct_employers,60,,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,employers,largest_employer_share,0.0741,0.0741,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Kafka,142,0.8765,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Apache Spark,116,0.716,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Python,114,0.7037,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Machine Learning,96,0.5926,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Distributed Systems,84,0.5185,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Kubernetes,80,0.4938,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,AWS,79,0.4877,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Data Pipelines,75,0.463,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Airflow,72,0.4444,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Observability,71,0.4383,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Java,60,0.3704,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,co_skill,Data Warehousing,57,0.3519,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,software-engineering,98,0.6049,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,ai-ml,26,0.1605,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,data,14,0.0864,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,sales,14,0.0864,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,devops-sre,7,0.0432,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,product,2,0.0123,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,role_family,other,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,senior,79,0.4877,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,staff,31,0.1914,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,manager,17,0.1049,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,mid,14,0.0864,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,unknown,8,0.0494,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,principal,7,0.0432,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,intern,3,0.0185,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,lead,2,0.0123,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,seniority,director,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,remote_policy,hybrid,57,0.3519,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,remote_policy,remote,56,0.3457,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,remote_policy,unknown,27,0.1667,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,remote_policy,onsite,22,0.1358,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,salary_yearly,USD p25,180875,,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,salary_yearly,USD median,225000,,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,salary_yearly,USD p75,276000,,113,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,postings_with_ai_tool_mention,96,0.5926,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,llm-usage,57,0.3519,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,ai-agents,52,0.321,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,ai-tools-usage,49,0.3025,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Flink,2026-12-15,ai_mentions,rag-retrieval,26,0.1605,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

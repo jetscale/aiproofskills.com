@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Cloud Security,2026-12-15,overview,postings_mentioning_skill,525,0.0142,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,employers,distinct_employers,134,,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,employers,largest_employer_share,0.2514,0.2514,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,AWS,261,0.4971,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Python,208,0.3962,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,GCP,198,0.3771,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Cloud Architecture,188,0.3581,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Azure,176,0.3352,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Kubernetes,176,0.3352,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,CI/CD,174,0.3314,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,IAM,163,0.3105,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Incident Management,163,0.3105,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Infrastructure as Code,142,0.2705,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,Terraform,132,0.2514,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,co_skill,LLMs,121,0.2305,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,security,217,0.4133,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,sales,137,0.261,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,software-engineering,82,0.1562,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,devops-sre,32,0.061,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,customer-success,12,0.0229,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,product,10,0.019,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,other,9,0.0171,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,finance,7,0.0133,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,operations,7,0.0133,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,marketing,6,0.0114,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,legal,3,0.0057,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,ai-ml,1,0.0019,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,data,1,0.0019,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,role_family,design,1,0.0019,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,senior,234,0.4457,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,staff,90,0.1714,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,unknown,69,0.1314,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,mid,46,0.0876,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,director,26,0.0495,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,principal,25,0.0476,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,manager,18,0.0343,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,lead,12,0.0229,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,junior,4,0.0076,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,seniority,intern,1,0.0019,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,remote_policy,hybrid,259,0.4933,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,remote_policy,remote,157,0.299,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,remote_policy,onsite,64,0.1219,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,remote_policy,unknown,45,0.0857,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,salary_yearly,USD p25,171000,,229,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,salary_yearly,USD median,205000,,229,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,salary_yearly,USD p75,252000,,229,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,postings_with_ai_tool_mention,334,0.6362,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,ai-tools-usage,263,0.501,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,llm-usage,147,0.28,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,ai-agents,118,0.2248,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Security,2026-12-15,ai_mentions,ai-assisted-coding,74,0.141,525,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

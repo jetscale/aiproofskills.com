@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+NetSuite,2026-12-15,overview,postings_mentioning_skill,450,0.0122,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,employers,distinct_employers,132,,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,employers,largest_employer_share,0.0889,0.0889,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Salesforce,145,0.3222,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Excel,136,0.3022,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,SQL,103,0.2289,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Workday,83,0.1844,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,SAP,80,0.1778,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,AI Agents,77,0.1711,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Python,60,0.1333,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Data Visualization,54,0.12,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Oracle Database,48,0.1067,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Business Intelligence,46,0.1022,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Data Analysis,45,0.1,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,co_skill,Data Governance,45,0.1,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,finance,228,0.5067,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,software-engineering,51,0.1133,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,sales,47,0.1044,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,operations,42,0.0933,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,product,23,0.0511,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,devops-sre,13,0.0289,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,customer-success,12,0.0267,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,ai-ml,10,0.0222,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,data,9,0.02,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,other,8,0.0178,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,legal,4,0.0089,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,marketing,2,0.0044,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,role_family,security,1,0.0022,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,senior,219,0.4867,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,mid,48,0.1067,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,unknown,48,0.1067,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,manager,46,0.1022,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,director,27,0.06,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,lead,24,0.0533,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,junior,20,0.0444,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,staff,14,0.0311,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,principal,3,0.0067,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,seniority,intern,1,0.0022,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,remote_policy,hybrid,197,0.4378,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,remote_policy,remote,121,0.2689,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,remote_policy,unknown,87,0.1933,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,remote_policy,onsite,45,0.1,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,salary_yearly,USD p25,135498,,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,salary_yearly,USD median,169468,,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,salary_yearly,USD p75,203625,,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,postings_with_ai_tool_mention,222,0.4933,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,ai-tools-usage,188,0.4178,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,ai-agents,86,0.1911,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,llm-usage,76,0.1689,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+NetSuite,2026-12-15,ai_mentions,ai-assisted-coding,33,0.0733,450,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

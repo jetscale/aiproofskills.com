@@ -1,0 +1,46 @@
+skill,snapshot,section,label,value,share,n,license
+scikit-learn,2026-12-15,overview,postings_mentioning_skill,161,0.0043,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,employers,distinct_employers,58,,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,employers,largest_employer_share,0.2174,0.2174,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,Machine Learning,158,0.9814,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,Python,139,0.8634,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,PyTorch,129,0.8012,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,LLMs,84,0.5217,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,SQL,84,0.5217,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,TensorFlow,75,0.4658,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,Data Pipelines,72,0.4472,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,AI Agents,69,0.4286,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,Statistics,60,0.3727,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,RAG,59,0.3665,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,MLOps,58,0.3602,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,co_skill,Generative AI,56,0.3478,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,ai-ml,85,0.528,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,data,38,0.236,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,software-engineering,22,0.1366,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,sales,13,0.0807,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,other,1,0.0062,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,product,1,0.0062,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,role_family,security,1,0.0062,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,senior,67,0.4161,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,mid,18,0.1118,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,unknown,17,0.1056,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,junior,16,0.0994,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,intern,13,0.0807,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,lead,9,0.0559,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,staff,8,0.0497,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,principal,7,0.0435,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,manager,5,0.0311,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,seniority,director,1,0.0062,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,remote_policy,hybrid,88,0.5466,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,remote_policy,remote,31,0.1925,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,remote_policy,unknown,30,0.1863,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,remote_policy,onsite,12,0.0745,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,salary_yearly,USD p25,168825,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,salary_yearly,USD median,188038,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,salary_yearly,USD p75,216453,,68,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,postings_with_ai_tool_mention,118,0.7329,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,llm-usage,99,0.6149,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,ai-agents,71,0.441,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,ai-tools-usage,63,0.3913,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+scikit-learn,2026-12-15,ai_mentions,rag-retrieval,62,0.3851,161,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

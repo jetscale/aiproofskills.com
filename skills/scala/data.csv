@@ -1,0 +1,49 @@
+skill,snapshot,section,label,value,share,n,license
+Scala,2026-12-15,overview,postings_mentioning_skill,311,0.0084,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,employers,distinct_employers,63,,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,employers,largest_employer_share,0.3119,0.3119,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Python,256,0.8232,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Java,194,0.6238,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,AWS,143,0.4598,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Apache Spark,136,0.4373,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Machine Learning,124,0.3987,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Go,119,0.3826,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Distributed Systems,115,0.3698,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,GCP,105,0.3376,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Data Pipelines,104,0.3344,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,SQL,100,0.3215,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Data Warehousing,93,0.299,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,co_skill,Azure,91,0.2926,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,software-engineering,167,0.537,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,sales,55,0.1768,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,ai-ml,29,0.0932,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,data,28,0.09,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,devops-sre,10,0.0322,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,security,10,0.0322,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,customer-success,7,0.0225,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,operations,2,0.0064,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,other,2,0.0064,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,role_family,marketing,1,0.0032,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,senior,149,0.4791,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,staff,39,0.1254,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,unknown,31,0.0997,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,mid,22,0.0707,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,intern,18,0.0579,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,junior,16,0.0514,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,principal,16,0.0514,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,manager,13,0.0418,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,lead,4,0.0129,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,seniority,director,3,0.0096,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,remote_policy,hybrid,113,0.3633,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,remote_policy,unknown,108,0.3473,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,remote_policy,remote,63,0.2026,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,remote_policy,onsite,27,0.0868,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,salary_yearly,USD p25,197050,,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,salary_yearly,USD median,213750,,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,salary_yearly,USD p75,236250,,133,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,postings_with_ai_tool_mention,142,0.4566,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,ai-tools-usage,99,0.3183,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,llm-usage,76,0.2444,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,ai-agents,60,0.1929,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Scala,2026-12-15,ai_mentions,ai-assisted-coding,46,0.1479,311,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

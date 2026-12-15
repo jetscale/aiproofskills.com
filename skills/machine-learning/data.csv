@@ -1,0 +1,63 @@
+skill,snapshot,section,label,value,share,n,license
+Machine Learning,2026-12-15,overview,postings_mentioning_skill,3766,0.1017,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,employers,distinct_employers,267,,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,employers,largest_employer_share,0.0749,0.0749,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Python,1916,0.5088,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,LLMs,1286,0.3415,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,AI Agents,972,0.2581,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,AWS,957,0.2541,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,SQL,897,0.2382,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Data Pipelines,782,0.2076,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Distributed Systems,718,0.1907,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,GCP,713,0.1893,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Cloud Architecture,683,0.1814,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Observability,677,0.1798,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,Generative AI,670,0.1779,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,co_skill,MLOps,646,0.1715,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,ai-ml,1101,0.2924,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,software-engineering,927,0.2461,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,sales,493,0.1309,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,data,270,0.0717,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,product,211,0.056,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,other,153,0.0406,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,security,124,0.0329,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,operations,110,0.0292,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,devops-sre,90,0.0239,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,customer-success,77,0.0204,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,marketing,76,0.0202,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,finance,38,0.0101,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,people,35,0.0093,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,legal,31,0.0082,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,role_family,design,30,0.008,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,senior,1503,0.3991,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,unknown,504,0.1338,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,staff,495,0.1314,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,mid,303,0.0805,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,manager,248,0.0659,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,director,180,0.0478,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,intern,152,0.0404,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,principal,151,0.0401,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,lead,149,0.0396,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,seniority,junior,81,0.0215,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,remote_policy,hybrid,1786,0.4742,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,remote_policy,remote,793,0.2106,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,remote_policy,unknown,721,0.1914,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,remote_policy,onsite,466,0.1237,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,USD p25,187500,,2198,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,USD median,228600,,2198,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,USD p75,280188,,2198,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,EUR p25,69000,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,EUR median,80750,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,EUR p75,121000,,73,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,GBP p25,105992,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,GBP median,144850,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,GBP p75,177500,,56,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,CAD p25,203000,,38,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,CAD median,286000,,38,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,salary_yearly,CAD p75,392500,,38,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,postings_with_ai_tool_mention,2435,0.6466,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,llm-usage,1631,0.4331,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,ai-tools-usage,1342,0.3563,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,ai-agents,1010,0.2682,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Machine Learning,2026-12-15,ai_mentions,rag-retrieval,483,0.1283,3766,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,54 @@
+skill,snapshot,section,label,value,share,n,license
+Data Governance,2026-12-15,overview,postings_mentioning_skill,1438,0.0388,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,employers,distinct_employers,237,,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,employers,largest_employer_share,0.0744,0.0744,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,SQL,594,0.4131,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Python,572,0.3978,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Data Pipelines,482,0.3352,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Machine Learning,400,0.2782,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,AWS,351,0.2441,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Data Visualization,305,0.2121,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Data Warehousing,305,0.2121,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,AI Agents,294,0.2045,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Business Intelligence,258,0.1794,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,LLMs,258,0.1794,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,Snowflake,246,0.1711,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,co_skill,GCP,227,0.1579,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,software-engineering,288,0.2003,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,data,235,0.1634,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,sales,178,0.1238,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,operations,150,0.1043,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,ai-ml,127,0.0883,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,finance,85,0.0591,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,other,78,0.0542,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,product,74,0.0515,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,devops-sre,42,0.0292,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,people,41,0.0285,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,marketing,36,0.025,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,security,34,0.0236,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,customer-success,32,0.0223,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,legal,31,0.0216,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,role_family,design,7,0.0049,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,senior,574,0.3992,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,unknown,195,0.1356,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,mid,146,0.1015,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,manager,118,0.0821,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,staff,118,0.0821,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,lead,89,0.0619,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,director,83,0.0577,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,junior,52,0.0362,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,principal,44,0.0306,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,seniority,intern,19,0.0132,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,remote_policy,hybrid,632,0.4395,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,remote_policy,remote,329,0.2288,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,remote_policy,unknown,279,0.194,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,remote_policy,onsite,198,0.1377,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,salary_yearly,USD p25,163050,,710,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,salary_yearly,USD median,207000,,710,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,salary_yearly,USD p75,244761,,710,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,postings_with_ai_tool_mention,767,0.5334,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,ai-tools-usage,513,0.3567,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,llm-usage,367,0.2552,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,ai-agents,321,0.2232,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Governance,2026-12-15,ai_mentions,ai-assisted-coding,148,0.1029,1438,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

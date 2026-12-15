@@ -1,0 +1,60 @@
+skill,snapshot,section,label,value,share,n,license
+Cloud Architecture,2026-12-15,overview,postings_mentioning_skill,2669,0.0721,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,employers,distinct_employers,261,,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,employers,largest_employer_share,0.0588,0.0588,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,AWS,1443,0.5407,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Python,1173,0.4395,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Kubernetes,995,0.3728,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,GCP,991,0.3713,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Azure,885,0.3316,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Distributed Systems,875,0.3278,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Observability,835,0.3129,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,CI/CD,743,0.2784,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Go,706,0.2645,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Machine Learning,683,0.2559,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,Incident Management,681,0.2552,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,co_skill,AI Agents,656,0.2458,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,software-engineering,1017,0.381,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,sales,531,0.199,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,devops-sre,268,0.1004,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,security,260,0.0974,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,ai-ml,210,0.0787,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,customer-success,67,0.0251,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,operations,62,0.0232,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,marketing,61,0.0229,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,product,61,0.0229,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,finance,35,0.0131,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,other,33,0.0124,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,data,31,0.0116,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,legal,16,0.006,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,people,9,0.0034,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,role_family,design,8,0.003,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,senior,1129,0.423,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,unknown,350,0.1311,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,staff,334,0.1251,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,mid,214,0.0802,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,manager,180,0.0674,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,director,140,0.0525,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,principal,118,0.0442,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,lead,85,0.0318,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,junior,67,0.0251,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,seniority,intern,52,0.0195,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,remote_policy,hybrid,1104,0.4136,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,remote_policy,remote,747,0.2799,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,remote_policy,unknown,440,0.1649,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,remote_policy,onsite,378,0.1416,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,USD p25,176750,,1363,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,USD median,216000,,1363,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,USD p75,259250,,1363,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,EUR p25,76174,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,EUR median,99875,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,EUR p75,133306,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,GBP p25,106322,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,GBP median,132500,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,salary_yearly,GBP p75,160000,,33,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1468,0.55,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,ai-tools-usage,980,0.3672,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,llm-usage,689,0.2581,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,ai-agents,683,0.2559,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Cloud Architecture,2026-12-15,ai_mentions,ai-assisted-coding,324,0.1214,2669,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

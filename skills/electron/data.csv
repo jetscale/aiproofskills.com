@@ -1,0 +1,44 @@
+skill,snapshot,section,label,value,share,n,license
+Electron,2026-12-15,overview,postings_mentioning_skill,162,0.0044,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,employers,distinct_employers,8,,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,employers,largest_employer_share,0.9321,0.9321,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Jira,22,0.1358,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Python,22,0.1358,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Data Analysis,17,0.1049,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,System Design,16,0.0988,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,C++,12,0.0741,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Linux,12,0.0741,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,CI/CD,9,0.0556,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,R,9,0.0556,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,TypeScript,9,0.0556,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Git,8,0.0494,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,MATLAB,8,0.0494,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,co_skill,Excel,7,0.0432,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,other,76,0.4691,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,software-engineering,55,0.3395,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,operations,13,0.0802,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,devops-sre,12,0.0741,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,customer-success,2,0.0123,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,sales,2,0.0123,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,finance,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,role_family,legal,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,senior,85,0.5247,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,mid,40,0.2469,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,lead,11,0.0679,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,junior,9,0.0556,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,unknown,8,0.0494,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,intern,3,0.0185,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,manager,3,0.0185,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,principal,2,0.0123,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,seniority,director,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,remote_policy,unknown,99,0.6111,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,remote_policy,onsite,59,0.3642,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,remote_policy,remote,4,0.0247,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,salary_yearly,USD p25,98500,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,salary_yearly,USD median,136175,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,salary_yearly,USD p75,162119,,88,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,ai_mentions,postings_with_ai_tool_mention,8,0.0494,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,ai_mentions,ai-tools-usage,4,0.0247,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,ai_mentions,ai-agents,3,0.0185,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Electron,2026-12-15,ai_mentions,ai-assisted-coding,1,0.0062,162,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

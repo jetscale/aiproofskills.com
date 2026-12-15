@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Event-Driven Architecture,2026-12-15,overview,postings_mentioning_skill,539,0.0146,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,employers,distinct_employers,156,,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,employers,largest_employer_share,0.0594,0.0594,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,AWS,264,0.4898,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Distributed Systems,262,0.4861,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Observability,259,0.4805,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,CI/CD,203,0.3766,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Java,192,0.3562,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Python,191,0.3544,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Kubernetes,190,0.3525,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Kafka,187,0.3469,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,AI Agents,183,0.3395,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Cloud Architecture,180,0.334,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Microservices,157,0.2913,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,co_skill,Go,150,0.2783,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,software-engineering,381,0.7069,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,sales,42,0.0779,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,devops-sre,28,0.0519,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,ai-ml,25,0.0464,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,product,13,0.0241,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,data,11,0.0204,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,marketing,9,0.0167,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,security,8,0.0148,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,operations,7,0.013,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,other,7,0.013,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,finance,4,0.0074,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,customer-success,2,0.0037,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,legal,1,0.0019,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,role_family,people,1,0.0019,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,senior,254,0.4712,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,staff,84,0.1558,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,unknown,49,0.0909,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,principal,44,0.0816,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,mid,43,0.0798,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,manager,21,0.039,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,lead,20,0.0371,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,director,19,0.0353,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,seniority,junior,5,0.0093,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,remote_policy,hybrid,215,0.3989,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,remote_policy,remote,166,0.308,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,remote_policy,unknown,93,0.1725,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,remote_policy,onsite,65,0.1206,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,salary_yearly,USD p25,167500,,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,salary_yearly,USD median,206500,,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,salary_yearly,USD p75,244800,,245,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,postings_with_ai_tool_mention,382,0.7087,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,ai-tools-usage,266,0.4935,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,ai-agents,194,0.3599,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,llm-usage,151,0.2801,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Event-Driven Architecture,2026-12-15,ai_mentions,ai-assisted-coding,133,0.2468,539,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+iOS,2026-12-15,overview,postings_mentioning_skill,332,0.009,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,employers,distinct_employers,122,,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,employers,largest_employer_share,0.0452,0.0452,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Android,247,0.744,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Swift,114,0.3434,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,React,97,0.2922,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Kotlin,95,0.2861,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,CI/CD,91,0.2741,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Python,79,0.238,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,TypeScript,57,0.1717,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Incident Management,51,0.1536,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Observability,51,0.1536,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,AI Agents,50,0.1506,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,AWS,49,0.1476,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,co_skill,Agile,47,0.1416,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,software-engineering,202,0.6084,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,sales,29,0.0873,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,customer-success,22,0.0663,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,devops-sre,21,0.0633,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,product,14,0.0422,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,design,12,0.0361,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,security,10,0.0301,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,marketing,8,0.0241,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,ai-ml,5,0.0151,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,other,5,0.0151,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,operations,3,0.009,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,role_family,people,1,0.003,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,senior,125,0.3765,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,staff,52,0.1566,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,unknown,45,0.1355,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,mid,39,0.1175,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,manager,26,0.0783,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,junior,15,0.0452,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,lead,10,0.0301,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,principal,9,0.0271,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,intern,6,0.0181,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,seniority,director,5,0.0151,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,remote_policy,hybrid,136,0.4096,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,remote_policy,remote,103,0.3102,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,remote_policy,unknown,50,0.1506,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,remote_policy,onsite,43,0.1295,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,salary_yearly,USD p25,163800,,165,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,salary_yearly,USD median,204000,,165,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,salary_yearly,USD p75,240116,,165,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,postings_with_ai_tool_mention,157,0.4729,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,ai-tools-usage,117,0.3524,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,ai-assisted-coding,70,0.2108,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,llm-usage,69,0.2078,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+iOS,2026-12-15,ai_mentions,ai-agents,53,0.1596,332,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

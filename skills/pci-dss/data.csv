@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+PCI DSS,2026-12-15,overview,postings_mentioning_skill,168,0.0045,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,employers,distinct_employers,54,,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,employers,largest_employer_share,0.3631,0.3631,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,SOC 2,118,0.7024,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,Python,95,0.5655,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,Cloud Architecture,89,0.5298,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,AI Agents,87,0.5179,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,HIPAA,83,0.494,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,CI/CD,74,0.4405,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,LLMs,73,0.4345,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,Cryptography,72,0.4286,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,Zero Trust,71,0.4226,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,Infrastructure as Code,68,0.4048,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,ISO 27001,68,0.4048,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,co_skill,NIST,68,0.4048,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,security,61,0.3631,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,sales,58,0.3452,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,software-engineering,29,0.1726,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,legal,8,0.0476,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,product,4,0.0238,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,other,3,0.0179,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,devops-sre,2,0.0119,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,ai-ml,1,0.006,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,data,1,0.006,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,role_family,operations,1,0.006,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,senior,89,0.5298,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,mid,18,0.1071,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,manager,13,0.0774,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,staff,12,0.0714,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,lead,11,0.0655,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,unknown,11,0.0655,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,director,7,0.0417,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,principal,6,0.0357,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,seniority,junior,1,0.006,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,remote_policy,hybrid,95,0.5655,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,remote_policy,remote,28,0.1667,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,remote_policy,unknown,27,0.1607,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,remote_policy,onsite,18,0.1071,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,salary_yearly,USD p25,173163,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,salary_yearly,USD median,216823,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,salary_yearly,USD p75,262500,,82,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,postings_with_ai_tool_mention,122,0.7262,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,ai-tools-usage,95,0.5655,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,ai-agents,87,0.5179,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,llm-usage,83,0.494,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PCI DSS,2026-12-15,ai_mentions,rag-retrieval,55,0.3274,168,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

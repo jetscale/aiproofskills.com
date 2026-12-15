@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+Threat Modeling,2026-12-15,overview,postings_mentioning_skill,289,0.0078,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,employers,distinct_employers,128,,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,employers,largest_employer_share,0.0381,0.0381,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Python,157,0.5433,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Application Security,142,0.4913,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,AWS,134,0.4637,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Incident Management,117,0.4048,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,CI/CD,113,0.391,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Go,112,0.3875,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Kubernetes,109,0.3772,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Cloud Architecture,107,0.3702,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,GCP,104,0.3599,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Vulnerability Management,100,0.346,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,AI Agents,96,0.3322,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,co_skill,Penetration Testing,89,0.308,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,security,229,0.7924,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,software-engineering,28,0.0969,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,sales,9,0.0311,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,devops-sre,8,0.0277,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,other,5,0.0173,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,ai-ml,4,0.0138,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,product,4,0.0138,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,data,1,0.0035,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,role_family,operations,1,0.0035,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,senior,99,0.3426,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,staff,67,0.2318,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,unknown,39,0.1349,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,mid,30,0.1038,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,principal,16,0.0554,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,director,12,0.0415,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,lead,10,0.0346,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,manager,10,0.0346,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,intern,3,0.0104,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,seniority,junior,3,0.0104,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,remote_policy,hybrid,111,0.3841,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,remote_policy,remote,86,0.2976,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,remote_policy,onsite,49,0.1696,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,remote_policy,unknown,43,0.1488,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,salary_yearly,USD p25,181535,,143,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,salary_yearly,USD median,227700,,143,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,salary_yearly,USD p75,274250,,143,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,postings_with_ai_tool_mention,180,0.6228,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,ai-tools-usage,119,0.4118,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,ai-agents,104,0.3599,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,llm-usage,100,0.346,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Threat Modeling,2026-12-15,ai_mentions,ai-assisted-coding,57,0.1972,289,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

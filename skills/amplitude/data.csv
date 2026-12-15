@@ -1,0 +1,52 @@
+skill,snapshot,section,label,value,share,n,license
+Amplitude,2026-12-15,overview,postings_mentioning_skill,280,0.0076,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,employers,distinct_employers,114,,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,employers,largest_employer_share,0.15,0.15,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,A/B Testing,135,0.4821,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,SQL,120,0.4286,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Python,103,0.3679,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Data Visualization,77,0.275,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Business Intelligence,57,0.2036,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Statistics,56,0.2,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Data Pipelines,53,0.1893,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,dbt,53,0.1893,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,AI Agents,51,0.1821,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Looker,45,0.1607,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Machine Learning,39,0.1393,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,co_skill,Tableau,38,0.1357,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,data,71,0.2536,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,product,68,0.2429,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,software-engineering,37,0.1321,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,sales,29,0.1036,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,marketing,25,0.0893,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,design,15,0.0536,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,ai-ml,9,0.0321,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,customer-success,8,0.0286,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,operations,5,0.0179,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,devops-sre,4,0.0143,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,finance,3,0.0107,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,other,3,0.0107,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,role_family,security,3,0.0107,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,senior,119,0.425,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,staff,37,0.1321,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,mid,36,0.1286,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,unknown,32,0.1143,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,director,20,0.0714,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,manager,15,0.0536,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,lead,10,0.0357,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,principal,5,0.0179,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,intern,3,0.0107,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,seniority,junior,3,0.0107,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,remote_policy,hybrid,145,0.5179,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,remote_policy,remote,85,0.3036,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,remote_policy,onsite,29,0.1036,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,remote_policy,unknown,21,0.075,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,salary_yearly,USD p25,168686,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,salary_yearly,USD median,200750,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,salary_yearly,USD p75,233188,,156,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,postings_with_ai_tool_mention,161,0.575,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,ai-tools-usage,139,0.4964,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,llm-usage,64,0.2286,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,ai-agents,52,0.1857,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Amplitude,2026-12-15,ai_mentions,ai-assisted-coding,47,0.1679,280,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

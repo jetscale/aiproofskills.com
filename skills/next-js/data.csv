@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+Next.js,2026-12-15,overview,postings_mentioning_skill,153,0.0041,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,employers,distinct_employers,61,,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,employers,largest_employer_share,0.1438,0.1438,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,React,127,0.8301,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,TypeScript,111,0.7255,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,AWS,62,0.4052,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,LLMs,62,0.4052,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,JavaScript,57,0.3725,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,AI Agents,52,0.3399,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,Python,52,0.3399,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,CI/CD,50,0.3268,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,Observability,49,0.3203,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,PostgreSQL,47,0.3072,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,Node.js,45,0.2941,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,co_skill,REST APIs,38,0.2484,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,software-engineering,102,0.6667,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,ai-ml,20,0.1307,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,sales,10,0.0654,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,marketing,6,0.0392,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,devops-sre,5,0.0327,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,design,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,other,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,product,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,security,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,customer-success,1,0.0065,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,role_family,data,1,0.0065,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,senior,69,0.451,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,mid,28,0.183,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,unknown,18,0.1176,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,staff,13,0.085,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,manager,8,0.0523,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,junior,6,0.0392,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,director,3,0.0196,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,lead,3,0.0196,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,principal,3,0.0196,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,seniority,intern,2,0.0131,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,remote_policy,hybrid,58,0.3791,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,remote_policy,remote,39,0.2549,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,remote_policy,unknown,37,0.2418,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,remote_policy,onsite,19,0.1242,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,salary_yearly,USD p25,176500,,74,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,salary_yearly,USD median,217500,,74,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,salary_yearly,USD p75,248973,,74,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,postings_with_ai_tool_mention,112,0.732,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,ai-tools-usage,73,0.4771,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,llm-usage,72,0.4706,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,ai-agents,58,0.3791,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Next.js,2026-12-15,ai_mentions,ai-assisted-coding,34,0.2222,153,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

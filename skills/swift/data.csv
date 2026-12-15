@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+Swift,2026-12-15,overview,postings_mentioning_skill,193,0.0052,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,employers,distinct_employers,68,,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,employers,largest_employer_share,0.1813,0.1813,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Kotlin,131,0.6788,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,iOS,114,0.5907,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,React,105,0.544,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,TypeScript,96,0.4974,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Python,83,0.4301,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Android,72,0.3731,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,React Native,66,0.342,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Java,64,0.3316,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,CI/CD,61,0.3161,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,AI Agents,57,0.2953,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Observability,53,0.2746,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,co_skill,Go,49,0.2539,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,software-engineering,136,0.7047,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,ai-ml,16,0.0829,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,devops-sre,16,0.0829,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,sales,9,0.0466,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,design,5,0.0259,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,customer-success,4,0.0207,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,product,3,0.0155,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,marketing,2,0.0104,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,role_family,security,2,0.0104,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,senior,74,0.3834,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,staff,34,0.1762,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,manager,23,0.1192,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,mid,22,0.114,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,intern,10,0.0518,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,unknown,10,0.0518,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,junior,7,0.0363,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,lead,5,0.0259,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,principal,5,0.0259,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,seniority,director,3,0.0155,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,remote_policy,hybrid,87,0.4508,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,remote_policy,remote,69,0.3575,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,remote_policy,unknown,23,0.1192,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,remote_policy,onsite,14,0.0725,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,salary_yearly,USD p25,176500,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,salary_yearly,USD median,209500,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,salary_yearly,USD p75,247500,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,postings_with_ai_tool_mention,135,0.6995,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,ai-tools-usage,100,0.5181,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,llm-usage,72,0.3731,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,ai-agents,57,0.2953,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Swift,2026-12-15,ai_mentions,ai-assisted-coding,56,0.2902,193,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

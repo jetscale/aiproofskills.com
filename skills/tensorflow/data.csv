@@ -1,0 +1,47 @@
+skill,snapshot,section,label,value,share,n,license
+TensorFlow,2026-12-15,overview,postings_mentioning_skill,257,0.0069,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,employers,distinct_employers,80,,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,employers,largest_employer_share,0.1634,0.1634,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Machine Learning,255,0.9922,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,PyTorch,249,0.9689,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Python,217,0.8444,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Deep Learning,124,0.4825,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,LLMs,122,0.4747,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,MLOps,89,0.3463,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,scikit-learn,75,0.2918,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Statistics,74,0.2879,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Data Pipelines,72,0.2802,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,A/B Testing,71,0.2763,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,Generative AI,65,0.2529,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,co_skill,SQL,62,0.2412,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,ai-ml,179,0.6965,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,software-engineering,30,0.1167,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,data,22,0.0856,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,other,11,0.0428,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,sales,10,0.0389,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,security,3,0.0117,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,devops-sre,1,0.0039,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,role_family,product,1,0.0039,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,senior,91,0.3541,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,staff,47,0.1829,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,intern,37,0.144,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,unknown,31,0.1206,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,mid,14,0.0545,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,principal,13,0.0506,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,manager,8,0.0311,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,junior,6,0.0233,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,lead,6,0.0233,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,seniority,director,4,0.0156,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,remote_policy,hybrid,144,0.5603,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,remote_policy,remote,54,0.2101,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,remote_policy,unknown,44,0.1712,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,remote_policy,onsite,15,0.0584,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,salary_yearly,USD p25,177188,,154,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,salary_yearly,USD median,217500,,154,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,salary_yearly,USD p75,268750,,154,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,postings_with_ai_tool_mention,171,0.6654,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,llm-usage,140,0.5447,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,ai-tools-usage,69,0.2685,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,rag-retrieval,56,0.2179,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TensorFlow,2026-12-15,ai_mentions,ai-agents,54,0.2101,257,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

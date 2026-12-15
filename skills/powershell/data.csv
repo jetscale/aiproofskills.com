@@ -1,0 +1,50 @@
+skill,snapshot,section,label,value,share,n,license
+PowerShell,2026-12-15,overview,postings_mentioning_skill,173,0.0047,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,employers,distinct_employers,69,,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,employers,largest_employer_share,0.0578,0.0578,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Python,145,0.8382,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,IAM,94,0.5434,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Azure,79,0.4566,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Bash,77,0.4451,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,AWS,70,0.4046,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Incident Management,61,0.3526,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Linux,61,0.3526,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,EDR,47,0.2717,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,GCP,43,0.2486,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Infrastructure as Code,42,0.2428,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,Terraform,42,0.2428,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,co_skill,CI/CD,39,0.2254,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,security,45,0.2601,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,devops-sre,41,0.237,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,software-engineering,36,0.2081,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,sales,18,0.104,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,customer-success,15,0.0867,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,operations,7,0.0405,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,ai-ml,3,0.0173,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,data,3,0.0173,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,other,3,0.0173,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,legal,1,0.0058,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,role_family,product,1,0.0058,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,senior,90,0.5202,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,mid,41,0.237,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,unknown,18,0.104,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,staff,8,0.0462,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,intern,5,0.0289,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,lead,4,0.0231,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,principal,3,0.0173,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,manager,2,0.0116,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,director,1,0.0058,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,seniority,junior,1,0.0058,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,remote_policy,hybrid,84,0.4855,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,remote_policy,onsite,41,0.237,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,remote_policy,remote,31,0.1792,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,remote_policy,unknown,17,0.0983,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,salary_yearly,USD p25,139125,,67,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,salary_yearly,USD median,167400,,67,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,salary_yearly,USD p75,187200,,67,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,postings_with_ai_tool_mention,52,0.3006,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,ai-tools-usage,30,0.1734,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,llm-usage,24,0.1387,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,ai-agents,18,0.104,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PowerShell,2026-12-15,ai_mentions,ai-assisted-coding,14,0.0809,173,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

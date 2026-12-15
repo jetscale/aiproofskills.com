@@ -1,0 +1,63 @@
+skill,snapshot,section,label,value,share,n,license
+Python,2026-12-15,overview,postings_mentioning_skill,5992,0.1618,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,employers,distinct_employers,334,,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,employers,largest_employer_share,0.0431,0.0431,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,SQL,1977,0.3299,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Machine Learning,1916,0.3198,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,AWS,1808,0.3017,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,LLMs,1508,0.2517,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,AI Agents,1448,0.2417,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Go,1389,0.2318,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Kubernetes,1378,0.23,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,CI/CD,1258,0.2099,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Observability,1255,0.2094,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Distributed Systems,1193,0.1991,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,GCP,1187,0.1981,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,co_skill,Cloud Architecture,1173,0.1958,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,software-engineering,2240,0.3738,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,ai-ml,959,0.16,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,data,510,0.0851,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,sales,501,0.0836,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,devops-sre,455,0.0759,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,security,431,0.0719,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,other,377,0.0629,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,customer-success,166,0.0277,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,operations,143,0.0239,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,finance,69,0.0115,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,marketing,59,0.0098,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,product,48,0.008,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,design,17,0.0028,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,legal,9,0.0015,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,role_family,people,8,0.0013,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,senior,2530,0.4222,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,unknown,873,0.1457,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,mid,751,0.1253,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,staff,663,0.1106,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,intern,290,0.0484,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,junior,249,0.0416,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,lead,195,0.0325,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,manager,191,0.0319,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,principal,189,0.0315,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,seniority,director,61,0.0102,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,remote_policy,hybrid,2580,0.4306,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,remote_policy,remote,1285,0.2145,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,remote_policy,unknown,1145,0.1911,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,remote_policy,onsite,982,0.1639,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,USD p25,166000,,3054,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,USD median,203500,,3054,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,USD p75,245000,,3054,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,EUR p25,67088,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,EUR median,86260,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,EUR p75,109906,,142,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,GBP p25,92638,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,GBP median,125500,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,GBP p75,153625,,64,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,CAD p25,154605,,54,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,CAD median,206000,,54,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,salary_yearly,CAD p75,304375,,54,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,postings_with_ai_tool_mention,3229,0.5389,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,ai-tools-usage,1962,0.3274,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,llm-usage,1905,0.3179,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,ai-agents,1513,0.2525,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Python,2026-12-15,ai_mentions,ai-assisted-coding,800,0.1335,5992,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

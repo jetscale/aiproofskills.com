@@ -1,0 +1,48 @@
+skill,snapshot,section,label,value,share,n,license
+Message Queues,2026-12-15,overview,postings_mentioning_skill,243,0.0066,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,employers,distinct_employers,90,,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,employers,largest_employer_share,0.1152,0.1152,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,AWS,165,0.679,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Kubernetes,138,0.5679,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,CI/CD,114,0.4691,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Kafka,112,0.4609,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Distributed Systems,110,0.4527,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Python,107,0.4403,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Observability,104,0.428,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Java,92,0.3786,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,REST APIs,92,0.3786,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Go,90,0.3704,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,Event-Driven Architecture,87,0.358,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,co_skill,GCP,79,0.3251,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,software-engineering,194,0.7984,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,devops-sre,23,0.0947,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,security,7,0.0288,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,ai-ml,6,0.0247,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,data,6,0.0247,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,customer-success,3,0.0123,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,sales,2,0.0082,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,marketing,1,0.0041,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,role_family,product,1,0.0041,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,senior,101,0.4156,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,unknown,35,0.144,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,staff,34,0.1399,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,mid,27,0.1111,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,manager,15,0.0617,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,junior,11,0.0453,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,lead,11,0.0453,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,principal,4,0.0165,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,director,3,0.0123,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,seniority,intern,2,0.0082,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,remote_policy,hybrid,114,0.4691,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,remote_policy,remote,67,0.2757,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,remote_policy,onsite,36,0.1481,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,remote_policy,unknown,26,0.107,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,salary_yearly,USD p25,165950,,89,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,salary_yearly,USD median,200000,,89,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,salary_yearly,USD p75,227700,,89,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,postings_with_ai_tool_mention,135,0.5556,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,ai-tools-usage,84,0.3457,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,ai-agents,77,0.3169,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,ai-assisted-coding,64,0.2634,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Message Queues,2026-12-15,ai_mentions,llm-usage,57,0.2346,243,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

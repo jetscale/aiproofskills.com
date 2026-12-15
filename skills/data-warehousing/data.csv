@@ -1,0 +1,53 @@
+skill,snapshot,section,label,value,share,n,license
+Data Warehousing,2026-12-15,overview,postings_mentioning_skill,910,0.0246,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,employers,distinct_employers,181,,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,employers,largest_employer_share,0.2209,0.2209,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,SQL,565,0.6209,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Python,555,0.6099,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Data Pipelines,481,0.5286,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,AWS,410,0.4505,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Machine Learning,374,0.411,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Snowflake,316,0.3473,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Data Governance,305,0.3352,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,GCP,288,0.3165,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Azure,252,0.2769,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,ETL,249,0.2736,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Cloud Architecture,225,0.2473,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,co_skill,Kubernetes,219,0.2407,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,software-engineering,289,0.3176,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,sales,275,0.3022,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,data,135,0.1484,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,ai-ml,47,0.0516,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,product,38,0.0418,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,devops-sre,36,0.0396,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,finance,21,0.0231,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,marketing,20,0.022,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,operations,13,0.0143,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,customer-success,12,0.0132,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,other,11,0.0121,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,security,11,0.0121,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,design,1,0.0011,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,role_family,people,1,0.0011,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,senior,488,0.5363,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,staff,91,0.1,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,mid,73,0.0802,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,unknown,71,0.078,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,manager,69,0.0758,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,director,36,0.0396,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,lead,33,0.0363,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,junior,22,0.0242,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,principal,22,0.0242,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,seniority,intern,5,0.0055,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,remote_policy,hybrid,351,0.3857,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,remote_policy,unknown,255,0.2802,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,remote_policy,remote,214,0.2352,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,remote_policy,onsite,90,0.0989,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,salary_yearly,USD p25,168914,,468,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,salary_yearly,USD median,209500,,468,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,salary_yearly,USD p75,238433,,468,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,postings_with_ai_tool_mention,509,0.5593,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,ai-tools-usage,298,0.3275,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,llm-usage,287,0.3154,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,ai-agents,229,0.2516,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Data Warehousing,2026-12-15,ai_mentions,ai-assisted-coding,128,0.1407,910,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

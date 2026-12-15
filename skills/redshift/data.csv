@@ -1,0 +1,51 @@
+skill,snapshot,section,label,value,share,n,license
+Redshift,2026-12-15,overview,postings_mentioning_skill,150,0.0041,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,employers,distinct_employers,63,,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,employers,largest_employer_share,0.1,0.1,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,SQL,103,0.6867,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Python,100,0.6667,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Snowflake,99,0.66,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Data Warehousing,95,0.6333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Data Pipelines,78,0.52,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,AWS,75,0.5,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,BigQuery,72,0.48,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,GCP,61,0.4067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,dbt,55,0.3667,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,ETL,53,0.3533,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Azure,50,0.3333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,co_skill,Machine Learning,50,0.3333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,software-engineering,46,0.3067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,data,33,0.22,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,sales,31,0.2067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,product,12,0.08,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,customer-success,8,0.0533,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,ai-ml,6,0.04,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,marketing,4,0.0267,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,operations,4,0.0267,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,devops-sre,2,0.0133,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,security,2,0.0133,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,finance,1,0.0067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,role_family,other,1,0.0067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,senior,79,0.5267,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,mid,20,0.1333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,unknown,12,0.08,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,staff,10,0.0667,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,director,9,0.06,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,principal,7,0.0467,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,manager,6,0.04,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,lead,5,0.0333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,intern,1,0.0067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,seniority,junior,1,0.0067,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,remote_policy,remote,54,0.36,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,remote_policy,hybrid,52,0.3467,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,remote_policy,unknown,27,0.18,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,remote_policy,onsite,17,0.1133,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,salary_yearly,USD p25,167500,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,salary_yearly,USD median,195500,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,salary_yearly,USD p75,218161,,85,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,postings_with_ai_tool_mention,77,0.5133,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,ai-tools-usage,57,0.38,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,llm-usage,50,0.3333,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,ai-assisted-coding,33,0.22,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Redshift,2026-12-15,ai_mentions,ai-agents,29,0.1933,150,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

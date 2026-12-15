@@ -1,0 +1,56 @@
+skill,snapshot,section,label,value,share,n,license
+Java,2026-12-15,overview,postings_mentioning_skill,1965,0.0531,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,employers,distinct_employers,199,,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,employers,largest_employer_share,0.0763,0.0763,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Python,1164,0.5924,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Distributed Systems,847,0.431,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Go,757,0.3852,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,AWS,745,0.3791,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Kubernetes,658,0.3349,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Observability,555,0.2824,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,CI/CD,529,0.2692,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,C++,528,0.2687,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,Cloud Architecture,497,0.2529,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,GCP,441,0.2244,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,JavaScript,436,0.2219,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,co_skill,TypeScript,429,0.2183,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,software-engineering,1340,0.6819,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,sales,180,0.0916,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,ai-ml,146,0.0743,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,security,86,0.0438,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,devops-sre,78,0.0397,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,customer-success,62,0.0316,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,data,23,0.0117,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,other,12,0.0061,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,operations,11,0.0056,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,marketing,8,0.0041,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,finance,6,0.0031,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,design,5,0.0025,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,people,5,0.0025,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,role_family,product,3,0.0015,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,senior,819,0.4168,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,staff,307,0.1562,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,mid,223,0.1135,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,unknown,192,0.0977,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,principal,127,0.0646,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,intern,86,0.0438,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,manager,86,0.0438,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,junior,81,0.0412,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,lead,27,0.0137,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,seniority,director,17,0.0087,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,remote_policy,hybrid,816,0.4153,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,remote_policy,remote,517,0.2631,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,remote_policy,unknown,332,0.169,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,remote_policy,onsite,300,0.1527,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,USD p25,167250,,852,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,USD median,194750,,852,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,USD p75,232888,,852,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,EUR p25,78850,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,EUR median,90700,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,salary_yearly,EUR p75,110575,,72,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,postings_with_ai_tool_mention,1019,0.5186,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,ai-tools-usage,716,0.3644,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,llm-usage,465,0.2366,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,ai-agents,405,0.2061,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Java,2026-12-15,ai_mentions,ai-assisted-coding,318,0.1618,1965,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

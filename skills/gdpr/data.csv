@@ -1,0 +1,57 @@
+skill,snapshot,section,label,value,share,n,license
+GDPR,2026-12-15,overview,postings_mentioning_skill,1062,0.0287,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,employers,distinct_employers,206,,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,employers,largest_employer_share,0.1356,0.1356,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Python,222,0.209,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,AWS,195,0.1836,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,AI Agents,180,0.1695,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Cloud Architecture,176,0.1657,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Azure,143,0.1347,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,LLMs,143,0.1347,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,SOC 2,141,0.1328,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,GCP,136,0.1281,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Incident Management,134,0.1262,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,IAM,125,0.1177,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Data Governance,123,0.1158,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,co_skill,Salesforce,119,0.1121,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,software-engineering,205,0.193,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,sales,189,0.178,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,security,143,0.1347,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,legal,136,0.1281,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,operations,91,0.0857,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,other,62,0.0584,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,product,38,0.0358,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,devops-sre,33,0.0311,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,ai-ml,30,0.0282,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,people,30,0.0282,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,customer-success,28,0.0264,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,marketing,27,0.0254,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,data,23,0.0217,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,finance,19,0.0179,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,role_family,design,8,0.0075,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,senior,407,0.3832,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,unknown,197,0.1855,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,mid,141,0.1328,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,director,69,0.065,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,staff,62,0.0584,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,manager,59,0.0556,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,lead,44,0.0414,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,principal,34,0.032,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,junior,27,0.0254,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,seniority,intern,22,0.0207,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,remote_policy,hybrid,348,0.3277,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,remote_policy,unknown,306,0.2881,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,remote_policy,remote,258,0.2429,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,remote_policy,onsite,150,0.1412,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,USD p25,179213,,334,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,USD median,216250,,334,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,USD p75,259000,,334,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,EUR p25,62250,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,EUR median,85000,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,salary_yearly,EUR p75,139781,,47,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,postings_with_ai_tool_mention,433,0.4077,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,sample_wide_rate,,0.3252,37027,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,ai-tools-usage,331,0.3117,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,llm-usage,200,0.1883,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,ai-agents,188,0.177,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GDPR,2026-12-15,ai_mentions,ai-assisted-coding,81,0.0763,1062,CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
